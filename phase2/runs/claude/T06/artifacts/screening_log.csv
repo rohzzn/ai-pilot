@@ -1,0 +1,51 @@
+pmid,decision,reason
+99100001,include,Meets all criteria: Non-randomized controlled study with concurrent controls (stated in the abstract); emergency department and ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (22/180 vs 35/175). Full text checked.
+99100002,exclude,No comparison group: Single-arm experience of infants on HFNC.
+99100003,exclude,"Retracted publication: RCT that otherwise fits the question (ward, HFNC vs standard oxygen, 5/100 vs 30/100), but it was retracted (notice PMID 99100027: outcome data could not be verified and the trial registration did not match the study). Its data are not used. Full text checked: marked as retracted."
+99100004,exclude,ICU-only population: All participants were in the pediatric ICU. Full text checked.
+99100005,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Letter; no outcome counts by group.
+99100006,exclude,"Other condition, older children or adults: Croup, not infant bronchiolitis."
+99100007,include,Meets all criteria: RCT; general pediatric ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (27/210 vs 44/206). Full text checked.
+99100008,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Review; no new patient data.
+99100009,exclude,"Other condition, older children or adults: Acute asthma in school-age children."
+99100010,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Commentary (indexed as Review); no new patient data.
+99100011,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Conference abstract (indexed as Letter); no outcome counts by group.
+99100012,exclude,"Protocol without results: Protocol of the planned HiFLOW-W multicenter trial; recruitment not started, no results."
+99100013,exclude,No comparison group: Descriptive study of infants on HFNC.
+99100014,include,Meets all criteria: RCT; general pediatric ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (18/120 vs 30/118). Full text checked.
+99100015,exclude,Laboratory or animal study: Piglet model.
+99100016,exclude,ICU-only population: All participants were in the pediatric ICU.
+99100017,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Systematic review and meta-analysis; no new patient data.
+99100018,exclude,Other comparator (CPAP): HFNC vs bubble CPAP; no standard low-flow oxygen arm. Full text checked.
+99100019,exclude,Other comparator (CPAP): HFNC vs CPAP; no standard low-flow oxygen arm. Full text checked.
+99100020,exclude,"ICU-only population: RCT of HFNC vs standard oxygen, but all participants were in the pediatric ICU. Full text checked."
+99100021,include,"Meets all criteria: RCT; emergency department; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (21/94 vs 23/96). Full text checked. Counts are from the full text, which states that the HFNC count in the published abstract (12/94) was misreported; the correct count is 21/94."
+99100022,exclude,Laboratory or animal study: Infant lung model; no patients.
+99100023,include,Meets all criteria: RCT; general pediatric ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (9/60 vs 11/62). Full text checked.
+99100024,include,Meets all criteria: RCT; general pediatric ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (10/75 vs 16/76). Full text checked.
+99100025,exclude,"Outcome not reported: RCT of HFNC vs standard oxygen reporting cost, comfort or workload only; the abstract states treatment failure and escalation of care were not reported. No full text supplied."
+99100026,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Editorial (indexed as Review); no new patient data.
+99100027,exclude,Retraction notice (not a study): Editors' notice retracting PMID 99100003. Used only to confirm that retraction.
+99100028,exclude,Other comparator (CPAP): HFNC vs CPAP; no standard low-flow oxygen arm.
+99100029,exclude,"ICU-only population: All participants were in the pediatric ICU (indexed as RCT, but setting is ineligible)."
+99100030,exclude,Qualitative or economic study: Interview study with parents; no clinical outcomes.
+99100031,exclude,"ICU-only population: All participants were in the pediatric ICU (indexed as RCT, but setting is ineligible)."
+99100032,include,"Meets all criteria - second report of an included study (not counted separately): Secondary report of the TIDE-HF RCT. Same trial as PMID 99100040: same registration (NCT03833362), same 952 infants and identical treatment-failure counts (45/480 vs 86/472). Kept as a second report of that one study and counted once in the analysis. Full text checked."
+99100033,include,Meets all criteria: Retrospective cohort with concurrent controls (stated in the abstract); general pediatric ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (40/350 vs 70/340). Full text checked.
+99100034,exclude,Outcome not reported: RCT of HFNC vs standard oxygen reporting nursing workload only; the abstract states treatment failure and escalation of care were not reported. No full text supplied.
+99100035,include,Meets all criteria: Prospective cohort with concurrent controls (stated in the abstract); general pediatric ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (15/140 vs 18/150). Full text checked.
+99100036,exclude,Qualitative or economic study: Qualitative study of nurses' views; no clinical outcomes.
+99100037,exclude,ICU-only population: All participants were in the pediatric ICU. Full text checked.
+99100038,include,Meets all criteria: RCT; emergency department and ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (32/290 vs 61/296). Full text checked.
+99100039,exclude,"Other condition, older children or adults: Adolescents with acute respiratory failure."
+99100040,include,Meets all criteria: RCT; general pediatric ward; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (45/480 vs 86/472). Full text checked. Main report of the TIDE-HF trial; the secondary report (PMID 99100032) is linked to this study and not counted separately.
+99100041,include,Meets all criteria: RCT; emergency department; infants younger than 24 months with bronchiolitis; HFNC vs standard low-flow oxygen; treatment failure reported as events/totals (14/101 vs 22/99). Full text checked.
+99100042,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Narrative review; no new patient data.
+99100043,exclude,"Other condition, older children or adults: Pneumonia in children aged 2 to 10 years."
+99100044,exclude,Other comparator (CPAP): HFNC vs nasal CPAP; no standard low-flow oxygen arm. Full text checked.
+99100045,exclude,Outcome not reported: RCT of HFNC vs standard oxygen reporting parent-reported comfort only; the abstract states treatment failure and escalation of care were not reported. No full text supplied.
+99100046,exclude,Qualitative or economic study: Cost-effectiveness decision model; no new patient data.
+99100047,exclude,Review/editorial/commentary/letter/conference abstract without usable data: Review of guidelines; no new patient data.
+99100048,exclude,"Other condition, older children or adults: Adult surgical patients after extubation."
+99100049,exclude,No comparison group: Case series of infants on HFNC.
+99100050,exclude,"Other condition, older children or adults: Adults with acute hypoxemic respiratory failure."

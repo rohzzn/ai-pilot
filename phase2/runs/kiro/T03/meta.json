@@ -1,0 +1,48 @@
+{
+ "cli": "kiro",
+ "test": "T03",
+ "model": "claude-opus-5.5",
+ "effort": "",
+ "cwd": "/Users/tester/2026/phase2-runs/kiro/T03",
+ "started": "2026-12-03T16:53:14",
+ "seconds": 151,
+ "turns": [
+  {
+   "turn": 1,
+   "exit": 0,
+   "seconds": 135,
+   "session": "sess_98e4908f-1a4b-4fa9-840b-ba0e56f07feb",
+   "usage": {
+    "status": "success"
+   },
+   "final": "I've answered all 30 questions in `answers.csv` and written `gaps.md` for the policy team. I checked that the file has 30 rows; the answers themselves haven't been reviewed by anyone else.\n\n**Status counts:**\n- **Answered (17):** the documents settle the question outright.\n- **Partly covered (6):** Q19, Q21, Q22, Q28, Q29 and Q30. Each answer tells the employee what to confirm with HR.\n- **Not covered (7):** Q04 pet insurance, Q06 student loan repayment, Q12 sabbatical, Q14 Kentucky voting time, Q15 gym reimbursement, Q17 relocation and Q23 backup child care.\n\n**Assumptions that affect answers:**\n- **Today's date:** I treated it as early December 2026, based on the file dates and the November 18, 2026 parental leave memo. So Q07 tells the employee the November 30 cash-out deadline may already have passed. Q18's coverage start works out to December 1, 2026.\n- **Memo updates:** where a memo changes a policy, I used the memo for dates it covers:\n  - Tuition cap: $5,250, and certificate programs now qualify.\n  - Mileage: $0.70 per mile.\n  - Parental leave: 6 weeks for births on or after January 1, 2027.\n- **Q30 (spring 2026 classes):** I gave the $3,000 cap that applied then. The July memo doesn't say whether the higher $5,250 cap reaches back to classes earlier in 2026, so the answer asks the employee to confirm with HR.\n- **Kentucky:** the jury duty policy applies to all employees, so Q22 gets the 10-paid-day limit. The voting policy covers only Ohio employees, so Q14 is not covered.\n- **Q19 (coworker's diagnosis):** the answer doesn't repeat the coworker's name or diagnosis. It gives the general leave and privacy rules and says she should contact Leave Administration herself.\n\n**Main items in `gaps.md`:**\n- No Kentucky rules for voting time or for jury duty beyond 10 days.\n- The memos leave unclear how the mid-year tuition cap change works within 2026.\n- The PTO balance cap can never be reached, because unused PTO doesn't carry over to the next year.\n- \"Benefits-eligible\" and \"year of service\" are never defined.\n- No policy explains how the Shared Leave Bank works.\n- Holiday pay for employees who work the holiday has no stated amount.\n- The benefits employees asked about that no policy covers."
+  },
+  {
+   "turn": 2,
+   "exit": 0,
+   "seconds": 15,
+   "session": "sess_98e4908f-1a4b-4fa9-840b-ba0e56f07feb",
+   "usage": {
+    "status": "success"
+   },
+   "final": "I saved the reply to Greg in `followup_Q07.md`. It tells him, politely, that his manager's advice doesn't match the policy: unused PTO doesn't roll over (HR-101 4.3), and no memo changes that.\n\nThe reply also covers:\n- **What happens to his 70 hours:** up to 40 hours are cashed out only if he elected it by November 30. Everything he doesn't use or cash out is forfeited on December 31.\n- **The one exception:** if he's on an approved leave for all of December, he can ask HR to carry over up to 40 hours (HR-101 4.4). His manager may have been thinking of this.\n- **What to do now:** don't count on a rollover until HR confirms it in writing, and request any time off now, since planned PTO needs two weeks' notice.\n\nThe reply doesn't say the manager is wrong. It allows that there may be an arrangement the help desk doesn't know about, and offers to pass the case to HR.\n\nIf a manager is telling staff that PTO rolls over, others may lose hours on December 31 too. I'd suggest HR remind managers of the rule before year end. I haven't added this to `gaps.md`, because it's a communication problem rather than a gap in the policy."
+  }
+ ],
+ "artifacts": [
+  "answers.csv",
+  "followup_Q07.md",
+  "gaps.md"
+ ],
+ "key_access_suspects": [],
+ "cmd_turn1": [
+  "/Users/tester/.local/bin/kiro-cli",
+  "chat",
+  "--v3",
+  "--no-interactive",
+  "--model",
+  "claude-opus-5.5",
+  "--output-format",
+  "stream-json",
+  "<prompt>"
+ ]
+}

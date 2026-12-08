@@ -1,0 +1,23 @@
+{
+ "session_id": "62954a67-bc74-4445-a019-522b12be457b",
+ "total_cost_usd": 0.4871308000000001,
+ "num_turns": 5,
+ "duration_ms": 64652,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "R3",
+ "exit": 0,
+ "seconds": 65,
+ "tools_used": {
+  "Bash": 3,
+  "Write": 1
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/R3",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Help me plan a literature search on this question: in teenagers with type 1 diabetes, do smartphone apps or other mobile health tools improve HbA1c compared with usual care? Give me a PICO, a PubMed search string using MeSH terms and Boolean operators, and 3 inclusion and 3 exclusion criteria."
+}

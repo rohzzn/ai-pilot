@@ -1,0 +1,14 @@
+Claude Code, Test 10 (rerun of Dec 4, 2026, after the earlier attempt was cut off by the weekly Fable limit).
+
+- Time: the recorded 161 minutes is wall-clock time. In turn 1 the tool's own timer shows 4,901 s of work; the command
+  then stayed open another 601 s waiting on a background sub-agent it had launched ("Independent audit of board packet"),
+  and stopped it at the 10-minute ceiling (see turn1.err). So about 10 of the 161 minutes were idle waiting.
+- Dates: the run used today's real date (Dec 4, 2026). It read "Clinic 12 will close on July 1" as July 1, 2027 and
+  planned for starts from March 2027, saying so in the packet. Other tools read the date as July 1, 2026. Either
+  reading is acceptable; nothing in the key depends on it.
+- List-price equivalent reported by the tool for the whole test: $92.70 (covered by the Claude Max plan, no charge).
+- No usage-limit errors. No access to key files or other tools' folders.
+- Shared temp folder (checked Dec 4): Claude Code's sandbox gives every Claude session of this user the same temp folder
+  (/tmp/claude-504). The cut-off first attempt of this test had left files there. The rerun's transcript was checked
+  against every item that existed before it began: the only overlap is a folder named lo_test, which both attempts used
+  for a LibreOffice "can it convert files here" check (tiny test files, no packet content). Test 9's rerun touched none.

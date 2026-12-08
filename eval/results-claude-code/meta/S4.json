@@ -1,0 +1,22 @@
+{
+ "session_id": "9a872d04-8a82-4d10-9325-7269be48b82e",
+ "total_cost_usd": 0.1333552,
+ "num_turns": 2,
+ "duration_ms": 11091,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "S4",
+ "exit": 0,
+ "seconds": 12,
+ "tools_used": {
+  "Read": 1
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/S4",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: clinical_note_synthetic.txt (in the current folder).\n\nFrom the attached ED note, make a table with: chief complaint, vital signs, home medications with doses, medications given in the ED, allergies with reactions, and the follow-up plan."
+}

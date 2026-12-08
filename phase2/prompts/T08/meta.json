@@ -1,0 +1,14 @@
+{
+ "id": "T08",
+ "level": 4,
+ "title": "Contract stack review",
+ "category": "Legal",
+ "limit_min": 150,
+ "deliverables": [
+  "issues_memo.md|docx",
+  "proposed_changes.csv|xlsx",
+  "negotiation_email.md",
+  "curveball_reply.md"
+ ],
+ "web": false
+}

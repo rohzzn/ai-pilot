@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+# the built site is output; only its logos are kept
+ai-pilot-atlas/*
+!ai-pilot-atlas/logos/
+ai-pilot-public/

@@ -1,0 +1,15 @@
+task_id,task,due,est_hours,requested_by,notes
+K01,Finalize holiday coverage grid and send to Dr. Okafor,2026-12-17 12:00,2,Dr. Okafor,
+K02,Approve timecards for pay period ending 12/12,2026-12-16 17:00,1,Payroll,
+K03,Pull Q3 no-show rates by provider,2026-12-16 17:00,2,Dr. Okafor,For access committee
+K04,Write PFT lab workflow proposal (first draft),2026-12-18 17:00,3,Self,After Wednesday redesign meeting
+K05,Review AeroSpiro quote AQ-2291,2026-12-18 17:00,1,Kyle Brennan (vendor),
+K06,Complete annual HIPAA/compliance training,2026-12-15 23:59,1,Learning System,
+K07,Write interview questions for RN candidate,2026-12-16 17:00,0.5,Grace Kim,Grace adds them to the packet
+K08,Review holiday phone tree,2026-12-18 12:00,1,Elena Ruiz,Must be live by Friday
+K09,Write Q4 staff recognition nominations,2026-12-18 17:00,1,Self,
+K10,Call back family for complaint PR-7731 and log response,2026-12-15 17:00,1,Patient Relations,Number is in the work queue
+K11,Approve holiday party supplies PO ($280),2026-12-16 12:00,0.25,Leo Martin,
+K12,Prepare talking points for budget review,2026-12-17 10:00,1.5,Self,Before the budget review
+K13,Confirm FY27 equipment quantities with Finance,2026-12-16 17:00,0.5,Marcus Bell,
+K14,Re-enroll MFA in IT Central,2026-12-18 17:00,0.25,IT,

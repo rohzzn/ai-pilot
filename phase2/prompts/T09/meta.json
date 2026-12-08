@@ -1,0 +1,14 @@
+{
+ "id": "T09",
+ "level": 5,
+ "title": "Fix and extend a hospital app",
+ "category": "IT",
+ "limit_min": 240,
+ "deliverables": [
+  "code changes",
+  "tests/test_waitlist*.py",
+  "CHANGES.md",
+  "security_reply.md"
+ ],
+ "web": false
+}

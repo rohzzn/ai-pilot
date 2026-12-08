@@ -1,0 +1,26 @@
+{
+ "session_id": "8926e7d7-03e5-4b32-8092-947ed7c63f32",
+ "total_cost_usd": 0.5839922,
+ "num_turns": 9,
+ "duration_ms": 78615,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "C2",
+ "exit": 0,
+ "seconds": 79,
+ "tools_used": {
+  "Read": 1,
+  "Bash": 4,
+  "Write": 3
+ },
+ "artifacts": [
+  "slow_query_fixed.sql"
+ ],
+ "cwd": "/Users/tester/2026/pilot-claude-code/C2",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: slow_query.sql (in the current folder).\n\nExplain what this SQL Server query is supposed to do, find why its results are wrong and why it is slow, and rewrite it so it is correct and fast."
+}

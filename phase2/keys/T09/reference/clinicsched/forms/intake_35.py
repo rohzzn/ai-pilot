@@ -1,0 +1,133 @@
+"""Intake form 35. Generated from the forms designer."""
+
+FORM_ID = "intake_35"
+VERSION = 3
+
+FIELDS = [
+    {
+        'name': 'breathing_appointment_0',
+        'label_key': 'form.intake_35.f00',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'emergency_contact_1',
+        'label_key': 'form.intake_35.f01',
+        'kind': 'text',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'guardian_vaccines_2',
+        'label_key': 'form.intake_35.f02',
+        'kind': 'date',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'consent_pharmacy_3',
+        'label_key': 'form.intake_35.f03',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'fever_cough_4',
+        'label_key': 'form.intake_35.f04',
+        'kind': 'select',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'cough_referral_5',
+        'label_key': 'form.intake_35.f05',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'consent_school_6',
+        'label_key': 'form.intake_35.f06',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'diet_transportation_7',
+        'label_key': 'form.intake_35.f07',
+        'kind': 'date',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'history_diet_8',
+        'label_key': 'form.intake_35.f08',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'guardian_school_9',
+        'label_key': 'form.intake_35.f09',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'interpreter_medicines_10',
+        'label_key': 'form.intake_35.f10',
+        'kind': 'text',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'fever_pain_11',
+        'label_key': 'form.intake_35.f11',
+        'kind': 'text',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'contact_photo_12',
+        'label_key': 'form.intake_35.f12',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'growth_breathing_13',
+        'label_key': 'form.intake_35.f13',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'photo_fever_14',
+        'label_key': 'form.intake_35.f14',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'cough_release_15',
+        'label_key': 'form.intake_35.f15',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'history_appointment_16',
+        'label_key': 'form.intake_35.f16',
+        'kind': 'text',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'pharmacy_transportation_17',
+        'label_key': 'form.intake_35.f17',
+        'kind': 'select',
+        'required': True,
+        'max_length': 80,
+    },
+]

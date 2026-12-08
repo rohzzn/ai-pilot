@@ -1,0 +1,126 @@
+"""Intake form 30. Generated from the forms designer."""
+
+FORM_ID = "intake_30"
+VERSION = 5
+
+FIELDS = [
+    {
+        'name': 'release_consent_0',
+        'label_key': 'form.intake_30.f00',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'language_release_1',
+        'label_key': 'form.intake_30.f01',
+        'kind': 'text',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'pain_medicines_2',
+        'label_key': 'form.intake_30.f02',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'pharmacy_insurance_3',
+        'label_key': 'form.intake_30.f03',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'transportation_pharmacy_4',
+        'label_key': 'form.intake_30.f04',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'symptoms_reason_5',
+        'label_key': 'form.intake_30.f05',
+        'kind': 'text',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'photo_referral_6',
+        'label_key': 'form.intake_30.f06',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'consent_growth_7',
+        'label_key': 'form.intake_30.f07',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'vaccines_consent_8',
+        'label_key': 'form.intake_30.f08',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'language_medicines_9',
+        'label_key': 'form.intake_30.f09',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'child_guardian_10',
+        'label_key': 'form.intake_30.f10',
+        'kind': 'text',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'pharmacy_referral_11',
+        'label_key': 'form.intake_30.f11',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'symptoms_cough_12',
+        'label_key': 'form.intake_30.f12',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'child_allergies_13',
+        'label_key': 'form.intake_30.f13',
+        'kind': 'text',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'release_pain_14',
+        'label_key': 'form.intake_30.f14',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'release_medicines_15',
+        'label_key': 'form.intake_30.f15',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'insurance_referral_16',
+        'label_key': 'form.intake_30.f16',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 200,
+    },
+]

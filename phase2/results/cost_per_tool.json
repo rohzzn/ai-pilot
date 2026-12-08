@@ -1,0 +1,164 @@
+{
+ "prices": {
+  "codex": {
+   "model": "GPT-6.2 Sol",
+   "input": 2.0,
+   "cached": 0.1,
+   "output": 10.0,
+   "long_input": 4.0,
+   "long_cached": 0.2,
+   "long_output": 15.0,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "note": "per 1M tokens; the long rates apply to requests over 272K input tokens"
+  },
+  "agy": {
+   "model": "Gemini 4 Neon",
+   "input": 3.0,
+   "cached": 0.15,
+   "output": 15.0,
+   "source": "https://aistudio.google.com/docs/pricing",
+   "note": "per 1M tokens; output includes thinking tokens"
+  },
+  "kiro": {
+   "model": "Claude Opus 5.5 in Kiro",
+   "credit": 0.04,
+   "source": "https://kiro.dev/pricing/",
+   "note": "per added credit; a $20 seat includes 500 to 1,000 credits"
+  }
+ },
+ "read_on": "2026-12-07",
+ "setups": {
+  "claude": {
+   "usd": 351.14,
+   "per_test": {
+    "T01": 12.55,
+    "T02": 28.7,
+    "T03": 11.45,
+    "T04": 31.48,
+    "T05": 23.58,
+    "T06": 24.87,
+    "T07": 33.56,
+    "T08": 36.1,
+    "T09": 56.15,
+    "T10": 92.7
+   },
+   "tokens": {
+    "output": 4388927,
+    "input": 6979695,
+    "cached": 370804530
+   },
+   "basis": "the tool's own cost figure",
+   "name": "Claude Code",
+   "model": "Claude Fable 5.2, max effort",
+   "minutes": 699
+  },
+  "claude_opus": {
+   "usd": 120.04,
+   "per_test": {
+    "T01": 5.79,
+    "T02": 9.18,
+    "T03": 4.68,
+    "T04": 8.07,
+    "T05": 8.73,
+    "T06": 8.69,
+    "T07": 15.93,
+    "T08": 12.45,
+    "T09": 10.5,
+    "T10": 36.02
+   },
+   "tokens": {
+    "output": 2639773,
+    "input": 3694146,
+    "cached": 195504245
+   },
+   "basis": "the tool's own cost figure",
+   "name": "Claude Code",
+   "model": "Claude Opus 5.5, max effort",
+   "minutes": 389
+  },
+  "agy": {
+   "usd": 52.43,
+   "per_test": {
+    "T01": 2.14,
+    "T02": 2.34,
+    "T03": 1.51,
+    "T04": 3.42,
+    "T05": 4.38,
+    "T06": 3.27,
+    "T07": 6.32,
+    "T08": 4.23,
+    "T09": 3.04,
+    "T10": 21.78
+   },
+   "tokens": {
+    "input": 8621509,
+    "cached": 41459948,
+    "output": 1355995
+   },
+   "basis": "tokens in its log \u00d7 list price",
+   "name": "Antigravity",
+   "model": "Gemini 4 Neon, XHigh",
+   "minutes": 285
+  },
+  "codex": {
+   "usd": 10.0,
+   "usd_if_all_long_context": 17.38,
+   "per_test": {
+    "T01": 0.53,
+    "T02": 0.83,
+    "T03": 0.5,
+    "T04": 0.82,
+    "T05": 0.55,
+    "T06": 0.8,
+    "T07": 1.36,
+    "T08": 1.28,
+    "T09": 0.91,
+    "T10": 2.42
+   },
+   "tokens": {
+    "input": 1118084,
+    "cached": 24691712,
+    "output": 531029
+   },
+   "basis": "tokens in its log \u00d7 list price",
+   "name": "Codex",
+   "model": "GPT-6.2 Sol, max effort",
+   "minutes": 167
+  },
+  "kiro": {
+   "credits": 207.7,
+   "usd": 8.31,
+   "per_test_credits": {
+    "T01": 8.1,
+    "T02": 8.82,
+    "T03": 4.88,
+    "T04": 14.97,
+    "T05": 8.67,
+    "T06": 11.25,
+    "T07": 30.7,
+    "T08": 31.2,
+    "T09": 18.36,
+    "T10": 70.72
+   },
+   "basis": "its own credit meter \u00d7 the price of an added credit",
+   "name": "Kiro",
+   "model": "Claude Opus 5.5, no effort setting",
+   "minutes": 85
+  }
+ },
+ "opus_effort_tests_1_to_3": {
+  "default": {
+   "usd": 3.97,
+   "seconds": 896
+  },
+  "max": {
+   "usd": 19.65,
+   "seconds": 4726
+  },
+  "kiro": {
+   "credits": 21.8,
+   "seconds": 625,
+   "usd": 0.87
+  }
+ }
+}

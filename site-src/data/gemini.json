@@ -1,0 +1,3217 @@
+{
+ "slug": "gemini",
+ "logo": "gemini.png",
+ "tint": "#EBEDFC",
+ "name": "Gemini",
+ "vendor": "Google",
+ "tagline": "The Gemini app, Gemini in Workspace and Gemini Enterprise agents, on Gemini 4.",
+ "hipaa_short": "BAA via Workspace",
+ "what": "Google's Gemini spans the Gemini app (web, Android, iOS, Mac and Windows) and Gemini built into Google Workspace (Gmail, Docs, Sheets, Slides, Meet, Drive and Vids). It also includes Gemini Notebook (formerly NotebookLM) and Gemini Enterprise, Google Cloud's agent platform, with Workflow Builder and connectors to Microsoft 365, Salesforce and more. The Gemini 4 models (Carbon, Neon and Hydrogen) power all of them.",
+ "works_on": [
+  {
+   "label": "Web",
+   "logo": null
+  },
+  {
+   "label": "Android",
+   "logo": "android.svg"
+  },
+  {
+   "label": "iOS and macOS",
+   "logo": "apple.svg"
+  },
+  {
+   "label": "Windows",
+   "logo": "windows.png"
+  },
+  {
+   "label": "Chrome",
+   "logo": "googlechrome.svg"
+  },
+  {
+   "label": "Gmail",
+   "logo": "gmail.svg"
+  },
+  {
+   "label": "Docs",
+   "logo": "googledocs.svg"
+  },
+  {
+   "label": "Sheets",
+   "logo": "googlesheets.svg"
+  },
+  {
+   "label": "Slides",
+   "logo": "googleslides.svg"
+  },
+  {
+   "label": "Meet",
+   "logo": "googlemeet.svg"
+  },
+  {
+   "label": "Drive",
+   "logo": "googledrive.svg"
+  },
+  {
+   "label": "Slack",
+   "logo": "slack.png"
+  },
+  {
+   "label": "Google Cloud",
+   "logo": "googlecloud.svg"
+  }
+ ],
+ "highlights": [
+  "Gemini 4 Carbon, Neon and Hydrogen with 1M-token context",
+  "Gemini in Gmail, Docs, Sheets, Slides, Meet and Vids",
+  "Gemini Notebook (formerly NotebookLM) with Audio Overviews",
+  "Deep Research and Deep Think",
+  "Tasks in Gemini and the Spark personal agent",
+  "Gemini Enterprise Workflow Builder and agent-to-agent support",
+  "Skills in Gemini, replacing Gems",
+  "Nano Banana images and Omni video"
+ ],
+ "plans": [
+  {
+   "name": "Free",
+   "price": "$0",
+   "unit": "",
+   "note": "",
+   "desc": "Gemini 4 Hydrogen, Deep Research, Gemini Live, Canvas, skills and 15 GB of storage."
+  },
+  {
+   "name": "Google AI Plus",
+   "price": "$4.99",
+   "unit": "month",
+   "note": "",
+   "desc": "2× Free usage, video generation, Daily Brief and 400 GB of storage."
+  },
+  {
+   "name": "Google AI Pro",
+   "price": "$19.99",
+   "unit": "month",
+   "note": "",
+   "desc": "Gemini 4 Neon, 4× Free usage, Chrome auto browse and 5 TB of storage."
+  },
+  {
+   "name": "Google AI Ultra",
+   "price": "$99.99–$199.99",
+   "unit": "month",
+   "note": "5× or 20× Pro usage",
+   "desc": "Gemini 4 Carbon, first access to Tasks, Project Genie and 20 TB or more of storage."
+  },
+  {
+   "name": "Workspace Business Starter",
+   "price": "$7",
+   "unit": "user / month",
+   "note": "$3.50 intro price until Mar 1, 2027 · monthly billing",
+   "desc": "Gemini app and Gemini in Gmail, with limited Gemini in other apps."
+  },
+  {
+   "name": "Workspace Business Standard",
+   "price": "$14",
+   "unit": "user / month",
+   "note": "$7 intro price",
+   "desc": "Gemini in Docs, Sheets, Slides, Drive, Meet and Chat."
+  },
+  {
+   "name": "Workspace Business Plus",
+   "price": "$22",
+   "unit": "user / month",
+   "note": "$11 intro price",
+   "desc": "Adds Vault and eDiscovery."
+  },
+  {
+   "name": "Workspace Enterprise",
+   "price": "Contact sales",
+   "unit": "",
+   "note": "",
+   "desc": "DLP, data regions and context-aware access."
+  },
+  {
+   "name": "Gemini Enterprise Business",
+   "price": "$21",
+   "unit": "seat / month",
+   "note": "Billed yearly ($25 monthly) · up to 300 seats",
+   "desc": "No-code agents, connectors and Gemini Notebook for business."
+  },
+  {
+   "name": "Gemini Enterprise Standard and Plus",
+   "price": "From $30",
+   "unit": "seat / month",
+   "note": "Sold through sales; Plus pricing varies",
+   "desc": "Full-code agents, the agent marketplace and higher limits."
+  }
+ ],
+ "hipaa": {
+  "status": "BAA via Workspace",
+  "text": "Google's Workspace BAA covers Gemini in Workspace, plus the Gemini app and notebooks when they're used with Workspace accounts under that BAA. Gemini Enterprise adds customer-managed keys, VPC Service Controls and FedRAMP High data stores. Consumer Gemini accounts aren't covered. Check Google's list of HIPAA-covered features before using agent features with patient data."
+ },
+ "good_to_know": [
+  "Gemini in Docs, Sheets, Slides, Drive, Meet and Chat needs Workspace Business Standard or higher.",
+  "DLP, data regions and context-aware access are Workspace Enterprise features.",
+  "Gems are being replaced by skills, and new Gemini Enterprise subscriptions no longer include Gemini Code Assist.",
+  "Gemini 2.5 Pro and Flash reroute to newer models on December 1, 2026.",
+  "Gemini Enterprise can also run Anthropic's Claude Opus and Sonnet 5.5.",
+  "In the Gemini app, Gemini 4 Neon replaced Argon in November 2026, and Gemini 3.1 Pro is leaving the picker."
+ ],
+ "models": [
+  {
+   "name": "Gemini 4 Carbon",
+   "api": "gemini-4-carbon",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Google's most capable model for complex software engineering, multimodal knowledge work, scientific reasoning and cyber defense.",
+   "fields": [
+    [
+     "Type",
+     "Flagship"
+    ],
+    [
+     "Released",
+     "Nov 2026"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Max output",
+     "64K (up to 1M long decode)"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video, PDF → Text"
+    ],
+    [
+     "Where you can use it",
+     "Google AI Ultra, Gemini Enterprise, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "The hardest analytical and coding work"
+  },
+  {
+   "name": "Gemini 4 Neon",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "A mid-tier Gemini 4 model that balances depth and speed, between Carbon and Hydrogen.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Nov 2026"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Where you can use it",
+     "Google AI Pro and Ultra, Gemini for business, Antigravity, API"
+    ],
+    [
+     "Price",
+     "$3 in / $15 out per 1M tokens ($0.15 cached input)"
+    ]
+   ],
+   "best_for": "Deep analysis when speed still matters",
+   "added": "2026-11-23"
+  },
+  {
+   "name": "Claude Opus 5.5 / Sonnet 5.5 in Gemini Enterprise",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "claude.png",
+     "alt": "Claude"
+    },
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    }
+   ],
+   "desc": "Anthropic models selectable in the Gemini Enterprise app and developer tools.",
+   "fields": [
+    [
+     "Type",
+     "Flagship"
+    ],
+    [
+     "Released",
+     "Oct 2026"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "Gemini Enterprise"
+    ],
+    [
+     "Price",
+     "Included / consumption"
+    ]
+   ],
+   "best_for": "Teams that want Claude inside Gemini Enterprise"
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "api": "gemini-4-argon",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "Frontier model tuned to answer faster with fewer tokens than Carbon; strong at coding, agents, math and science. Replaced by Gemini 4 Neon in the Gemini app in November 2026.",
+   "fields": [
+    [
+     "Type",
+     "Reasoning"
+    ],
+    [
+     "Released",
+     "Oct 2026"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Max output",
+     "64K (up to 1M long decode)"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video, PDF → Text"
+    ],
+    [
+     "Where you can use it",
+     "Google AI Pro and Ultra, Gemini Enterprise, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Complex everyday work at lower cost"
+  },
+  {
+   "name": "Gemini 3 Deep Think",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Extended reasoning mode for hard science, research and engineering problems.",
+   "fields": [
+    [
+     "Type",
+     "Reasoning"
+    ],
+    [
+     "Released",
+     "Feb 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "Google AI Ultra"
+    ],
+    [
+     "Price",
+     "Included in Ultra"
+    ]
+   ],
+   "best_for": "Research-grade reasoning"
+  },
+  {
+   "name": "Gemini 4 Hydrogen",
+   "api": "gemini-4-hydrogen",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Efficient general model for everyday coding and agentic workflows; included on the Free plan and powers Tasks in Gemini.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Nov 2026"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Max output",
+     "64K (up to 1M long decode)"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video, PDF → Text"
+    ],
+    [
+     "Where you can use it",
+     "All Gemini plans, Gemini Enterprise, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Everyday chat, Tasks, agents"
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "api": "gemini-3.8-flash",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Stable Flash model for software engineering, autonomous agents and enterprise workflows; default in Gemini Enterprise.",
+   "fields": [
+    [
+     "Type",
+     "Fast/small"
+    ],
+    [
+     "Released",
+     "Sep 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video → Text"
+    ],
+    [
+     "Where you can use it",
+     "Gemini Enterprise, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Fast agentic work"
+  },
+  {
+   "name": "Gemini 3.5 Flash-Lite / 3.1 Flash-Lite",
+   "api": "gemini-3.5-flash-lite",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Fastest, cheapest models for high-throughput work.",
+   "fields": [
+    [
+     "Type",
+     "Fast/small"
+    ],
+    [
+     "Released",
+     "May 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video → Text"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Bulk classification and extraction"
+  },
+  {
+   "name": "Nano Banana 2.1",
+   "api": "gemini-nano-banana-2.1",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Newest image model with better quality, typography and multi-turn consistency.",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "Oct 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Images"
+    ],
+    [
+     "Where you can use it",
+     "Gemini app, Flow, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Image generation and editing"
+  },
+  {
+   "name": "Nano Banana Pro / 2 / 2 Lite",
+   "api": "gemini-3-pro-image",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Pro for studio-quality 4K visuals and text rendering; 2 for production scale; 2 Lite for speed and cost.",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "Nov 2025"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Images"
+    ],
+    [
+     "Where you can use it",
+     "Gemini app, Workspace, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Designs, infographics, edits"
+  },
+  {
+   "name": "Gemini Omni 1.2 Flash",
+   "api": "gemini-omni-1.2-flash",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Creates and edits videos with native audio, keyframes, extension and character consistency, including avatars.",
+   "fields": [
+    [
+     "Type",
+     "Video"
+    ],
+    [
+     "Released",
+     "May 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "15-second clips"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, video → Video with audio"
+    ],
+    [
+     "Where you can use it",
+     "Gemini app, Flow, Gemini Enterprise, API"
+    ],
+    [
+     "Price",
+     "Plan credits"
+    ]
+   ],
+   "best_for": "Short video creation"
+  },
+  {
+   "name": "Veo 3.1",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Earlier video model still offered in Google AI plans.",
+   "fields": [
+    [
+     "Type",
+     "Video"
+    ],
+    [
+     "Released",
+     "Oct 2025"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Video with audio"
+    ],
+    [
+     "Where you can use it",
+     "Google AI Pro (trial), Ultra"
+    ],
+    [
+     "Price",
+     "Plan credits"
+    ]
+   ],
+   "best_for": "Cinematic clips"
+  },
+  {
+   "name": "Gemini 3.8 Live / Live Extended Thinking",
+   "api": "gemini-3.8-live",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Low-latency voice agent model and a higher-reasoning variant for live conversations.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "Oct 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Audio, video, text → Audio, text"
+    ],
+    [
+     "Where you can use it",
+     "Gemini Live, Live API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Voice agents"
+  },
+  {
+   "name": "Gemini 3.8 Flash TTS / Flash-Lite TTS",
+   "api": "gemini-3.8-flash-tts",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Expressive text-to-speech with voice design in up to 130 languages.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "Oct 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Audio"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Narration and voice output"
+  },
+  {
+   "name": "Gemini 3.5 Transcribe / Live Translate",
+   "api": "gemini-3.5-transcribe",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Speech-to-text with diarization and timestamps, and real-time speech translation in 70+ languages.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Audio → Text, audio"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Transcription and interpretation"
+  },
+  {
+   "name": "Lyria 3.5",
+   "api": "lyria-3.5",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Full-length songs with structure; Lyria 3 Clip for loops; Lyria RealTime for streaming.",
+   "fields": [
+    [
+     "Type",
+     "Music"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "Full songs"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Audio"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Music and audio beds"
+  },
+  {
+   "name": "Gemini Embedding 2",
+   "api": "gemini-embedding-2",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Multimodal embeddings in a single space.",
+   "fields": [
+    [
+     "Type",
+     "Embedding"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, video, audio, PDF → Vectors"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Search and retrieval"
+  },
+  {
+   "name": "Gemini Decision 1",
+   "api": "gemini-decision-1",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Yes/no, choice and score decisions with zero output tokens via the Decisions API.",
+   "fields": [
+    [
+     "Type",
+     "Other"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Decisions"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Routing and classification"
+  },
+  {
+   "name": "Antigravity Agent",
+   "api": "antigravity-preview-09-2026",
+   "status": "Preview",
+   "faded": false,
+   "logos": [
+    {
+     "src": "linux.svg",
+     "alt": "Linux"
+    }
+   ],
+   "desc": "Managed general-purpose agent that runs code, manages files and browses in an isolated Linux sandbox.",
+   "fields": [
+    [
+     "Type",
+     "Agentic/computer use"
+    ],
+    [
+     "Released",
+     "Sep 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Actions"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Hosted autonomous agents"
+  },
+  {
+   "name": "Gemini Deep Research / Deep Research Max",
+   "api": "deep-research-preview-04-2026",
+   "status": "Preview",
+   "faded": false,
+   "logos": [],
+   "desc": "Agent models that plan and run multi-step research into cited, interactive reports.",
+   "fields": [
+    [
+     "Type",
+     "Deep research"
+    ],
+    [
+     "Released",
+     "Apr 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, files, web → Cited reports"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Research reports in your own apps"
+  },
+  {
+   "name": "Genie 3 (Project Genie)",
+   "api": "",
+   "status": "Preview",
+   "faded": false,
+   "logos": [],
+   "desc": "World model that generates explorable environments.",
+   "fields": [
+    [
+     "Type",
+     "Other"
+    ],
+    [
+     "Released",
+     "Jan 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Interactive worlds"
+    ],
+    [
+     "Where you can use it",
+     "Google AI Ultra"
+    ],
+    [
+     "Price",
+     "Included in Ultra"
+    ]
+   ],
+   "best_for": "Experimentation"
+  },
+  {
+   "name": "Gemini Robotics ER 2",
+   "api": "gemini-robotics-er-2-preview",
+   "status": "Preview",
+   "faded": false,
+   "logos": [],
+   "desc": "Embodied reasoning and spatial understanding for robots.",
+   "fields": [
+    [
+     "Type",
+     "Other"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Video, images, text → Plans"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Robotics research"
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "api": "gemini-3.1-pro-preview",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "Early-2026 Pro model for complex problem solving. Leaving the Gemini app picker as of November 2026. Leaving the Gemini app picker as of November 2026. Leaving the Gemini app picker as of November 2026.",
+   "fields": [
+    [
+     "Type",
+     "Reasoning"
+    ],
+    [
+     "Released",
+     "Feb 2026"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video, PDF → Text"
+    ],
+    [
+     "Where you can use it",
+     "API, Google AI Pro"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Existing integrations"
+  },
+  {
+   "name": "Gemini 3.6 Flash / 3.7 Flash",
+   "api": "gemini-3.6-flash",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "Mid-2026 Flash models balancing speed and multimodal skill.",
+   "fields": [
+    [
+     "Type",
+     "Fast/small"
+    ],
+    [
+     "Released",
+     "Jul 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video → Text"
+    ],
+    [
+     "Where you can use it",
+     "Gemini app, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Existing integrations"
+  },
+  {
+   "name": "Gemini 2.5 Pro / 2.5 Flash",
+   "api": "gemini-2.5-pro",
+   "status": "Retired",
+   "faded": true,
+   "logos": [],
+   "desc": "Deprecated; requests reroute to Gemini 3.8 Flash and 3.5 Flash-Lite on Dec 1, 2026.",
+   "fields": [
+    [
+     "Type",
+     "Reasoning"
+    ],
+    [
+     "Released",
+     "Jun 2025"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, audio, video → Text"
+    ],
+    [
+     "Where you can use it",
+     "API (existing users)"
+    ],
+    [
+     "Price",
+     "—"
+    ]
+   ],
+   "best_for": "Migrate off"
+  }
+ ],
+ "models_note": "17 current, 25 listed",
+ "categories": [
+  {
+   "id": "chat",
+   "name": "Chat & everyday assistant"
+  },
+  {
+   "id": "search",
+   "name": "Search & deep research"
+  },
+  {
+   "id": "memory",
+   "name": "Memory & personalization"
+  },
+  {
+   "id": "workspaces",
+   "name": "Projects, spaces & knowledge"
+  },
+  {
+   "id": "files",
+   "name": "Files, data & analysis"
+  },
+  {
+   "id": "create",
+   "name": "Docs, slides, canvases & apps"
+  },
+  {
+   "id": "media",
+   "name": "Images, video, audio & voice"
+  },
+  {
+   "id": "agents",
+   "name": "Agents & automation"
+  },
+  {
+   "id": "custom",
+   "name": "Custom assistants & skills"
+  },
+  {
+   "id": "integrations",
+   "name": "Connectors, plugins & integrations"
+  },
+  {
+   "id": "surfaces",
+   "name": "Apps, devices & surfaces"
+  },
+  {
+   "id": "collab",
+   "name": "Collaboration & sharing"
+  },
+  {
+   "id": "coding",
+   "name": "Coding tools"
+  },
+  {
+   "id": "platform",
+   "name": "API & developer platform"
+  },
+  {
+   "id": "admin",
+   "name": "Admin, governance & analytics"
+  },
+  {
+   "id": "security",
+   "name": "Security, privacy & compliance"
+  },
+  {
+   "id": "health",
+   "name": "Healthcare & life sciences"
+  },
+  {
+   "id": "plans",
+   "name": "Plans, pricing & limits"
+  },
+  {
+   "id": "learning",
+   "name": "Learning, training & community"
+  }
+ ],
+ "features": [
+  {
+   "cat": "chat",
+   "name": "Gemini app",
+   "logos": [
+    {
+     "src": "android.svg",
+     "alt": "Android"
+    },
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [],
+   "desc": "Google's AI assistant on web, Android, iOS, Mac and Windows, grounded in Google Search.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Feb 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Model picker",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Choose Gemini 4 Hydrogen, Neon or Carbon depending on your plan.",
+   "plans": "Model access varies by plan",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Gemini Live",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Real-time voice with camera and screen sharing, now built into chat with app connections and visual answers.",
+   "plans": "All plans",
+   "where": "Mobile · Web",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Daily Brief",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Personalized overview of what matters today from connected apps and chats.",
+   "plans": "Plus, Pro, Ultra",
+   "where": "Web · Mobile",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Interactive responses",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Multi-layer interactive images and narrated Video Overviews for some topics.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Customize menu",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "One place to manage skills and connect 40+ apps.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Deep Think",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Extended reasoning for the hardest science and engineering problems.",
+   "plans": "Google AI Ultra",
+   "where": "Web · Mobile",
+   "date": "Feb 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Mac voice and screen actions",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Dictate with the Fn key and take screen-aware actions anywhere on your Mac.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Chat modes for style and length",
+   "logos": [],
+   "badges": [],
+   "desc": "Set how long and in what style Gemini answers.",
+   "plans": "Workspace Standard and above",
+   "where": "Web",
+   "date": "2026",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Transparent thinking",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Shows the model's reasoning steps in Gemini Enterprise.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Deep Research",
+   "logos": [],
+   "badges": [],
+   "desc": "Multi-step research that browses many sources and returns cited, interactive reports.",
+   "plans": "All plans (limits vary)",
+   "where": "Web · Mobile",
+   "date": "Dec 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "AI Mode in Google Search",
+   "logos": [],
+   "badges": [],
+   "desc": "Gemini-powered Search answers, with Carbon and agentic search on higher plans.",
+   "plans": "All plans (more on Pro and Ultra)",
+   "where": "Web · Mobile",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Gemini Enterprise search",
+   "logos": [],
+   "badges": [],
+   "desc": "Search and chat across connected company data stores with citations.",
+   "plans": "Gemini Enterprise",
+   "where": "Web · Mobile",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://cloud.google.com/gemini-enterprise",
+    "label": "cloud.google.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Personal Intelligence",
+   "logos": [
+    {
+     "src": "gmail.svg",
+     "alt": "Gmail"
+    },
+    {
+     "src": "googlephotos.svg",
+     "alt": "Google Photos"
+    },
+    {
+     "src": "youtube.svg",
+     "alt": "YouTube"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Connect Gmail, Photos, YouTube and Search for personalized help; off by default.",
+   "plans": "Consumer plans",
+   "where": "Web · Mobile",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Memories and import",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Gemini remembers past chats as memories, and you can import memories and chat history from other AI apps.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Gemini Notebook",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Source-grounded research notebooks (formerly NotebookLM) with Audio and Video Overviews, mind maps, reports, quizzes and flashcards.",
+   "plans": "All plans (limits by plan)",
+   "where": "Web · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://notebook.google/",
+    "label": "notebook.google"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Gemini Notebook for business",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Enterprise notebooks with CMEK and VPC Service Controls (renamed from Notebook Enterprise).",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Student hub and study notebooks",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Dedicated student hub and study notebooks on mobile.",
+   "plans": "Students",
+   "where": "Mobile · Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Projects in Gemini Enterprise",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Create and manage projects to organize work.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "File, folder and code uploads",
+   "logos": [],
+   "badges": [],
+   "desc": "Upload documents, images, audio, video, folders and code for analysis.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "May 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Gemini in Sheets",
+   "logos": [
+    {
+     "src": "googlesheets.svg",
+     "alt": "Google Sheets"
+    }
+   ],
+   "badges": [],
+   "desc": "Analyze data, build formulas and run AI on cells in Google Sheets.",
+   "plans": "Workspace Standard and above",
+   "where": "Sheets",
+   "date": "Jun 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Canvas for documents and slides",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Draft and edit documents and slides in Gemini Enterprise.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Canvas",
+   "logos": [
+    {
+     "src": "googledocs.svg",
+     "alt": "Google Docs"
+    }
+   ],
+   "badges": [],
+   "desc": "Co-create documents, code, web apps, infographics and quizzes, and export to Docs.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Mar 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Gemini in Docs, Slides and Gmail",
+   "logos": [
+    {
+     "src": "googledocs.svg",
+     "alt": "Google Docs"
+    },
+    {
+     "src": "googleslides.svg",
+     "alt": "Google Slides"
+    },
+    {
+     "src": "gmail.svg",
+     "alt": "Gmail"
+    }
+   ],
+   "badges": [],
+   "desc": "Help me write, summarize, rewrite and create slides and images inside Workspace apps.",
+   "plans": "Workspace (Gmail all editions; Docs, Slides, Drive, Meet, Chat Standard and above)",
+   "where": "Workspace apps",
+   "date": "Feb 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Google Vids",
+   "logos": [],
+   "badges": [],
+   "desc": "Create work videos with AI scripts, voiceovers and avatars.",
+   "plans": "All Workspace editions",
+   "where": "Web",
+   "date": "Nov 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Google Flow",
+   "logos": [],
+   "badges": [],
+   "desc": "AI filmmaking tool with monthly credits, Gemini Omni Flash and custom tools.",
+   "plans": "Plus, Pro, Ultra (credits vary)",
+   "where": "Web",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Image generation and editing",
+   "logos": [],
+   "badges": [],
+   "desc": "Create and edit images with Nano Banana models in chat.",
+   "plans": "All plans (limits vary)",
+   "where": "Web · Mobile",
+   "date": "Aug 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Gemini Omni video",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Create and edit videos from text, photos and video, including custom AI avatars.",
+   "plans": "Plus, Pro, Ultra",
+   "where": "Web · Mobile",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Veo video generation",
+   "logos": [],
+   "badges": [],
+   "desc": "Generate video with Veo 3.1.",
+   "plans": "Pro (limited trial), Ultra",
+   "where": "Web · Mobile",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Real-time speech translation in Meet",
+   "logos": [
+    {
+     "src": "googlemeet.svg",
+     "alt": "Google Meet"
+    }
+   ],
+   "badges": [],
+   "desc": "Live translated speech in Google Meet calls.",
+   "plans": "Workspace AI Expanded Access add-on",
+   "where": "Meet",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Project Genie",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Explore AI-generated interactive worlds with the Genie 3 world model.",
+   "plans": "Google AI Ultra",
+   "where": "Web",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Gemini Spark",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [
+    "New",
+    "Beta"
+   ],
+   "desc": "24/7 personal AI agent, also in the macOS app for local files and Workspace workflows.",
+   "plans": "Google AI Ultra (US)",
+   "where": "Web · Desktop",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Tasks in Gemini",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Hand off tasks: watch for restocks and price drops, buy with Google Pay after approval, and call US businesses for you. Runs on Gemini 4 Hydrogen.",
+   "plans": "Free in several countries; first on Ultra",
+   "where": "Web · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Text and email Gemini",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Start and steer Tasks by text message or by forwarding an email.",
+   "plans": "US users",
+   "where": "SMS · Email",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Gemini in Chrome auto browse",
+   "logos": [
+    {
+     "src": "googlechrome.svg",
+     "alt": "Chrome"
+    }
+   ],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Gemini browses and completes multi-step tasks in Chrome.",
+   "plans": "Pro, Ultra",
+   "where": "Browser",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Agent Mode",
+   "logos": [],
+   "badges": [
+    "Preview"
+   ],
+   "desc": "Early-access agent that completes multi-step tasks for you.",
+   "plans": "Google AI Ultra",
+   "where": "Web",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": true,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Workspace Studio",
+   "logos": [],
+   "badges": [],
+   "desc": "Build AI agents and automations across Workspace apps without code.",
+   "plans": "All Workspace editions (more with AI Expanded Access)",
+   "where": "Web",
+   "date": "2026",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Workflow Builder",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    },
+    {
+     "src": "notion.svg",
+     "alt": "Notion"
+    },
+    {
+     "src": "salesforce.png",
+     "alt": "Salesforce"
+    },
+    {
+     "src": "confluence.svg",
+     "alt": "Confluence"
+    },
+    {
+     "src": "jira.svg",
+     "alt": "Jira"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Gemini Enterprise's no-code agent and workflow builder (formerly Agent Designer), connecting Teams, Notion, Salesforce, Confluence and Jira.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "A2A agents and A2UI",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Register Agent2Agent agents with rich A2UI interfaces; agents can act as the signed-in user via 3-legged OAuth.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "AlphaEvolve",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Evolutionary coding agent for optimization problems, now on Gemini 4 Argon.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Agent marketplace",
+   "logos": [
+    {
+     "src": "googlecloud.svg",
+     "alt": "Google Cloud"
+    }
+   ],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Find agents in Google Cloud Marketplace with semantic search.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Skills in Gemini",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Reusable, stackable skills you can build from chats; they are replacing Gems over time.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Custom skills for organizations",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Create, upload, share, version and restore skills.",
+   "plans": "Gemini Enterprise; Workspace",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Gems",
+   "logos": [],
+   "badges": [
+    "Legacy"
+   ],
+   "desc": "Custom Gemini experts with saved instructions and files; being replaced by skills.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Aug 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Connected apps",
+   "logos": [
+    {
+     "src": "gmail.svg",
+     "alt": "Gmail"
+    },
+    {
+     "src": "googlecalendar.svg",
+     "alt": "Google Calendar"
+    },
+    {
+     "src": "googledrive.svg",
+     "alt": "Google Drive"
+    },
+    {
+     "src": "googlekeep.svg",
+     "alt": "Google Keep"
+    },
+    {
+     "src": "googlemaps.svg",
+     "alt": "Google Maps"
+    },
+    {
+     "src": "youtube.svg",
+     "alt": "YouTube"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "40+ apps such as Gmail, Calendar, Drive, Keep, Maps, YouTube, Photos, Spotify, WhatsApp, OpenTable, Canva and Instacart.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Gemini Enterprise data stores",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    },
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    },
+    {
+     "src": "onedrive.png",
+     "alt": "Microsoft OneDrive"
+    },
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    },
+    {
+     "src": "salesforce.png",
+     "alt": "Salesforce"
+    },
+    {
+     "src": "github.svg",
+     "alt": "GitHub"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Federated connectors for Microsoft Teams, Outlook, OneDrive and SharePoint, Salesforce, GitHub, Monday, Google Sites, Confluence, Jira, Adobe, S&P Global, D&B, Zapier and more.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Custom MCP server data stores",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Connect your own MCP servers, with VPC connectivity, static egress IPs and citation settings.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Gemini Enterprise for Slack",
+   "logos": [
+    {
+     "src": "slack.png",
+     "alt": "Slack"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Mention Gemini in Slack channels with multi-turn chat.",
+   "plans": "Gemini Enterprise",
+   "where": "Slack",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Microsoft 365 actions",
+   "logos": [
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    },
+    {
+     "src": "onedrive.png",
+     "alt": "Microsoft OneDrive"
+    },
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    },
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Act in Outlook, OneDrive, SharePoint and Teams from Gemini Enterprise.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Gemini for Mac",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Native Mac app with a keyboard shortcut, screen context and Antigravity coding agents built in.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Gemini for Windows",
+   "logos": [
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Windows app with a global Alt + Space shortcut.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Gemini in Chrome",
+   "logos": [
+    {
+     "src": "googlechrome.svg",
+     "alt": "Chrome"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Side panel assistant with Google app integration, image editing and auto browse.",
+   "plans": "All plans (auto browse on Pro and Ultra)",
+   "where": "Browser",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Mobile apps",
+   "logos": [
+    {
+     "src": "android.svg",
+     "alt": "Android"
+    },
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [],
+   "desc": "Gemini on Android and iOS, including the Gemini Enterprise app with team switching.",
+   "plans": "All plans",
+   "where": "Mobile",
+   "date": "Feb 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "collab",
+   "name": "Shared skills and agents",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Share skills and agents with colleagues and transfer agent ownership.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Google Antigravity",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [],
+   "desc": "Agent-first coding environment, with agents in the Gemini macOS app and enterprise gateway support.",
+   "plans": "Free to start; higher limits on Pro and Ultra",
+   "where": "Desktop · IDE",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Gemini Code Assist",
+   "logos": [],
+   "badges": [
+    "New",
+    "Deprecated"
+   ],
+   "desc": "IDE coding assistant; no longer included in new Gemini Enterprise subscriptions, and existing entitlements end Mar 31, 2027.",
+   "plans": "Existing subscriptions",
+   "where": "IDE",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Gemini CLI",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [],
+   "desc": "Open-source terminal coding agent with extensions and MCP.",
+   "plans": "Free with Google account",
+   "where": "CLI",
+   "date": "Jun 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aistudio.google.com/docs/models",
+    "label": "aistudio.google.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Jules",
+   "logos": [
+    {
+     "src": "github.svg",
+     "alt": "GitHub"
+    }
+   ],
+   "badges": [],
+   "desc": "Asynchronous coding agent that works on GitHub repositories.",
+   "plans": "Free and paid tiers",
+   "where": "Web",
+   "date": "Aug 2025",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aistudio.google.com/docs/models",
+    "label": "aistudio.google.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Gemini API and Google AI Studio",
+   "logos": [],
+   "badges": [],
+   "desc": "Build with Gemini models, free to start with paid upgrades for higher limits.",
+   "plans": "Developers",
+   "where": "API · Web",
+   "date": "Dec 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aistudio.google.com/docs/models",
+    "label": "aistudio.google.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Deep Research API",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Run Deep Research and Deep Research Max as agents from your own app.",
+   "plans": "Developers",
+   "where": "API",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://aistudio.google.com/docs/models",
+    "label": "aistudio.google.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Decisions API",
+   "logos": [],
+   "badges": [],
+   "desc": "Get yes/no, choice and score decisions without output tokens.",
+   "plans": "Developers",
+   "where": "API",
+   "date": "2026",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aistudio.google.com/docs/models",
+    "label": "aistudio.google.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Live API",
+   "logos": [],
+   "badges": [],
+   "desc": "Build real-time voice and video agents.",
+   "plans": "Developers",
+   "where": "API",
+   "date": "Dec 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aistudio.google.com/docs/models",
+    "label": "aistudio.google.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Gemini platform (pay as you go)",
+   "logos": [],
+   "badges": [],
+   "desc": "Usage-based enterprise access to Gemini models.",
+   "plans": "Google Cloud customers",
+   "where": "API",
+   "date": "2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/subscriptions/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Usage quotas and pay-as-you-go",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Single-user quota limits, pay-as-you-go above quota, prepaid credits and spend limits.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Granular IAM controls",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Fine-grained access to apps and data stores; model availability follows resource location policies.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "User data export",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Export user data as CSV.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Agent monitoring",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Latency, error-rate views and OpenTelemetry-style tracing for agents and connectors.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Workspace admin controls for Gemini",
+   "logos": [],
+   "badges": [],
+   "desc": "Turn Gemini features on or off by organizational unit.",
+   "plans": "Workspace",
+   "where": "Admin console",
+   "date": "Feb 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Workspace data protections",
+   "logos": [],
+   "badges": [],
+   "desc": "Workspace content used with Gemini isn't used for training and isn't reviewed by humans.",
+   "plans": "Workspace and Gemini Enterprise",
+   "where": "All",
+   "date": "Feb 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://support.google.com/a/answer/15706919",
+    "label": "support.google.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Vault and eDiscovery",
+   "logos": [],
+   "badges": [],
+   "desc": "Retain, hold and search Gemini activity.",
+   "plans": "Workspace Business Plus, Enterprise",
+   "where": "Admin console",
+   "date": "Jun 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "DLP and context-aware access",
+   "logos": [
+    {
+     "src": "googledrive.svg",
+     "alt": "Google Drive"
+    }
+   ],
+   "badges": [],
+   "desc": "Data loss prevention, context-aware access, data regions and AI classification for Drive.",
+   "plans": "Workspace Enterprise",
+   "where": "Admin console",
+   "date": "Jun 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "CMEK and VPC Service Controls",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Customer-managed key rotation and VPC-SC for Gemini Enterprise and Gemini Notebook.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "FedRAMP High data stores",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Federated data stores in Assured Workloads with FedRAMP High.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Sensitive Data Protection policies",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Content policies that detect and protect sensitive data.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "HIPAA BAA coverage",
+   "logos": [],
+   "badges": [],
+   "desc": "Google's Workspace BAA covers Gemini in Workspace and the Gemini app and notebooks for Workspace accounts; consumer Gemini isn't covered.",
+   "plans": "Workspace and Gemini Enterprise (with BAA)",
+   "where": "All",
+   "date": "Nov 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/terms/2015/1/hipaa_functionality/",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Health AI Developer Foundations",
+   "logos": [],
+   "badges": [],
+   "desc": "Open health models such as MedGemma for building medical AI apps.",
+   "plans": "Developers",
+   "where": "API",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.google.com/health-ai-developer-foundations",
+    "label": "developers.google.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Clinical Trials data store",
+   "logos": [],
+   "badges": [
+    "New",
+    "Limited"
+   ],
+   "desc": "Clinical-trials data connector for Gemini Enterprise.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "Tasks in Gemini free",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Tasks became free of charge in several countries on Nov 17, 2026.",
+   "plans": "Free",
+   "where": "All",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "Free AI plan for students",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "One year of Google AI Pro free for US students, or AI Plus in 140+ countries.",
+   "plans": "Students",
+   "where": "All",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Google Skills",
+   "logos": [],
+   "badges": [],
+   "desc": "Google's learning platform for AI courses and labs.",
+   "plans": "Free and paid",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.skills.google/",
+    "label": "skills.google"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Workspace learning center",
+   "logos": [],
+   "badges": [],
+   "desc": "Guides and prompting tips for Gemini in Workspace.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Feb 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workspace.google.com/pricing",
+    "label": "workspace.google.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Gemini 4 Neon",
+   "logos": [
+    {
+     "src": "gemini.png",
+     "alt": "Gemini"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "New mid-tier model, shown as \"Deeper analysis\" in the picker. It replaced Argon in the Gemini app, and Tasks in Gemini can run on it.",
+   "plans": "Google AI Pro, Ultra; Gemini for business; Gemini Enterprise",
+   "where": "Web · Mobile · API",
+   "date": "Nov 2026",
+   "extra": [
+    "In Gemini Enterprise since Nov 18; an admin turns it on"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "label": "blog.google"
+   },
+   "added": "2026-11-23",
+   "source2": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   },
+   "updated": "2026-12-02"
+  },
+  {
+   "cat": "agents",
+   "name": "Computer use on Mac",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "macOS"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Gemini clicks, types and fills in forms across Mac apps and websites in its own window, and pauses for logins, payments and sensitive actions.",
+   "plans": "Google AI Plus, Pro, Ultra (US, English)",
+   "where": "Mac app",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://gemini.google/release-notes/",
+    "label": "gemini.google"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "security",
+   "name": "Gemini 4 Neon for cyber",
+   "logos": [],
+   "badges": [
+    "New",
+    "Limited"
+   ],
+   "desc": "A version of Neon for vetted security defenders, through the Fairwind Program.",
+   "plans": "By request (Google Cloud account team)",
+   "where": "API",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "label": "blog.google"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "integrations",
+   "name": "Microsoft 365 data store",
+   "logos": [
+    {
+     "src": "sharepoint.png",
+     "alt": "SharePoint"
+    },
+    {
+     "src": "outlook.png",
+     "alt": "Outlook"
+    },
+    {
+     "src": "teams.png",
+     "alt": "Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "One connection gives Gemini Enterprise SharePoint, OneDrive, Excel, Outlook mail, calendar, contacts and tasks, Teams, and Entra users and groups, replacing separate data stores. It can also send mail, schedule meetings, share files and post in Teams once an admin turns those actions on.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "integrations",
+   "name": "More third-party data stores",
+   "logos": [
+    {
+     "src": "asana.svg",
+     "alt": "Asana"
+    },
+    {
+     "src": "gitlab.svg",
+     "alt": "GitLab"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Gemini Enterprise made 82 more third-party data stores generally available on November 20, including Asana, Egnyte, GitLab, Hugging Face, Linear, Open Targets, PagerDuty, SurveyMonkey, Webex and Zapier, and added Datadog on December 1.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "create",
+   "name": "Web apps in Canvas for business",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Describe an app, dashboard or prototype and Canvas in Gemini Enterprise builds a working single-page web app you can preview, edit, export and share.",
+   "plans": "Gemini Enterprise",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "admin",
+   "name": "Workspace connector actions",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "In the Google Calendar, Chat, Drive and Gmail connectors, read-only actions are on by default, and actions that change data stay off until an admin turns them on.",
+   "plans": "Gemini Enterprise",
+   "where": "Admin console",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+    "label": "docs.cloud.google.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "platform",
+   "name": "Workspace MCP servers and CLI",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "MCP"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Google-hosted MCP servers and an official Workspace command-line tool, now generally available, let outside AI agents work with Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat and Tasks under admin controls, with confirmations and audit logs. From February 1, 2027, agents must use them instead of the regular Workspace APIs.",
+   "plans": "Google Workspace",
+   "where": "API · CLI",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "label": "workspaceupdates.googleblog.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "workspaces",
+   "name": "Interactive sites in Gemini Notebook",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Type \"make me a site\" in a notebook to turn your sources into an interactive explainer, dashboard or tracker you can open and share.",
+   "plans": "Workspace and personal accounts (18+)",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html",
+    "label": "workspaceupdates.googleblog.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "learning",
+   "name": "Flashcard upgrades in Gemini Notebook",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Flashcards now pull in images from your sources, offer a stopwatch for timed practice, and can remind you to review on the mobile app.",
+   "plans": "Gemini Notebook users",
+   "where": "Web · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+    "label": "workspaceupdates.googleblog.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "create",
+   "name": "Reusable media in Google Vids",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Images, video and audio you use when generating video with Gemini Omni are saved in an Assets section, so you can reuse them in later videos in the same project.",
+   "plans": "Workspace Business, Enterprise and Education plans",
+   "where": "Google Vids",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
+    "label": "workspaceupdates.googleblog.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "admin",
+   "name": "Workspace Studio data regions and sharing controls",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Workspace Studio flows now follow US or EU data region rules, and admins can stop flows from emailing, posting or editing shared files on behalf of users.",
+   "plans": "Workspace Business, Enterprise and Education plans",
+   "where": "Admin console",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
+    "label": "workspaceupdates.googleblog.com"
+   },
+   "added": "2026-12-02",
+   "source2": {
+    "url": "https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html",
+    "label": "workspaceupdates.googleblog.com"
+   }
+  }
+ ],
+ "short": "The Gemini app, Gemini in Workspace and Gemini Enterprise agents.",
+ "hipaa_chip": "HIPAA: BAA via Workspace",
+ "accent": "#4F5BD5"
+}

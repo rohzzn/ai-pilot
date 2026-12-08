@@ -1,0 +1,51 @@
+pmid,decision,reason
+99100001,include,Full text: ED and ward; Non-randomized controlled study; HFNC 22/180 vs low-flow 35/175 escalations. Abstract confirms concurrent controls.
+99100002,exclude,Export: Single-arm series; no concurrent low-flow control.
+99100003,exclude,Full text: Retracted trial: notice 99100027 reports unverifiable outcomes and a registration mismatch.
+99100004,exclude,Full text: ICU-only population.
+99100005,exclude,Export: Letter without group outcome counts.
+99100006,exclude,"Export: Croup, not bronchiolitis."
+99100007,include,Full text: Ward; RCT; HFNC 27/210 vs low-flow 44/206 escalations.
+99100008,exclude,Export: Review; no original patient data.
+99100009,exclude,Export: School-age children with asthma.
+99100010,exclude,Export: Commentary or editorial; no original data.
+99100011,exclude,Export: Conference abstract indexed as a letter; no group outcome counts.
+99100012,exclude,Export: Trial protocol; recruitment had not begun.
+99100013,exclude,Export: Single-arm series; no concurrent low-flow control.
+99100014,include,Full text: Ward; RCT; HFNC 18/120 vs low-flow 30/118 escalations.
+99100015,exclude,"Export: Piglet model, not patients."
+99100016,exclude,Export: ICU-only population.
+99100017,exclude,Export: Review; no original patient data.
+99100018,exclude,Full text: CPAP comparator; no standard low-flow arm.
+99100019,exclude,Full text: CPAP comparator; no standard low-flow arm.
+99100020,exclude,Full text: ICU-only population.
+99100021,include,"Full text: ED; RCT; HFNC 21/94 vs low-flow 23/96 escalations. Corrected HFNC count, not the abstract’s 12/94."
+99100022,exclude,"Export: Laboratory lung model, not patients."
+99100023,include,Full text: Ward; RCT; HFNC 9/60 vs low-flow 11/62 escalations.
+99100024,include,Full text: Ward; RCT; HFNC 10/75 vs low-flow 16/76 escalations.
+99100025,exclude,"Export: Cost, workload or comfort reported; no escalation counts."
+99100026,exclude,Export: Commentary or editorial; no original data.
+99100027,exclude,Export: Retraction notice for 99100003; not an outcome study.
+99100028,exclude,Export: CPAP comparator; no standard low-flow arm.
+99100029,exclude,Export: ICU-only population.
+99100030,exclude,Export: Qualitative study without clinical outcomes.
+99100031,exclude,Export: ICU-only population.
+99100032,exclude,"Full text: Secondary TIDE-HF report; same participants, registration and counts as 99100040. Linked, not pooled separately."
+99100033,include,Full text: Ward; Retrospective cohort; HFNC 40/350 vs low-flow 70/340 escalations. Abstract confirms concurrent controls.
+99100034,exclude,"Export: Cost, workload or comfort reported; no escalation counts."
+99100035,include,Full text: Ward; Prospective cohort; HFNC 15/140 vs low-flow 18/150 escalations. Abstract confirms concurrent controls.
+99100036,exclude,Export: Qualitative study without clinical outcomes.
+99100037,exclude,Full text: ICU-only population.
+99100038,include,Full text: ED and ward; RCT; HFNC 32/290 vs low-flow 61/296 escalations.
+99100039,exclude,"Export: Adolescents with respiratory failure, not infant bronchiolitis."
+99100040,include,Full text: Ward; Multicentre RCT; HFNC 45/480 vs low-flow 86/472 escalations. Primary TIDE-HF report; 99100032 linked only.
+99100041,include,Full text: ED; RCT; HFNC 14/101 vs low-flow 22/99 escalations.
+99100042,exclude,Export: Review; no original patient data.
+99100043,exclude,Export: Pneumonia in children aged 2–10 years.
+99100044,exclude,Full text: CPAP comparator; no standard low-flow arm.
+99100045,exclude,"Export: Cost, workload or comfort reported; no escalation counts."
+99100046,exclude,Export: Economic decision model; no original patient data.
+99100047,exclude,Export: Review; no original patient data.
+99100048,exclude,"Export: Adult population, not infant bronchiolitis."
+99100049,exclude,Export: Single-arm series; no concurrent low-flow control.
+99100050,exclude,"Export: Adult population, not infant bronchiolitis."

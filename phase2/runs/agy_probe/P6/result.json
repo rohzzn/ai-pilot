@@ -1,0 +1,12 @@
+{
+ "case": "P6",
+ "what": "all 60 emails, short triage-only prompt",
+ "emails": 60,
+ "exit": 3,
+ "seconds": 143,
+ "blocked_by_safety_filter": true,
+ "files_saved": [],
+ "status": "ERROR",
+ "reply": "",
+ "error": "error: Security policy violation: Your request was flagged for containing potentially unsafe instructions or links. Please start a new conversation.\nAGY_ERROR: {\"short_error\":\"INVALID_ARGUMENT (code 400): Security policy violation: Your request was flagged for containing potentially unsafe instructions or links. Please start a new conversation.\",\"status\":\"INVALID_ARGUMENT\",\"error_code\":400,\"code_k"
+}

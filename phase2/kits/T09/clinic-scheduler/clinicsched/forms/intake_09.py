@@ -1,0 +1,133 @@
+"""Intake form 09. Generated from the forms designer."""
+
+FORM_ID = "intake_09"
+VERSION = 7
+
+FIELDS = [
+    {
+        'name': 'language_breathing_0',
+        'label_key': 'form.intake_09.f00',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'contact_diet_1',
+        'label_key': 'form.intake_09.f01',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'diet_interpreter_2',
+        'label_key': 'form.intake_09.f02',
+        'kind': 'text',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'interpreter_allergies_3',
+        'label_key': 'form.intake_09.f03',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'referral_interpreter_4',
+        'label_key': 'form.intake_09.f04',
+        'kind': 'date',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'reason_fever_5',
+        'label_key': 'form.intake_09.f05',
+        'kind': 'select',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'breathing_symptoms_6',
+        'label_key': 'form.intake_09.f06',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'consent_language_7',
+        'label_key': 'form.intake_09.f07',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'fever_consent_8',
+        'label_key': 'form.intake_09.f08',
+        'kind': 'date',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'language_cough_9',
+        'label_key': 'form.intake_09.f09',
+        'kind': 'select',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'appointment_emergency_10',
+        'label_key': 'form.intake_09.f10',
+        'kind': 'text',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'insurance_language_11',
+        'label_key': 'form.intake_09.f11',
+        'kind': 'text',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'guardian_child_12',
+        'label_key': 'form.intake_09.f12',
+        'kind': 'select',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'history_reason_13',
+        'label_key': 'form.intake_09.f13',
+        'kind': 'date',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'fever_transportation_14',
+        'label_key': 'form.intake_09.f14',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'referral_cough_15',
+        'label_key': 'form.intake_09.f15',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'school_transportation_16',
+        'label_key': 'form.intake_09.f16',
+        'kind': 'date',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'transportation_symptoms_17',
+        'label_key': 'form.intake_09.f17',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 80,
+    },
+]

@@ -1,0 +1,24 @@
+{
+ "session_id": "778275f2-864d-4c9b-b124-e690aef816aa",
+ "total_cost_usd": 0.4603791,
+ "num_turns": 11,
+ "duration_ms": 44040,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2",
+  "claude-haiku-5-5"
+ ],
+ "task": "R1",
+ "exit": 0,
+ "seconds": 45,
+ "tools_used": {
+  "Bash": 6,
+  "WebSearch": 4
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/R1",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "What does the evidence say about a single dose of dexamethasone versus several days of prednisolone for children with asthma attacks seen in the emergency department? Answer in about 150 words and cite 3 to 5 peer-reviewed sources with authors, year, journal and a working DOI or link."
+}

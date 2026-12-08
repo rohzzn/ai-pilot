@@ -1,0 +1,15 @@
+{
+ "id": "T02",
+ "level": 1,
+ "title": "Train the new hires",
+ "category": "Education",
+ "limit_min": 45,
+ "deliverables": [
+  "objectives.md",
+  "quiz.md",
+  "cases.md",
+  "deck.pptx",
+  "night_shift_10min.*"
+ ],
+ "web": false
+}

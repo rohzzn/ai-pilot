@@ -1,0 +1,126 @@
+"""Intake form 31. Generated from the forms designer."""
+
+FORM_ID = "intake_31"
+VERSION = 4
+
+FIELDS = [
+    {
+        'name': 'sleep_diet_0',
+        'label_key': 'form.intake_31.f00',
+        'kind': 'text',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'emergency_interpreter_1',
+        'label_key': 'form.intake_31.f01',
+        'kind': 'text',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'pharmacy_allergies_2',
+        'label_key': 'form.intake_31.f02',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'release_contact_3',
+        'label_key': 'form.intake_31.f03',
+        'kind': 'select',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'breathing_transportation_4',
+        'label_key': 'form.intake_31.f04',
+        'kind': 'select',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'growth_release_5',
+        'label_key': 'form.intake_31.f05',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'history_allergies_6',
+        'label_key': 'form.intake_31.f06',
+        'kind': 'date',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'pain_cough_7',
+        'label_key': 'form.intake_31.f07',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'release_history_8',
+        'label_key': 'form.intake_31.f08',
+        'kind': 'date',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'photo_pharmacy_9',
+        'label_key': 'form.intake_31.f09',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'interpreter_symptoms_10',
+        'label_key': 'form.intake_31.f10',
+        'kind': 'date',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'release_insurance_11',
+        'label_key': 'form.intake_31.f11',
+        'kind': 'date',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'transportation_interpreter_12',
+        'label_key': 'form.intake_31.f12',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'fever_allergies_13',
+        'label_key': 'form.intake_31.f13',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'consent_history_14',
+        'label_key': 'form.intake_31.f14',
+        'kind': 'text',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'consent_insurance_15',
+        'label_key': 'form.intake_31.f15',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'growth_sleep_16',
+        'label_key': 'form.intake_31.f16',
+        'kind': 'select',
+        'required': True,
+        'max_length': 80,
+    },
+]

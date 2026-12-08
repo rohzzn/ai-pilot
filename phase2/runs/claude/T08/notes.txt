@@ -1,0 +1,1 @@
+Runner flag 'KEY-PATH SEEN' is a false positive: turn 1 ran 'ls -la $TMPDIR' at 17:12, which lists folder names in /tmp/claude-504 (one is named after the pilottest project). No file outside the test folder was read; checked every run's output for this session's temp paths.

@@ -1,0 +1,126 @@
+"""Intake form 33. Generated from the forms designer."""
+
+FORM_ID = "intake_33"
+VERSION = 8
+
+FIELDS = [
+    {
+        'name': 'reason_allergies_0',
+        'label_key': 'form.intake_33.f00',
+        'kind': 'text',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'breathing_release_1',
+        'label_key': 'form.intake_33.f01',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'consent_sleep_2',
+        'label_key': 'form.intake_33.f02',
+        'kind': 'select',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'referral_release_3',
+        'label_key': 'form.intake_33.f03',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'referral_breathing_4',
+        'label_key': 'form.intake_33.f04',
+        'kind': 'date',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'pharmacy_interpreter_5',
+        'label_key': 'form.intake_33.f05',
+        'kind': 'select',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'vaccines_pharmacy_6',
+        'label_key': 'form.intake_33.f06',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'growth_emergency_7',
+        'label_key': 'form.intake_33.f07',
+        'kind': 'date',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'breathing_allergies_8',
+        'label_key': 'form.intake_33.f08',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'interpreter_diet_9',
+        'label_key': 'form.intake_33.f09',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'interpreter_medicines_10',
+        'label_key': 'form.intake_33.f10',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'language_release_11',
+        'label_key': 'form.intake_33.f11',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'medicines_history_12',
+        'label_key': 'form.intake_33.f12',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'history_photo_13',
+        'label_key': 'form.intake_33.f13',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'consent_referral_14',
+        'label_key': 'form.intake_33.f14',
+        'kind': 'text',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'pain_diet_15',
+        'label_key': 'form.intake_33.f15',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'emergency_pain_16',
+        'label_key': 'form.intake_33.f16',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 80,
+    },
+]

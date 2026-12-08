@@ -1,0 +1,4362 @@
+{
+ "slug": "chatgpt",
+ "logo": "openai.png",
+ "tint": "#E2F3EC",
+ "name": "ChatGPT",
+ "vendor": "OpenAI",
+ "tagline": "ChatGPT, Codex and always-on dot agents, running on OpenAI's GPT-6 models.",
+ "hipaa_short": "BAA available",
+ "what": "OpenAI's assistant on web, desktop (Mac, Windows and a Linux preview) and mobile. One app now combines chat, long-running ChatGPT Work, the Codex coding agent and persistent dot agents. Organizations deploy ChatGPT Business, Enterprise or Edu with SSO, SCIM and compliance tools. Health systems can buy ChatGPT for Healthcare, and verified US clinicians get ChatGPT for Clinicians free.",
+ "works_on": [
+  {
+   "label": "Web",
+   "logo": null
+  },
+  {
+   "label": "macOS and iOS",
+   "logo": "apple.svg"
+  },
+  {
+   "label": "Windows",
+   "logo": "windows.png"
+  },
+  {
+   "label": "Linux (preview)",
+   "logo": "linux.svg"
+  },
+  {
+   "label": "Android",
+   "logo": "android.svg"
+  },
+  {
+   "label": "Chrome",
+   "logo": "googlechrome.svg"
+  },
+  {
+   "label": "Edge",
+   "logo": "edge.png"
+  },
+  {
+   "label": "Slack",
+   "logo": "slack.png"
+  },
+  {
+   "label": "Teams",
+   "logo": "teams.png"
+  },
+  {
+   "label": "VS Code",
+   "logo": "vscode.png"
+  },
+  {
+   "label": "GitHub",
+   "logo": "github.svg"
+  },
+  {
+   "label": "Amazon Bedrock",
+   "logo": "aws.png"
+  },
+  {
+   "label": "Microsoft Foundry",
+   "logo": "microsoft.png"
+  }
+ ],
+ "highlights": [
+  "GPT-6.2 Astra and Sol with about 1M-token context",
+  "ChatGPT Work for multi-hour agent tasks",
+  "Dots: always-on agents with their own cloud computer",
+  "Codex coding agent built into the desktop app",
+  "Space, Pages and Sites for shared work",
+  "Plugins, connectors and apps built on MCP",
+  "ChatGPT for Healthcare with cited clinical search",
+  "Free ChatGPT for Clinicians for verified US clinicians"
+ ],
+ "plans": [
+  {
+   "name": "Free",
+   "price": "$0",
+   "unit": "",
+   "note": "",
+   "desc": "Luna-class default model with limited usage. Shows ads."
+  },
+  {
+   "name": "Go",
+   "price": "$8",
+   "unit": "month",
+   "note": "",
+   "desc": "More usage than Free. Shows ads."
+  },
+  {
+   "name": "Plus",
+   "price": "$20",
+   "unit": "month",
+   "note": "",
+   "desc": "Ad-free, with newer models, deep research, agent features and Codex."
+  },
+  {
+   "name": "Pro",
+   "price": "$100–$500",
+   "unit": "month",
+   "note": "Pro 100, Pro 200 or Pro 500",
+   "desc": "Highest limits, GPT-6 Pro and dots. Pro 500 adds Ultrafast mode."
+  },
+  {
+   "name": "Business · Standard seat",
+   "price": "$25",
+   "unit": "seat / month",
+   "note": "$20 billed yearly · 2-seat minimum",
+   "desc": "Shared workspace, connectors and SSO. No training on your data."
+  },
+  {
+   "name": "Business · Premium seat",
+   "price": "$125",
+   "unit": "seat / month",
+   "note": "$100 billed yearly",
+   "desc": "5× Standard usage, plus dots."
+  },
+  {
+   "name": "Enterprise and Edu",
+   "price": "Contact sales",
+   "unit": "",
+   "note": "",
+   "desc": "SCIM, role-based access, Compliance API, customer-managed keys and data residency, on a shared credit pool with no per-seat caps."
+  },
+  {
+   "name": "ChatGPT for Healthcare",
+   "price": "Contact sales",
+   "unit": "",
+   "note": "",
+   "desc": "Enterprise plus clinical search with citations, clinical templates, CME tracking and a BAA."
+  },
+  {
+   "name": "ChatGPT for Clinicians",
+   "price": "Free",
+   "unit": "",
+   "note": "Verified US clinicians",
+   "desc": "Clinical search and BAA support for clinicians authorized to sign one."
+  }
+ ],
+ "hipaa": {
+  "status": "BAA available",
+  "text": "OpenAI signs a BAA for eligible products only: ChatGPT for Healthcare, Enterprise and Edu (sales-managed), ChatGPT for Clinicians for verified clinicians, and the API with zero data retention. Improved memory is off by default and isn't covered."
+ },
+ "good_to_know": [
+  "Free and Go show ads; Plus and above are ad-free.",
+  "Advanced and Standard Voice retire on December 11, 2026, replaced by GPT-Live voice.",
+  "GPT-5.5 left ChatGPT on October 14, 2026, but is still in the API.",
+  "Business needs at least two seats; Enterprise and Healthcare draw on a shared credit pool.",
+  "These list prices come from public reporting because OpenAI's pricing page couldn't be read. Confirm them before budgeting."
+ ],
+ "models": [
+  {
+   "name": "GPT-6.2 Astra",
+   "api": "gpt-6.2-astra",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "OpenAI's recommended flagship for the hardest reasoning, coding and agentic work; effort from low to max; functions, web search, file search and computer use.",
+   "fields": [
+    [
+     "Type",
+     "Flagship"
+    ],
+    [
+     "Released",
+     "Nov 2026"
+    ],
+    [
+     "Context window",
+     "1.05M tokens"
+    ],
+    [
+     "Max output",
+     "128K"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "ChatGPT (Work), Codex, API"
+    ],
+    [
+     "Price",
+     "$8 in / $40 out per 1M tokens"
+    ]
+   ],
+   "best_for": "Complex analysis, long projects, hard coding"
+  },
+  {
+   "name": "GPT-6 Pro",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Highest-effort reasoning mode in ChatGPT; since Oct 2026 faster, better at tool use and able to run parallel agents.",
+   "fields": [
+    [
+     "Type",
+     "Reasoning"
+    ],
+    [
+     "Released",
+     "Sep 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, files → Text"
+    ],
+    [
+     "Where you can use it",
+     "ChatGPT Pro"
+    ],
+    [
+     "Price",
+     "Included in Pro plans"
+    ]
+   ],
+   "best_for": "The hardest research and expert problems"
+  },
+  {
+   "name": "GPT-6.2 Sol",
+   "api": "gpt-6.2-sol",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Balances intelligence and cost for everyday coding and writing; same tool set and effort levels as Astra.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Nov 2026"
+    ],
+    [
+     "Context window",
+     "1.05M tokens"
+    ],
+    [
+     "Max output",
+     "128K"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "ChatGPT, Codex, API"
+    ],
+    [
+     "Price",
+     "$2 in / $10 out per 1M tokens"
+    ]
+   ],
+   "best_for": "Daily writing, coding and analysis at scale"
+  },
+  {
+   "name": "GPT-6.1 Terra",
+   "api": "gpt-6.1-terra",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Mid-tier model tuned for visual reasoning, computer use and writing; supports a no-reasoning setting for speed.",
+   "fields": [
+    [
+     "Type",
+     "Agentic/computer use"
+    ],
+    [
+     "Released",
+     "Oct 2026"
+    ],
+    [
+     "Context window",
+     "1.05M tokens"
+    ],
+    [
+     "Max output",
+     "128K"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "ChatGPT Work, Codex, API"
+    ],
+    [
+     "Price",
+     "$1 in / $5 out per 1M tokens"
+    ]
+   ],
+   "best_for": "Screen and visual tasks, computer-use agents"
+  },
+  {
+   "name": "GPT-6 Luna",
+   "api": "gpt-6-luna",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Mini-class model for cost-sensitive, high-volume work; the Luna class is the default on Free and Go.",
+   "fields": [
+    [
+     "Type",
+     "Fast/small"
+    ],
+    [
+     "Released",
+     "Sep 2026"
+    ],
+    [
+     "Context window",
+     "1.05M tokens"
+    ],
+    [
+     "Max output",
+     "128K"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "ChatGPT (Free/Go default class), Codex, API"
+    ],
+    [
+     "Price",
+     "$0.10 in / $0.50 out per 1M tokens"
+    ]
+   ],
+   "best_for": "Classification, extraction, high-volume chat"
+  },
+  {
+   "name": "gpt-oss-120b / gpt-oss-20b",
+   "api": "gpt-oss-120b",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "desc": "Apache-2.0 open-weight reasoning models you can run on your own infrastructure (also on Bedrock and other clouds).",
+   "fields": [
+    [
+     "Type",
+     "Open-weight"
+    ],
+    [
+     "Released",
+     "Aug 2025"
+    ],
+    [
+     "Context window",
+     "128K"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Text"
+    ],
+    [
+     "Where you can use it",
+     "Hugging Face, cloud marketplaces"
+    ],
+    [
+     "Price",
+     "Free weights"
+    ]
+   ],
+   "best_for": "Self-hosted or on-premises use"
+  },
+  {
+   "name": "GPT-Image-2.6 Sunburst",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Detailed image generation and editing; powers Images 2.6 in ChatGPT (better detail preservation, GIFs, saved references).",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "Nov 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Images, GIFs"
+    ],
+    [
+     "Where you can use it",
+     "ChatGPT, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "High-fidelity visuals and edits"
+  },
+  {
+   "name": "GPT-Image-2.6 Flare",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Fast image generation and editing for quick iteration.",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "Nov 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Images"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Rapid drafts and variations"
+  },
+  {
+   "name": "GPT-Live-1",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Natural, expressive voice conversation with smooth interruption handling; powers ChatGPT Voice.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "Jul 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Audio, text → Audio, text"
+    ],
+    [
+     "Where you can use it",
+     "ChatGPT Voice, API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Voice assistants and phone agents"
+  },
+  {
+   "name": "GPT-Realtime-2.1 / 2.1 mini",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Realtime reasoning voice models with tool use; mini is cheaper and faster.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Audio, text → Audio, text"
+    ],
+    [
+     "Where you can use it",
+     "API (Realtime)"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Voice agents that call tools"
+  },
+  {
+   "name": "GPT-Realtime-Translate",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Streaming speech-to-speech translation.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Audio → Audio"
+    ],
+    [
+     "Where you can use it",
+     "API (Realtime)"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Live interpretation"
+  },
+  {
+   "name": "GPT-Transcribe / GPT-Live-Transcribe / GPT-Realtime-Whisper",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "High-accuracy file transcription, low-latency live transcription and streaming speech-to-text.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Audio → Text"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Dictation, meeting notes, captions"
+  },
+  {
+   "name": "GPT-Rosalind",
+   "api": "",
+   "status": "Preview",
+   "faded": false,
+   "logos": [],
+   "desc": "Life-sciences reasoning model available to approved organizations.",
+   "fields": [
+    [
+     "Type",
+     "Health/science"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Text"
+    ],
+    [
+     "Where you can use it",
+     "API (approved orgs)"
+    ],
+    [
+     "Price",
+     "On request"
+    ]
+   ],
+   "best_for": "Biology and drug-discovery research"
+  },
+  {
+   "name": "GPT-6 Cyber / GPT-5.6 Cyber",
+   "api": "",
+   "status": "Preview",
+   "faded": false,
+   "logos": [],
+   "desc": "Daybreak security models for authorized vulnerability research, reproduction and fix verification; gated access tiers (Daybreak Blue and Red).",
+   "fields": [
+    [
+     "Type",
+     "Other"
+    ],
+    [
+     "Released",
+     "Aug 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, code → Text"
+    ],
+    [
+     "Where you can use it",
+     "API (approved orgs)"
+    ],
+    [
+     "Price",
+     "On request"
+    ]
+   ],
+   "best_for": "Authorized security teams"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "api": "gpt-6-astra",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "First GPT-6 flagship for demanding work in Codex and ChatGPT Work; superseded by GPT-6.2 Astra.",
+   "fields": [
+    [
+     "Type",
+     "Flagship"
+    ],
+    [
+     "Released",
+     "Aug 2026"
+    ],
+    [
+     "Context window",
+     "1.05M tokens"
+    ],
+    [
+     "Max output",
+     "128K"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "API, Codex"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Existing integrations"
+  },
+  {
+   "name": "GPT-5.5",
+   "api": "gpt-5.5",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "Retired from ChatGPT and Codex on Oct 14, 2026; still available in the API.",
+   "fields": [
+    [
+     "Type",
+     "Flagship"
+    ],
+    [
+     "Released",
+     "Apr 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "API-only legacy use"
+  },
+  {
+   "name": "GPT-6.1 Sol",
+   "api": "gpt-6.1-sol",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "DevDay 2026 model for complex work, with Ultrafast mode on Pro 500 and eligible Enterprise/Edu; superseded by GPT-6.2 Sol.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Sep 2026"
+    ],
+    [
+     "Context window",
+     "1.05M tokens"
+    ],
+    [
+     "Max output",
+     "128K"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "API, Codex"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Existing integrations"
+  },
+  {
+   "name": "GPT-5.6 Sol / Terra / Luna",
+   "api": "gpt-5.6-sol",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "desc": "Mid-2026 family; Luna was the Free/Go default from Aug 2026; prices cut 20% (Terra) and 80% (Luna) in July. Also offered on Amazon Bedrock.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Jul 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "API, Amazon Bedrock"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Existing integrations"
+  },
+  {
+   "name": "GPT-Image-2.5 Sunburst / Flare",
+   "api": "",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "Previous image generation; Sunburst for quality, Flare for speed.",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Images"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Existing integrations"
+  },
+  {
+   "name": "GPT-Realtime-2 / GPT-Realtime-1.5",
+   "api": "",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [],
+   "desc": "Earlier realtime voice models.",
+   "fields": [
+    [
+     "Type",
+     "Audio/voice"
+    ],
+    [
+     "Released",
+     "2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Audio, text → Audio, text"
+    ],
+    [
+     "Where you can use it",
+     "API"
+    ],
+    [
+     "Price",
+     "See API pricing"
+    ]
+   ],
+   "best_for": "Existing voice apps"
+  },
+  {
+   "name": "GPT-5.4 / GPT-5.4 mini",
+   "api": "gpt-5.4",
+   "status": "Retired",
+   "faded": true,
+   "logos": [],
+   "desc": "Retired from ChatGPT on Aug 31, 2026.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Mar 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "—"
+    ],
+    [
+     "Price",
+     "—"
+    ]
+   ],
+   "best_for": ""
+  }
+ ],
+ "models_note": "12 current, 21 listed",
+ "categories": [
+  {
+   "id": "chat",
+   "name": "Chat & everyday assistant"
+  },
+  {
+   "id": "search",
+   "name": "Search & deep research"
+  },
+  {
+   "id": "memory",
+   "name": "Memory & personalization"
+  },
+  {
+   "id": "workspaces",
+   "name": "Projects, spaces & knowledge"
+  },
+  {
+   "id": "files",
+   "name": "Files, data & analysis"
+  },
+  {
+   "id": "create",
+   "name": "Docs, slides, canvases & apps"
+  },
+  {
+   "id": "media",
+   "name": "Images, video, audio & voice"
+  },
+  {
+   "id": "agents",
+   "name": "Agents & automation"
+  },
+  {
+   "id": "custom",
+   "name": "Custom assistants & skills"
+  },
+  {
+   "id": "integrations",
+   "name": "Connectors, plugins & integrations"
+  },
+  {
+   "id": "surfaces",
+   "name": "Apps, devices & surfaces"
+  },
+  {
+   "id": "collab",
+   "name": "Collaboration & sharing"
+  },
+  {
+   "id": "coding",
+   "name": "Coding tools"
+  },
+  {
+   "id": "platform",
+   "name": "API & developer platform"
+  },
+  {
+   "id": "admin",
+   "name": "Admin, governance & analytics"
+  },
+  {
+   "id": "security",
+   "name": "Security, privacy & compliance"
+  },
+  {
+   "id": "health",
+   "name": "Healthcare & life sciences"
+  },
+  {
+   "id": "plans",
+   "name": "Plans, pricing & limits"
+  },
+  {
+   "id": "learning",
+   "name": "Learning, training & community"
+  }
+ ],
+ "features": [
+  {
+   "cat": "chat",
+   "name": "ChatGPT chat",
+   "logos": [],
+   "badges": [],
+   "desc": "Conversational assistant for writing, analysis, questions and brainstorming across text, images and files.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2022",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Model picker",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Choose GPT-6.x models (Astra, Sol, Terra, Luna) and GPT-6 Pro per chat; Free and Go default to the Luna class.",
+   "plans": "Model access varies by plan",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Thought-level slider",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Set how long the model thinks before answering, trading speed for depth.",
+   "plans": "Paid plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Ultrafast mode",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Much faster generation from the Sol and Astra models.",
+   "plans": "Pro 500; eligible Enterprise and Edu",
+   "where": "Web · Desktop · Codex · API",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Custom instructions and personality",
+   "logos": [],
+   "badges": [],
+   "desc": "Tell ChatGPT about yourself and how to answer; pick a base style, tone and personality preset.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Jul 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Temporary chat",
+   "logos": [],
+   "badges": [],
+   "desc": "Chats that skip history and memory and aren't used for training.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Apr 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Locked chats",
+   "logos": [],
+   "badges": [
+    "New",
+    "Rolling out"
+   ],
+   "desc": "Hide chosen conversations from history, pins and search; open them with a PIN or device authentication.",
+   "plans": "Free, Go, Plus, Pro",
+   "where": "Web · Desktop · Mobile",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Chat search and pinned chats",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Search past conversations and pin the ones you return to.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Fork a chat",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Branch a conversation from any earlier message to try a different direction.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Read-only thread snapshots",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Share a conversation as a read-only snapshot link.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Account switching on mobile",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "android.svg",
+     "alt": "Android"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Stay signed in to two accounts on iOS and Android.",
+   "plans": "All plans",
+   "where": "Mobile",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Pets quick chat",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Lightweight floating quick-chat companion on the desktop app.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Appshots",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Capture an app window with a keyboard shortcut (Mac, Windows) and ask ChatGPT about it.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Ads on Free and Go",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Free and Go tiers show labeled ads; Plus and above are ad-free.",
+   "plans": "Free, Go",
+   "where": "Web · Mobile",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Parental controls and teen protections",
+   "logos": [],
+   "badges": [],
+   "desc": "Link parent and teen accounts, set quiet hours and age-appropriate defaults.",
+   "plans": "Consumer plans",
+   "where": "Web · Mobile",
+   "date": "Sep 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "ChatGPT search",
+   "logos": [],
+   "badges": [],
+   "desc": "Real-time web answers with inline citations and source links.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Oct 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Deep research",
+   "logos": [],
+   "badges": [],
+   "desc": "Agentic research that reads many sources, can use your connectors and files, and returns a cited report.",
+   "plans": "All plans (limits vary)",
+   "where": "Web · Desktop · Mobile",
+   "date": "Feb 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Company knowledge",
+   "logos": [
+    {
+     "src": "slack.png",
+     "alt": "Slack"
+    },
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    },
+    {
+     "src": "googledrive.svg",
+     "alt": "Google Drive"
+    },
+    {
+     "src": "github.svg",
+     "alt": "GitHub"
+    }
+   ],
+   "badges": [],
+   "desc": "Answers grounded across connected work apps such as Slack, SharePoint, Google Drive and GitHub, with citations.",
+   "plans": "Business, Enterprise, Edu",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Shopping research",
+   "logos": [],
+   "badges": [],
+   "desc": "Guided product research that asks clarifying questions and builds a buyer's guide.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Computer History",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Searchable timeline of what you did on your computer, so you can find earlier work.",
+   "plans": "Desktop app users (region-limited)",
+   "where": "Desktop",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Browser history search",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Search your browsing history from the ChatGPT browser extension.",
+   "plans": "Paid plans",
+   "where": "Browser extension",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Memory",
+   "logos": [],
+   "badges": [],
+   "desc": "ChatGPT saves useful details and uses them across chats; review, edit or delete them anytime.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Feb 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Reference chat history",
+   "logos": [],
+   "badges": [],
+   "desc": "Draws on past conversations to personalize answers.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Apr 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Project memory",
+   "logos": [],
+   "badges": [],
+   "desc": "Memory scoped to a single project so context stays separate.",
+   "plans": "All plans with Projects",
+   "where": "Web · Desktop",
+   "date": "Aug 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Import setup from other agents",
+   "logos": [
+    {
+     "src": "claudecode.svg",
+     "alt": "Claude Code"
+    },
+    {
+     "src": "claude.png",
+     "alt": "Claude"
+    },
+    {
+     "src": "cursor.svg",
+     "alt": "Cursor"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Import your setup from Claude Code, Claude Cowork and Cursor into ChatGPT and Codex.",
+   "plans": "Codex users",
+   "where": "Desktop",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Custom instructions for your dot",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Define how your persistent dot agent responds and works.",
+   "plans": "Pro, Business Premium",
+   "where": "Web · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Projects",
+   "logos": [],
+   "badges": [],
+   "desc": "Group chats, files and instructions around a topic so ChatGPT works with that context.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Dec 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Shared projects",
+   "logos": [],
+   "badges": [],
+   "desc": "Work in a project with teammates, sharing chats, files and instructions.",
+   "plans": "Business, Enterprise, Edu, Plus, Pro",
+   "where": "Web · Desktop",
+   "date": "Sep 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "ChatGPT Space",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Shared working area that replaces Library for eligible users, bringing pages and files together.",
+   "plans": "Plus, Pro, Business, Enterprise",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Pages",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Editable documents in Space that you and ChatGPT co-write.",
+   "plans": "Pro, Business, Enterprise",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Library",
+   "logos": [],
+   "badges": [],
+   "desc": "Central place for generated images and uploaded files (being replaced by Space for eligible users).",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Apr 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Multi-folder local projects",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Desktop projects that span several local folders.",
+   "plans": "Desktop users",
+   "where": "Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "File uploads and data analysis",
+   "logos": [
+    {
+     "src": "python.svg",
+     "alt": "Python"
+    }
+   ],
+   "badges": [],
+   "desc": "Upload PDFs, documents, spreadsheets and images; ChatGPT runs Python to analyze data and chart it.",
+   "plans": "All plans (limits vary)",
+   "where": "Web · Desktop · Mobile",
+   "date": "Jul 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Interactive charts and tables",
+   "logos": [],
+   "badges": [],
+   "desc": "Build and refine charts and tables from data inside the chat.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "May 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Office file creation",
+   "logos": [
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    },
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "badges": [],
+   "desc": "Create Excel, Word and PowerPoint files from chat or long-running tasks.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Jul 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Cloud file pickers",
+   "logos": [
+    {
+     "src": "googledrive.svg",
+     "alt": "Google Drive"
+    },
+    {
+     "src": "onedrive.png",
+     "alt": "Microsoft OneDrive"
+    },
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [],
+   "desc": "Attach files straight from Google Drive and OneDrive/SharePoint.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "May 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Canvas",
+   "logos": [],
+   "badges": [],
+   "desc": "Side-by-side editor for writing and code, with inline edits, shortcuts and code preview.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Sites",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Build and host websites and tools from a chat, with editable URLs and co-editing.",
+   "plans": "Paid plans",
+   "where": "Web",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Plugins in Sites",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Add supported ChatGPT plugins to Sites you build, including connected workspace data.",
+   "plans": "Business, Enterprise, Healthcare, Edu",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Remix a Site",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copy a Site into a separate version in chat without changing the original.",
+   "plans": "Workspace plans",
+   "where": "Web",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Site tools (WebMCP)",
+   "logos": [],
+   "badges": [
+    "New",
+    "Beta"
+   ],
+   "desc": "Expose Site actions as tools agents can call through WebMCP.",
+   "plans": "Paid plans",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Prism",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "LaTeX-native workspace for writing and reviewing scientific papers with GPT help.",
+   "plans": "Free with a ChatGPT account",
+   "where": "Web",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Study mode",
+   "logos": [],
+   "badges": [],
+   "desc": "Step-by-step tutoring that asks questions and checks understanding instead of handing over answers.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Jul 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Education plugins",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "College Student, College Educator and K-12 Educator plugins with tailored tools.",
+   "plans": "All plans; Edu",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Images 2.6",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Generate and edit images in chat with better detail preservation, GIF and looping animation, and saved reference images.",
+   "plans": "All plans (limits vary)",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Image editing canvas and lightbox",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Select regions to edit and inspect results in a lightbox.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "ChatGPT Voice (GPT-Live)",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Natural, interruptible voice conversations that can use uploaded files and Projects.",
+   "plans": "All plans",
+   "where": "Mobile · Desktop · Web",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Advanced and Standard Voice",
+   "logos": [],
+   "badges": [
+    "New",
+    "Deprecated"
+   ],
+   "desc": "Older voice modes retire on Dec 11, 2026; live video and screen sharing stay on Advanced Voice until then.",
+   "plans": "All plans",
+   "where": "Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Dictation with cleanup",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Speak instead of typing, with automatic cleanup and a custom dictionary.",
+   "plans": "All plans",
+   "where": "Desktop · Mobile",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Vision",
+   "logos": [],
+   "badges": [],
+   "desc": "Understand photos, screenshots, diagrams and handwriting.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Sep 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Sora",
+   "logos": [
+    {
+     "src": "sora.png",
+     "alt": "Sora"
+    }
+   ],
+   "badges": [],
+   "desc": "OpenAI's video generation app and service (video with sound, cameos).",
+   "plans": "Consumer plans (limits vary)",
+   "where": "Mobile · Web",
+   "date": "Sep 2025",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "ChatGPT Translate",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Dedicated translation for text and speech.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "Jan 2026",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Dots",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Persistent personal agents with their own cloud computer and connected apps that keep working between conversations.",
+   "plans": "Pro, Business Premium; rolling out to Plus (18 and older)",
+   "where": "Web · Desktop · Mobile",
+   "date": "Sep 2026",
+   "extra": [
+    "Plus from Dec 2026"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   },
+   "source2": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "updated": "2026-12-02"
+  },
+  {
+   "cat": "agents",
+   "name": "Text your dot",
+   "logos": [
+    {
+     "src": "imessage.svg",
+     "alt": "iMessage"
+    }
+   ],
+   "badges": [
+    "New",
+    "Beta"
+   ],
+   "desc": "Message your dot over iMessage or RCS.",
+   "plans": "Pro (US)",
+   "where": "Mobile",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Dot widgets, Shortcuts and notification replies",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Open, message and reply to your dot from iOS widgets, Shortcuts and notifications.",
+   "plans": "Pro, Business Premium",
+   "where": "Mobile",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "ChatGPT Work",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Long-running agent mode for multi-hour tasks across apps, files and the web, with visible remaining allowance.",
+   "plans": "Paid plans (largest allowances on Pro and Business Premium)",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Agent mode",
+   "logos": [],
+   "badges": [],
+   "desc": "Agent that uses its own browser, terminal and connectors for multi-step tasks and asks before consequential actions.",
+   "plans": "Paid plans",
+   "where": "Web · Desktop",
+   "date": "Jul 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Computer use on your desktop",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "ChatGPT operates macOS and Windows apps to finish tasks; Locked use keeps working while your Mac is locked.",
+   "plans": "Paid plans",
+   "where": "Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Built-in browser agent",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Agentic browsing in the desktop app's built-in browser, with live previews, page comments and cloud sign-in.",
+   "plans": "Paid plans",
+   "where": "Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Browser extension with Side Chat",
+   "logos": [
+    {
+     "src": "googlechrome.svg",
+     "alt": "Chrome"
+    },
+    {
+     "src": "edge.png",
+     "alt": "Microsoft Edge"
+    },
+    {
+     "src": "brave.svg",
+     "alt": "Brave"
+    },
+    {
+     "src": "opera.svg",
+     "alt": "Opera"
+    },
+    {
+     "src": "vivaldi.svg",
+     "alt": "Vivaldi"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "ChatGPT in Chrome, Edge, Brave, Opera and Vivaldi, working across tabs in parallel.",
+   "plans": "Paid plans",
+   "where": "Browser extension",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Scheduled and event-triggered tasks",
+   "logos": [
+    {
+     "src": "gmail.svg",
+     "alt": "Gmail"
+    },
+    {
+     "src": "slack.png",
+     "alt": "Slack"
+    },
+    {
+     "src": "github.svg",
+     "alt": "GitHub"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Run prompts on a schedule or when something happens in Gmail, Slack or GitHub.",
+   "plans": "Paid plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Team Tasks",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Delegate recurring team work, such as weekly updates, on a schedule or on events under workspace controls.",
+   "plans": "Business, Enterprise",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Record and Replay",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Demonstrate a workflow once and save it as a reusable skill.",
+   "plans": "Paid plans",
+   "where": "Desktop",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Goal mode",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Give an objective and the agent keeps working until it's met.",
+   "plans": "Paid plans",
+   "where": "Desktop",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Parallel agents in GPT-6 Pro",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "GPT-6 Pro splits hard problems across parallel agents.",
+   "plans": "Pro",
+   "where": "Web · Desktop",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Remote and chat handoff",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Continue and steer desktop sessions from your phone, and hand chats between devices.",
+   "plans": "Paid plans",
+   "where": "Mobile · Desktop",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Pulse",
+   "logos": [],
+   "badges": [],
+   "desc": "Proactive daily briefing researched overnight from your chats, memory and connected apps.",
+   "plans": "Pro and higher",
+   "where": "Mobile · Web",
+   "date": "Sep 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Wallet",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Approve purchases ChatGPT makes with biometrics, using a substitute card number that hides your real one.",
+   "plans": "Eligible Pro (US)",
+   "where": "Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Instant Checkout",
+   "logos": [],
+   "badges": [],
+   "desc": "Buy from participating merchants inside chat via the Agentic Commerce Protocol.",
+   "plans": "US users",
+   "where": "Web · Mobile",
+   "date": "Sep 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Business Hub and Business Agents",
+   "logos": [],
+   "badges": [
+    "New",
+    "Beta"
+   ],
+   "desc": "Businesses claim their presence, connect product feeds, see insights and (verified, US) launch an agent that answers customers.",
+   "plans": "Businesses (beta)",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Custom GPTs",
+   "logos": [],
+   "badges": [],
+   "desc": "Build assistants with instructions, knowledge files and actions, and share them in your workspace or the GPT Store.",
+   "plans": "Paid plans to build; all to use",
+   "where": "Web",
+   "date": "Nov 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "GPT Store",
+   "logos": [],
+   "badges": [],
+   "desc": "Browse and use GPTs built by others.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Jan 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Skills",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Reusable packages of instructions and scripts ChatGPT and Codex load for repeatable tasks.",
+   "plans": "Paid plans",
+   "where": "Web · Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Plugins",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Installable bundles of skills, connectors and MCP servers, with discovery and admin controls.",
+   "plans": "All plans (admin-managed in workspaces)",
+   "where": "Web · Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Plugin extensions",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Plugins can have a sidebar home and interactive panels.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Apple plugins",
+   "logos": [
+    {
+     "src": "icloud.svg",
+     "alt": "iCloud"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Apple Messages, iCloud Mail and iCloud Calendar plugins to search mail, check schedules and update events.",
+   "plans": "Paid plans",
+   "where": "Desktop · Mobile",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Connectors",
+   "logos": [
+    {
+     "src": "gmail.svg",
+     "alt": "Gmail"
+    },
+    {
+     "src": "googlecalendar.svg",
+     "alt": "Google Calendar"
+    },
+    {
+     "src": "googledrive.svg",
+     "alt": "Google Drive"
+    },
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    },
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    },
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [],
+   "desc": "Connect Gmail, Google Calendar and Drive, Outlook, Teams, SharePoint, OneDrive, Dropbox, Box, GitHub, Linear, HubSpot, Notion, Canva and more for search, research and actions.",
+   "plans": "All plans (some workspace-only)",
+   "where": "Web · Desktop",
+   "date": "Jun 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Apps in ChatGPT and app directory",
+   "logos": [],
+   "badges": [],
+   "desc": "Interactive third-party apps that run inside chat, built on the Apps SDK.",
+   "plans": "All plans (region-limited)",
+   "where": "Web · Mobile",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Custom MCP connectors",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [],
+   "desc": "Add your own MCP servers with read and write tools; workspace admins approve them.",
+   "plans": "Plus, Pro, Business, Enterprise, Edu",
+   "where": "Web",
+   "date": "Sep 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "MCP Events",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Plugins start automations when something happens in a connected app (proposed MCP Events spec).",
+   "plans": "Developers, workspaces",
+   "where": "API",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "ChatGPT in Slack and Microsoft Teams",
+   "logos": [
+    {
+     "src": "slack.png",
+     "alt": "Slack"
+    },
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Mention @ChatGPT in Slack or Teams for answers and tasks.",
+   "plans": "Business, Enterprise",
+   "where": "Slack · Teams",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Meetings plugin",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Records and summarizes meetings and saves notes to Space.",
+   "plans": "Pro, Business, Enterprise",
+   "where": "Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Sign in with ChatGPT",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Use your ChatGPT account to sign in to partner apps.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Workspace connections",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Admin-managed shared connections for a workspace.",
+   "plans": "Business, Enterprise",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Apple Intelligence integration",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [],
+   "desc": "ChatGPT inside Siri and Writing Tools on Apple devices.",
+   "plans": "All plans",
+   "where": "iOS · macOS",
+   "date": "Dec 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Web app",
+   "logos": [],
+   "badges": [],
+   "desc": "chatgpt.com in any modern browser.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "Nov 2022",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Desktop app for macOS and Windows",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "One app for Chat, Work and Codex, with appshots, quick chat and computer use.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Desktop app for Linux",
+   "logos": [
+    {
+     "src": "linux.svg",
+     "alt": "Linux"
+    }
+   ],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Preview of the ChatGPT desktop app on Linux.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Mobile apps",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "android.svg",
+     "alt": "Android"
+    }
+   ],
+   "badges": [],
+   "desc": "iOS and Android apps with voice, camera, widgets, Spotlight and Shortcuts entry points.",
+   "plans": "All plans",
+   "where": "Mobile",
+   "date": "May 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "ChatGPT Atlas browser",
+   "logos": [],
+   "badges": [],
+   "desc": "OpenAI's AI web browser with ChatGPT built in and agent browsing.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Oct 2025",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "collab",
+   "name": "Group chats",
+   "logos": [],
+   "badges": [],
+   "desc": "Bring several people into one ChatGPT conversation.",
+   "plans": "All plans",
+   "where": "Web · Mobile",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "collab",
+   "name": "Site co-editing",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Edit a Site with teammates in real time.",
+   "plans": "Paid plans",
+   "where": "Web",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex in the ChatGPT app",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "OpenAI's coding agent, merged into the ChatGPT desktop app in Jul 2026, that writes, runs and reviews code locally or in the cloud.",
+   "plans": "Plus, Pro, Business, Enterprise, Edu",
+   "where": "Desktop · Web",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex CLI",
+   "logos": [],
+   "badges": [],
+   "desc": "Open-source terminal coding agent.",
+   "plans": "Paid plans or API key",
+   "where": "CLI",
+   "date": "Apr 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex IDE extension",
+   "logos": [
+    {
+     "src": "vscode.png",
+     "alt": "VS Code"
+    }
+   ],
+   "badges": [],
+   "desc": "Codex inside VS Code-family editors.",
+   "plans": "Paid plans",
+   "where": "IDE",
+   "date": "Aug 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex for Windows",
+   "logos": [
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Native Codex app on Windows with PowerShell and sandbox support.",
+   "plans": "Paid plans",
+   "where": "Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Reusable cloud environments",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Saved cloud sandboxes Codex reuses across tasks.",
+   "plans": "Paid plans",
+   "where": "Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex Security",
+   "logos": [
+    {
+     "src": "github.svg",
+     "alt": "GitHub"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Security scanning with resumable deep scans, Codex Security Review on GitHub pull requests and Codex Security Cloud.",
+   "plans": "Paid plans",
+   "where": "Desktop · Web · GitHub",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex code review",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Review pull requests with collapsible inline comments, including multi-repository diffs.",
+   "plans": "Paid plans",
+   "where": "Desktop · GitHub",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex automations",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Scheduled Codex tasks that run in worktrees from templates.",
+   "plans": "Paid plans",
+   "where": "Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex hooks",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Run your own scripts at points in the Codex agent loop.",
+   "plans": "Paid plans",
+   "where": "Desktop · CLI",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex access tokens",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Enterprise members create tokens for Codex automation.",
+   "plans": "Enterprise",
+   "where": "Admin console",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex with Amazon Bedrock",
+   "logos": [
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Run Codex against GPT models hosted on Amazon Bedrock.",
+   "plans": "Enterprise",
+   "where": "Desktop · CLI",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Codex Micro",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Hardware control surface for driving Codex.",
+   "plans": "Codex users",
+   "where": "Hardware",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "GitLab support",
+   "logos": [
+    {
+     "src": "gitlab.svg",
+     "alt": "GitLab"
+    }
+   ],
+   "badges": [
+    "New",
+    "Beta"
+   ],
+   "desc": "Codex works with GitLab repositories.",
+   "plans": "Paid plans",
+   "where": "Web · Desktop",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Responses API",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [],
+   "desc": "Unified API for text, images, tools (web search, file search, computer use, code, image generation, remote MCP) and agents.",
+   "plans": "API",
+   "where": "API",
+   "date": "Mar 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Agents SDK",
+   "logos": [
+    {
+     "src": "python.svg",
+     "alt": "Python"
+    }
+   ],
+   "badges": [],
+   "desc": "Python and TypeScript SDK for multi-agent apps with handoffs, guardrails and tracing.",
+   "plans": "API",
+   "where": "API",
+   "date": "Mar 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "AgentKit",
+   "logos": [],
+   "badges": [],
+   "desc": "Agent Builder visual canvas, ChatKit embeddable chat, Connector Registry and agent evals.",
+   "plans": "API",
+   "where": "API",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Apps SDK",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [],
+   "desc": "Build MCP-based apps that run inside ChatGPT.",
+   "plans": "Developers",
+   "where": "API",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Realtime API",
+   "logos": [],
+   "badges": [],
+   "desc": "Low-latency voice agents with tool use, phone calling and live translation.",
+   "plans": "API",
+   "where": "API",
+   "date": "Oct 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/api/docs/models",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Reasoning effort levels",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Choose none, low, medium, high, xhigh or max reasoning per request.",
+   "plans": "API",
+   "where": "API",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/api/docs/models",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "1M-token context",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "All GPT-6.x flagship models take about 1.05M tokens of context and return up to 128K.",
+   "plans": "API",
+   "where": "API",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/api/docs/models",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Structured outputs and function calling",
+   "logos": [],
+   "badges": [],
+   "desc": "Schema-exact JSON and tool calls.",
+   "plans": "API",
+   "where": "API",
+   "date": "Aug 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Batch, Flex and Priority processing",
+   "logos": [],
+   "badges": [],
+   "desc": "Cheaper asynchronous jobs or guaranteed fast lanes.",
+   "plans": "API",
+   "where": "API",
+   "date": "Apr 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Fine-tuning",
+   "logos": [],
+   "badges": [],
+   "desc": "Customize models with supervised, preference and reinforcement fine-tuning.",
+   "plans": "API",
+   "where": "API",
+   "date": "Aug 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Promotional API credits",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Pro and Business subscribers can activate promotional API credits.",
+   "plans": "Pro, Business",
+   "where": "API",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Browser annotation API",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Let agents annotate websites programmatically.",
+   "plans": "API",
+   "where": "API",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "MCP event webhooks",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Webhooks for MCP events that start automations.",
+   "plans": "API",
+   "where": "API",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "GPT models on cloud platforms",
+   "logos": [
+    {
+     "src": "microsoft.png",
+     "alt": "Microsoft"
+    },
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "GPT models offered through Microsoft Foundry and Amazon Bedrock.",
+   "plans": "Cloud customers",
+   "where": "API",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Admin console",
+   "logos": [],
+   "badges": [],
+   "desc": "Manage members, groups, roles, workspace settings and billing.",
+   "plans": "Business, Enterprise, Edu",
+   "where": "Admin console",
+   "date": "Aug 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "SAML SSO and SCIM",
+   "logos": [],
+   "badges": [],
+   "desc": "Single sign-on and automated user provisioning and deprovisioning.",
+   "plans": "Business (SSO); Enterprise, Edu, Healthcare (SSO and SCIM)",
+   "where": "Admin console",
+   "date": "Aug 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Role-based access control",
+   "logos": [],
+   "badges": [],
+   "desc": "Least-privilege roles for features such as clinical search and integrations.",
+   "plans": "Enterprise, Edu, Healthcare",
+   "where": "Admin console",
+   "date": "Jun 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "App, connector and plugin controls",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Allow or block apps, connectors and plugins, and export the public plugin list as CSV.",
+   "plans": "Business, Enterprise",
+   "where": "Admin console",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Audit logs and Compliance API",
+   "logos": [],
+   "badges": [],
+   "desc": "Export conversation and activity logs to eDiscovery and DLP tools.",
+   "plans": "Enterprise, Edu, Healthcare",
+   "where": "Admin console · API",
+   "date": "Jul 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Workspace analytics",
+   "logos": [],
+   "badges": [],
+   "desc": "Usage and adoption dashboards for admins.",
+   "plans": "Business, Enterprise",
+   "where": "Admin console",
+   "date": "Jul 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Shared credit pool",
+   "logos": [],
+   "badges": [],
+   "desc": "Contract-level credits all users draw from for advanced features, with no per-seat caps.",
+   "plans": "Enterprise, Healthcare",
+   "where": "Admin console",
+   "date": "Jun 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Agent Security",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Security controls for agents announced at DevDay 2026.",
+   "plans": "Business, Enterprise",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "No training on business data",
+   "logos": [],
+   "badges": [],
+   "desc": "Business, Enterprise, Edu and Healthcare content isn't used to train models by default.",
+   "plans": "Business, Enterprise, Edu, Healthcare",
+   "where": "All",
+   "date": "Aug 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://trust.openai.com/",
+    "label": "trust.openai.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Enterprise Key Management",
+   "logos": [],
+   "badges": [],
+   "desc": "Customer-managed encryption keys.",
+   "plans": "Enterprise, Healthcare",
+   "where": "Admin console",
+   "date": "Jun 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Data residency",
+   "logos": [],
+   "badges": [],
+   "desc": "Keep data in a chosen region.",
+   "plans": "Enterprise, Edu, Healthcare",
+   "where": "All",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Retention controls",
+   "logos": [],
+   "badges": [],
+   "desc": "Admins set how long conversations are kept.",
+   "plans": "Enterprise, Edu",
+   "where": "Admin console",
+   "date": "Jan 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Security certifications",
+   "logos": [],
+   "badges": [],
+   "desc": "SOC 2 Type 2, ISO 27001/27017/27018/27701 and CSA STAR.",
+   "plans": "Business, Enterprise, Edu, API",
+   "where": "All",
+   "date": "Jan 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://trust.openai.com/",
+    "label": "trust.openai.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "HIPAA support with a BAA",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "BAA available for eligible products and functionality only; improved memory is off by default and not covered.",
+   "plans": "Enterprise, Edu, Healthcare, Clinicians, API (zero retention)",
+   "where": "All",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "ChatGPT for Healthcare",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Enterprise workspace for health systems with clinical search, templates, approved-pathway skills, CME tracking and HIPAA support.",
+   "plans": "Sales-led, based on Enterprise",
+   "where": "Web · Desktop",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "ChatGPT for Clinicians",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Free secure ChatGPT for verified US clinicians, with BAA support for clinicians authorized to sign.",
+   "plans": "Free (verified US clinicians)",
+   "where": "Web · Mobile",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Clinical search with citations",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Searches peer-reviewed studies, guidelines and public-health guidance, citing title, journal, authors and date.",
+   "plans": "Healthcare, Clinicians",
+   "where": "Web",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "CME credit tracking",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Eligible clinical research counts toward continuing medical education credits.",
+   "plans": "Healthcare, Clinicians",
+   "where": "Web",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Clinical templates and skills",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Reusable templates and skills for discharge instructions, prior authorization, referral letters and patient instructions.",
+   "plans": "Healthcare",
+   "where": "Web",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Healthcare plugins",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Plugins that connect clinical and pricing tools, such as Turquoise Health, AIVA, Elation Health, Notable and PenguinAI.",
+   "plans": "Healthcare",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "HealthBench evaluation",
+   "logos": [],
+   "badges": [],
+   "desc": "Models evaluated with HealthBench and HealthBench Professional, reviewed by 260+ physicians in 60 countries.",
+   "plans": "—",
+   "where": "—",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://chatgpt.com/plans/healthcare/",
+    "label": "chatgpt.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "ChatGPT Health",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Consumer health space for connecting medical records and wellness apps.",
+   "plans": "Consumer plans (US)",
+   "where": "Web · Mobile",
+   "date": "Jan 2026",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Academic researcher workspace program",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Workspace program for academic researchers.",
+   "plans": "Eligible researchers",
+   "where": "Web",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "Pro allowances doubled",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Pro 100, Pro 500 and Business Premium got double Work and Codex allowances.",
+   "plans": "Pro 100, Pro 500, Business Premium",
+   "where": "All",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "Enterprise via AWS Marketplace",
+   "logos": [
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Buy ChatGPT Enterprise through AWS and apply spend to AWS commitments.",
+   "plans": "Enterprise",
+   "where": "—",
+   "date": "Nov 2026",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "OpenAI Academy",
+   "logos": [],
+   "badges": [],
+   "desc": "Free online and in-person workshops, livestreams and courses on using ChatGPT at work.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Sep 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://academy.openai.com/",
+    "label": "academy.openai.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "OpenAI Certifications",
+   "logos": [],
+   "badges": [],
+   "desc": "Credentials that certify practical AI skills.",
+   "plans": "Free and paid tracks",
+   "where": "Web",
+   "date": "Dec 2025",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://academy.openai.com/",
+    "label": "academy.openai.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "DevDay",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "OpenAI's developer conference (DevDay 2026 was held Sep 29).",
+   "plans": "Developers",
+   "where": "Event",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "label": "openai.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Developer docs and Cookbook",
+   "logos": [],
+   "badges": [],
+   "desc": "API documentation, guides and example notebooks.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Mar 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://developers.openai.com/",
+    "label": "developers.openai.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Developer community forum",
+   "logos": [],
+   "badges": [],
+   "desc": "OpenAI's community forum for builders.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Jan 2021",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006",
+    "label": "community.openai.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "ChatGPT help center and What's new",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Help articles and a weekly changelog of ChatGPT and Codex updates.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.chatgpt.com/docs/whats-new",
+    "label": "learn.chatgpt.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "GPT-6.2 in the chat tab",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "A GPT-6.2 version tuned for everyday chat, with better instruction-following, image understanding and web research.",
+   "plans": "Plus, Pro, Business, Enterprise",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "coding",
+   "name": "GPT-6.2 Astra and Sol in Work and Codex",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Astra for complex professional work and Sol for everyday tasks, in ChatGPT Work and the Codex desktop app.",
+   "plans": "Plus, Pro (preview)",
+   "where": "Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "surfaces",
+   "name": "New mobile app design",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "iOS"
+    },
+    {
+     "src": "android.svg",
+     "alt": "Android"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Redesigned iOS and Android apps: pin your favorite features to the tab bar and find the rest under More.",
+   "plans": "Plus, Pro, Business (rolling out)",
+   "where": "Mobile",
+   "date": "Nov 2026",
+   "extra": [
+    "Wider rollout Dec 2026"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-11-23",
+   "updated": "2026-12-02"
+  },
+  {
+   "cat": "health",
+   "name": "Health on Android, desktop, dots and sites",
+   "logos": [
+    {
+     "src": "android.svg",
+     "alt": "Android"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Health now works on Android with Health Connect, in the desktop app, and inside dots and sites.",
+   "plans": "Free, Go, Plus, Pro (US)",
+   "where": "Android · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "media",
+   "name": "Live Dictation",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Turns your speech into text as you talk, with no 10-minute recording limit.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "integrations",
+   "name": "Accounting plugin",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Reconciles transactions, drafts invoice entries and prepares month-end reports. Enterprise admins approve it before members can install it.",
+   "plans": "Varies by plan",
+   "where": "Desktop (macOS, Windows)",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "agents",
+   "name": "Dot Activity view",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "See what your dot is working on, what it has finished and what it is keeping an eye on, and follow along in the chat when it uses its cloud computer.",
+   "plans": "Plus, Pro",
+   "where": "Web · Desktop · Mobile",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "integrations",
+   "name": "Sign in to websites with saved logins",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "ChatGPT Work and dots can sign in to websites with a login you approve from ChatGPT's password manager, a connected 1Password vault, or your phone's password manager. The password isn't shown to the AI model.",
+   "plans": "Plus, Pro, Business",
+   "where": "Web · Desktop · Mobile",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "search",
+   "name": "Live events and movie showtimes",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Find concerts, sports, comedy and theater, or movies and showtimes nearby, then buy tickets on the provider's site. ChatGPT doesn't buy tickets itself.",
+   "plans": "Consumer plans in the US",
+   "where": "",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "plans",
+   "name": "Gift cards",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Buy digital ChatGPT gift cards in Settings. Recipients redeem them for subscriptions and credits.",
+   "plans": "US",
+   "where": "Web · Desktop",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "admin",
+   "name": "SSO exemptions for outside members",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Workspace owners choose whether members from email domains the workspace hasn't verified must sign in with the workspace's single sign-on.",
+   "plans": "Enterprise, Edu, Healthcare",
+   "where": "Admin console",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes",
+    "label": "help.openai.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "platform",
+   "name": "OpenAI models in your own data center",
+   "logos": [
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "OpenAI models can now run on-premises through Amazon Bedrock in AWS AI Factories.",
+   "plans": "AWS AI Factories customers",
+   "where": "Your data center",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+    "label": "aboutamazon.com"
+   },
+   "added": "2026-12-02"
+  }
+ ],
+ "short": "ChatGPT, Codex and always-on dot agents on the GPT-6 models.",
+ "hipaa_chip": "HIPAA: BAA available",
+ "accent": "#0B7A5E"
+}

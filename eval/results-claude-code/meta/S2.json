@@ -1,0 +1,22 @@
+{
+ "session_id": "0d490277-cf98-4876-8a69-67224e11cee5",
+ "total_cost_usd": 0.175479,
+ "num_turns": 2,
+ "duration_ms": 8073,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "S2",
+ "exit": 0,
+ "seconds": 9,
+ "tools_used": {
+  "Read": 1
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/S2",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: study_report.pdf (in the current folder).\n\nSummarize this study for a busy clinician in about 150 words: the question, the design, the main result with numbers, and how much to trust it."
+}

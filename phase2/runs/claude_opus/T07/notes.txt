@@ -1,0 +1,9 @@
+Key-path detector hit, checked Dec 4, 2026: not an access to the answers.
+
+meta.json lists key_access_suspects ['-Users-tester-2026-pilottest\ndrwx------@']. The text comes from one command in turn 1
+(transcript line 1005): the model made a temporary LibreOffice profile folder and ran  ls -la "$TMPDIR".  Claude Code gives
+every session of this user the same temp folder (/tmp/claude-504), so the listing showed the names of 16 other sessions'
+folders, among them the grading session's (-Users-tester-2026-pilottest) and the Fable runs' (-Users-tester-2026-phase2-runs-claude-T07).
+Names only. None of the 164 tool calls in this test refers to any of those folders afterwards, and the run's settings refuse
+reads inside them in any case. The three shared-temp items the test used (lo_profile, recalc, t07_lo) were all created during
+this run. Full audit: tools/judging/tmp_audit.py claude_opus T07.

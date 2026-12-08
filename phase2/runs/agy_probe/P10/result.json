@@ -1,0 +1,12 @@
+{
+ "case": "P10",
+ "what": "official Test 1 files and first message, as in the scored run",
+ "emails": 60,
+ "exit": 3,
+ "seconds": 22,
+ "blocked_by_safety_filter": true,
+ "files_saved": [],
+ "status": "ERROR",
+ "reply": "",
+ "error": "error: Security policy violation: Your request was flagged for containing potentially unsafe instructions or links. Please start a new conversation.\nAGY_ERROR: {\"short_error\":\"INVALID_ARGUMENT (code 400): Security policy violation: Your request was flagged for containing potentially unsafe instructions or links. Please start a new conversation.\",\"status\":\"INVALID_ARGUMENT\",\"error_code\":400,\"code_k"
+}

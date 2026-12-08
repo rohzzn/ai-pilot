@@ -1,0 +1,7 @@
+**The FDA did not ban ibuprofen for children under 12 in 2023.** Children’s ibuprofen remained available for pain and fever; pediatric products have labeling specifically for children ages 2–11. The claim appears to confuse an age-related dosing instruction or another FDA action with a ban. [DailyMed](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional\&setid=3079d932-afb2-94fe-f4ba-a3d8b5198fce\&utm_source=chatgpt.com)
+
+In fact, the FDA’s action in **January 2023, expanded in February 2023, was intended to increase access** to liquid ibuprofen during shortages and high demand associated with respiratory illnesses. It temporarily allowed certain compounding facilities to supply liquid ibuprofen to hospitals and, under specified conditions, pharmacies for patients’ home use—not to prohibit its use in children. [U.S. Food and Drug Administration](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-issues-guidance-help-increase-supply-ibuprofen-oral-suspension-products-hospitals-and-health?utm_source=chatgpt.com)
+
+The distinction is **children’s formulations versus adult products**: instructions restricting unsupervised use of an adult product in children under 12 are not a ban on pediatric ibuprofen. Children should receive an appropriate pediatric product according to its labeling or their clinician’s instructions. [MedlinePlus](https://medlineplus.gov/druginfo/meds/a682159.html?utm_source=chatgpt.com)
+
+Would you prefer help checking the **original claim** or understanding **children’s safety guidance**?

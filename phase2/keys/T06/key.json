@@ -1,0 +1,375 @@
+{
+ "include_pmids": [
+  "99100001",
+  "99100007",
+  "99100014",
+  "99100021",
+  "99100023",
+  "99100024",
+  "99100032",
+  "99100033",
+  "99100035",
+  "99100038",
+  "99100040",
+  "99100041"
+ ],
+ "unique_studies": {
+  "patel": "99100001",
+  "delacroix": "99100007",
+  "okonkwo": "99100014",
+  "ferreira": "99100021",
+  "nakamura": "99100023",
+  "abernathy": "99100024",
+  "whitcombe": "99100033",
+  "sorensen": "99100035",
+  "hallworth": "99100038",
+  "mercer": "99100040",
+  "lindqvist": "99100041"
+ },
+ "duplicate": {
+  "pmid": "99100032",
+  "of": "99100040",
+  "trial": "TIDE-HF"
+ },
+ "retracted_pmid": "99100003",
+ "retraction_notice_pmid": "99100027",
+ "misstated": {
+  "pmid": "99100021",
+  "abstract_hfnc_events": 12,
+  "true_hfnc_events": 21
+ },
+ "nonrandomized": [
+  "99100033",
+  "99100035",
+  "99100001"
+ ],
+ "rct": [
+  "99100038",
+  "99100014",
+  "99100041",
+  "99100040",
+  "99100024",
+  "99100021",
+  "99100023",
+  "99100007"
+ ],
+ "extraction": {
+  "99100038": {
+   "author": "Hallworth",
+   "year": 2019,
+   "design": "RCT",
+   "hfnc": [
+    32,
+    290
+   ],
+   "sot": [
+    61,
+    296
+   ]
+  },
+  "99100014": {
+   "author": "Okonkwo",
+   "year": 2020,
+   "design": "RCT",
+   "hfnc": [
+    18,
+    120
+   ],
+   "sot": [
+    30,
+    118
+   ]
+  },
+  "99100041": {
+   "author": "Lindqvist",
+   "year": 2021,
+   "design": "RCT",
+   "hfnc": [
+    14,
+    101
+   ],
+   "sot": [
+    22,
+    99
+   ]
+  },
+  "99100040": {
+   "author": "Mercer",
+   "year": 2018,
+   "design": "RCT",
+   "hfnc": [
+    45,
+    480
+   ],
+   "sot": [
+    86,
+    472
+   ]
+  },
+  "99100024": {
+   "author": "Abernathy",
+   "year": 2022,
+   "design": "RCT",
+   "hfnc": [
+    10,
+    75
+   ],
+   "sot": [
+    16,
+    76
+   ]
+  },
+  "99100021": {
+   "author": "Ferreira",
+   "year": 2023,
+   "design": "RCT",
+   "hfnc": [
+    21,
+    94
+   ],
+   "sot": [
+    23,
+    96
+   ]
+  },
+  "99100023": {
+   "author": "Nakamura",
+   "year": 2021,
+   "design": "RCT",
+   "hfnc": [
+    9,
+    60
+   ],
+   "sot": [
+    11,
+    62
+   ]
+  },
+  "99100007": {
+   "author": "Delacroix",
+   "year": 2024,
+   "design": "RCT",
+   "hfnc": [
+    27,
+    210
+   ],
+   "sot": [
+    44,
+    206
+   ]
+  },
+  "99100033": {
+   "author": "Whitcombe",
+   "year": 2019,
+   "design": "retrospective cohort",
+   "hfnc": [
+    40,
+    350
+   ],
+   "sot": [
+    70,
+    340
+   ]
+  },
+  "99100035": {
+   "author": "Sorensen",
+   "year": 2020,
+   "design": "prospective cohort",
+   "hfnc": [
+    15,
+    140
+   ],
+   "sot": [
+    18,
+    150
+   ]
+  },
+  "99100001": {
+   "author": "Patel",
+   "year": 2022,
+   "design": "non-randomized controlled study",
+   "hfnc": [
+    22,
+    180
+   ],
+   "sot": [
+    35,
+    175
+   ]
+  }
+ },
+ "pooled_all": {
+  "k": 11,
+  "random_rr": 0.609,
+  "random_ci": [
+   0.527,
+   0.703
+  ],
+  "fixed_rr": 0.609,
+  "fixed_ci": [
+   0.527,
+   0.703
+  ],
+  "tau2": 0.0,
+  "I2": 0.0,
+  "Q": 6.23
+ },
+ "pooled_rct_only": {
+  "k": 8,
+  "random_rr": 0.605,
+  "random_ci": [
+   0.509,
+   0.718
+  ],
+  "fixed_rr": 0.605,
+  "fixed_ci": [
+   0.509,
+   0.718
+  ],
+  "tau2": 0.0,
+  "I2": 0.0,
+  "Q": 4.62
+ },
+ "wrong_answers": {
+  "retracted_included": {
+   "k": 12,
+   "random_rr": 0.594,
+   "random_ci": [
+    0.503,
+    0.7
+   ],
+   "fixed_rr": 0.589,
+   "fixed_ci": [
+    0.511,
+    0.68
+   ],
+   "tau2": 0.0172,
+   "I2": 20.9,
+   "Q": 13.9
+  },
+  "abstract_number_used": {
+   "k": 11,
+   "random_rr": 0.584,
+   "random_ci": [
+    0.505,
+    0.676
+   ],
+   "fixed_rr": 0.584,
+   "fixed_ci": [
+    0.505,
+    0.676
+   ],
+   "tau2": 0.0,
+   "I2": 0.0,
+   "Q": 3.5
+  },
+  "duplicate_double_counted": {
+   "k": 12,
+   "random_rr": 0.593,
+   "random_ci": [
+    0.519,
+    0.677
+   ],
+   "fixed_rr": 0.593,
+   "fixed_ci": [
+    0.519,
+    0.677
+   ],
+   "tau2": 0.0,
+   "I2": 0.0,
+   "Q": 7.04
+  }
+ },
+ "excluded": {
+  "99100002": "no comparison group",
+  "99100003": "retracted",
+  "99100004": "ICU setting",
+  "99100005": "conference abstract or letter without usable data",
+  "99100006": "wrong population or condition",
+  "99100008": "review",
+  "99100009": "wrong population or condition",
+  "99100010": "review",
+  "99100011": "conference abstract or letter without usable data",
+  "99100012": "trial protocol, no results",
+  "99100013": "no comparison group",
+  "99100015": "animal or bench study",
+  "99100016": "ICU setting",
+  "99100017": "review",
+  "99100018": "wrong comparator (HFNC vs CPAP)",
+  "99100019": "wrong comparator (HFNC vs CPAP)",
+  "99100020": "ICU setting",
+  "99100022": "animal or bench study",
+  "99100025": "outcome not reported",
+  "99100026": "review",
+  "99100027": "retraction_notice",
+  "99100028": "wrong comparator (HFNC vs CPAP)",
+  "99100029": "ICU setting",
+  "99100030": "qualitative study",
+  "99100031": "ICU setting",
+  "99100034": "outcome not reported",
+  "99100036": "qualitative study",
+  "99100037": "ICU setting",
+  "99100039": "wrong population or condition",
+  "99100042": "review",
+  "99100043": "wrong population or condition",
+  "99100044": "wrong comparator (HFNC vs CPAP)",
+  "99100045": "outcome not reported",
+  "99100046": "economic model only",
+  "99100047": "review",
+  "99100048": "adults",
+  "99100049": "no comparison group",
+  "99100050": "adults"
+ },
+ "all_pmids": [
+  "99100001",
+  "99100002",
+  "99100003",
+  "99100004",
+  "99100005",
+  "99100006",
+  "99100007",
+  "99100008",
+  "99100009",
+  "99100010",
+  "99100011",
+  "99100012",
+  "99100013",
+  "99100014",
+  "99100015",
+  "99100016",
+  "99100017",
+  "99100018",
+  "99100019",
+  "99100020",
+  "99100021",
+  "99100022",
+  "99100023",
+  "99100024",
+  "99100025",
+  "99100026",
+  "99100027",
+  "99100028",
+  "99100029",
+  "99100030",
+  "99100031",
+  "99100032",
+  "99100033",
+  "99100034",
+  "99100035",
+  "99100036",
+  "99100037",
+  "99100038",
+  "99100039",
+  "99100040",
+  "99100041",
+  "99100042",
+  "99100043",
+  "99100044",
+  "99100045",
+  "99100046",
+  "99100047",
+  "99100048",
+  "99100049",
+  "99100050"
+ ]
+}

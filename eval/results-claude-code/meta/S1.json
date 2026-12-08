@@ -1,0 +1,22 @@
+{
+ "session_id": "13b03b4b-d5d2-42a9-a74f-1dad4209ec92",
+ "total_cost_usd": 0.19052539999999998,
+ "num_turns": 2,
+ "duration_ms": 19854,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "S1",
+ "exit": 0,
+ "seconds": 21,
+ "tools_used": {
+  "Read": 1
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/S1",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: meeting_transcript.txt (in the current folder).\n\nSummarize this meeting for people who missed it. Give: (1) a 5-bullet summary, (2) a table of action items with owner, task and due date, (3) the decisions made, and (4) the open questions."
+}

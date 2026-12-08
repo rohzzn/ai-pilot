@@ -1,0 +1,20 @@
+{
+ "session_id": "6d9e03e0-684b-4ee0-b4b1-f9b64c5bc224",
+ "total_cost_usd": 0.12476160000000001,
+ "num_turns": 1,
+ "duration_ms": 14240,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "W3",
+ "exit": 0,
+ "seconds": 15,
+ "tools_used": {},
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/W3",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Turn these rough notes into a one-page update for the VP of Ambulatory Services in SBAR format (Situation, Background, Assessment, Recommendation). Keep it under 250 words.\n\nNotes: telehealth expansion pilot - 3 clinics (Pulm, Endo, GI), started Aug 4. 1,240 video visits so far. No-show 6% vs 14% in person. Families like it (survey 4.6/5, n=312). Problems: 9% of visits had connection issues; hard to add interpreters to video calls. Spent $38k on software this FY. Ask: expand to Neurology + Cardiology from Feb 1, needs $22k more and a fix for interpreter access."
+}

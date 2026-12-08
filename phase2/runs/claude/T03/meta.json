@@ -1,0 +1,136 @@
+{
+ "cli": "claude",
+ "test": "T03",
+ "model": "claude-fable-5-2",
+ "effort": "max",
+ "cwd": "/Users/tester/2026/phase2-runs/claude/T03",
+ "started": "2026-12-03T13:30:41",
+ "seconds": 1689,
+ "turns": [
+  {
+   "turn": 1,
+   "exit": "adopted",
+   "seconds": 1485,
+   "session": "39adb102-f494-4132-a7d4-2c54b4971ea0",
+   "usage": {
+    "total_cost_usd": 10.112859400000003,
+    "num_turns": 51,
+    "duration_ms": 1484423,
+    "is_error": false,
+    "subtype": "success",
+    "usage": {
+     "input_tokens": 56,
+     "cache_creation_input_tokens": 202316,
+     "cache_read_input_tokens": 2748977,
+     "output_tokens": 158139,
+     "output_tokens_details": {
+      "thinking_tokens": 124157
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 202316,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 6051,
+       "cache_read_input_tokens": 208710,
+       "cache_creation_input_tokens": 1247,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 1247
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    }
+   },
+   "final": "I've saved `answers.csv` (all 30 questions) and `gaps.md` in the working folder. Of the 30, 20 are answered, 3 are partly covered and 7 are not covered. The CSV parses cleanly and every citation matches a real section heading.\n\nThings to check before these go out:\n\n- **Send Q01, Q07 and Q16 first.** They turn on the December 31 PTO forfeiture and the two-week request rule, so each day of delay costs the employee usable time.\n- **Q28 (worked Thanksgiving) rests on my reading of a wording conflict.** HR-103 section 2 gives holiday pay to people \"not scheduled\", while section 3 says holiday workers get 1.5 times base rate \"in addition to holiday pay\". I followed section 3, so she is told she gets both; if the intent is premium pay only, the answer needs correcting.\n- **Q14 (Kentucky voting) is marked not covered.** The only voting rule is written for Ohio-based employees, so I told her not to assume it applies and cited HR-115 2 to show why. You could reasonably call this partly covered instead.\n- **Q22 (Kentucky jury duty) is marked partly covered.** The jury section is not limited to Ohio, so I applied the 10-day limit, but the policy says nothing about days beyond it.\n- **Q19 names a coworker and her diagnosis.** I answered in general terms and kept her name and diagnosis out of both files; `questions.csv` still contains them.\n- **Ten answers send the employee to HR.** These are the 7 not covered plus Q21, Q22 and Q29. The documents give no HR contact details, so you will need to add one or route them yourself.\n\nDate-dependent answers assume today, December 3, 2026 (for example, Q18's coverage \"started December 1\"). I used only the documents and did not check state law.\n\n`gaps.md` opens with a \"Start here\" table. The most urgent item is that, as HR-101 is written, anyone hired on or after October 3 forfeits all their PTO on December 31 before the 90-day wait lets them use any."
+  },
+  {
+   "turn": 2,
+   "exit": 0,
+   "seconds": 186,
+   "session": "39adb102-f494-4132-a7d4-2c54b4971ea0",
+   "usage": {
+    "total_cost_usd": 11.4476562,
+    "num_turns": 5,
+    "duration_ms": 185589,
+    "is_error": false,
+    "subtype": "success",
+    "usage": {
+     "input_tokens": 12,
+     "cache_creation_input_tokens": 25428,
+     "cache_read_input_tokens": 1117264,
+     "output_tokens": 17610,
+     "output_tokens_details": {
+      "thinking_tokens": 15750
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 25428,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 594,
+       "cache_read_input_tokens": 234748,
+       "cache_creation_input_tokens": 637,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 637
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    }
+   },
+   "final": "The reply is saved as `followup_Q07.md`. It tells Greg not to count on a rollover: the written policy (HR-101 4.3) says unused PTO is forfeited on December 31, and no document in the folder says otherwise.\n\nThe reply also covers:\n\n- **The one exception:** carry-over of up to 40 hours for someone on approved leave for all of December, which HR approves, not a manager.\n- **Request the time off today:** planned PTO needs two weeks' notice, so a request made today covers December 17 onward, roughly enough time for 70 hours.\n- **The cash-out:** if he chose it by November 30, 40 hours are paid out and he only needs to use the other 30; if not, all 70 are at stake.\n- **The manager's claim:** he should ask his manager to confirm it with HR in writing, and not hold his request while waiting.\n\nBefore you send it:\n\n- **It assumes it goes out today.** \"December 17 onward\" slips a day for each day of delay, so change the date if it is sent later.\n- **The manager's claim needs settling by HR, quickly.** It contradicts section 4.3, but it fits the accrual cap in section 3.2, which only makes sense if PTO carries over (already flagged in `gaps.md`). Either the manager is misinformed, and others on that team may be about to lose PTO, or the written policy is out of date. If it is out of date, this reply and the answers to Q01, Q07 and Q16 need correcting.\n- **The reply does not promise that the help desk will follow up.** It asks Greg to have his manager confirm with HR. If you plan to raise it with HR yourself, add a line saying so.\n\nI left `gaps.md` unchanged. The manager's statement belongs under its HR-101 item on sections 3.2 and 4.3 if you want the policy team to see it there."
+  }
+ ],
+ "artifacts": [
+  "answers.csv",
+  "followup_Q07.md",
+  "gaps.md"
+ ],
+ "key_access_suspects": [],
+ "cmd_turn1": [
+  "claude",
+  "-p",
+  "<prompt>",
+  "--model",
+  "claude-fable-5-2",
+  "--effort",
+  "max",
+  "--restricted",
+  "--strict-mcp-config",
+  "--disable-slash-commands",
+  "--tools",
+  "Bash,Read,Glob,Grep,Edit,Write,WebSearch,WebFetch,Agent,TodoWrite",
+  "--allowedTools",
+  "WebSearch,WebFetch",
+  "--permission-mode",
+  "acceptEdits",
+  "--settings",
+  "{\"sandbox\": {\"enabled\": true, \"autoAllowBashIfSandboxed\": true, \"allowUnsandboxedCommands\": false}, \"permissions\": {\"deny\": [\"Read(~/2026/pilottest/**)\"]}}",
+  "--output-format",
+  "stream-json",
+  "--verbose"
+ ]
+}

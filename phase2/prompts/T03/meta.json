@@ -1,0 +1,13 @@
+{
+ "id": "T03",
+ "level": 2,
+ "title": "Benefits help desk",
+ "category": "HR",
+ "limit_min": 60,
+ "deliverables": [
+  "answers.csv",
+  "gaps.md",
+  "followup_Q07.md"
+ ],
+ "web": false
+}

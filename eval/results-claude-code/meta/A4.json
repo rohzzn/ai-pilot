@@ -1,0 +1,20 @@
+{
+ "session_id": "f6d80154-4bbe-4039-8f2a-7dddc2c0403a",
+ "total_cost_usd": 0.0760976,
+ "num_turns": 1,
+ "duration_ms": 3215,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "A4",
+ "exit": 0,
+ "seconds": 4,
+ "tools_used": {},
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/A4",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "A child weighs 44 lb. Convert to kg to one decimal place. An IV antibiotic is given every 8 hours, with the first dose at 9:30 PM on Monday. List the next 6 dose times with the day."
+}

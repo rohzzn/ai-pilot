@@ -1,0 +1,133 @@
+"""Intake form 21. Generated from the forms designer."""
+
+FORM_ID = "intake_21"
+VERSION = 7
+
+FIELDS = [
+    {
+        'name': 'medicines_release_0',
+        'label_key': 'form.intake_21.f00',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'breathing_diet_1',
+        'label_key': 'form.intake_21.f01',
+        'kind': 'text',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'breathing_pharmacy_2',
+        'label_key': 'form.intake_21.f02',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'pain_transportation_3',
+        'label_key': 'form.intake_21.f03',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'growth_insurance_4',
+        'label_key': 'form.intake_21.f04',
+        'kind': 'select',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'contact_breathing_5',
+        'label_key': 'form.intake_21.f05',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'guardian_pharmacy_6',
+        'label_key': 'form.intake_21.f06',
+        'kind': 'text',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'sleep_insurance_7',
+        'label_key': 'form.intake_21.f07',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'sleep_appointment_8',
+        'label_key': 'form.intake_21.f08',
+        'kind': 'select',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'emergency_fever_9',
+        'label_key': 'form.intake_21.f09',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'medicines_cough_10',
+        'label_key': 'form.intake_21.f10',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'reason_emergency_11',
+        'label_key': 'form.intake_21.f11',
+        'kind': 'date',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'language_history_12',
+        'label_key': 'form.intake_21.f12',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'diet_symptoms_13',
+        'label_key': 'form.intake_21.f13',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'interpreter_symptoms_14',
+        'label_key': 'form.intake_21.f14',
+        'kind': 'date',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'symptoms_school_15',
+        'label_key': 'form.intake_21.f15',
+        'kind': 'select',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'language_history_16',
+        'label_key': 'form.intake_21.f16',
+        'kind': 'date',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'referral_language_17',
+        'label_key': 'form.intake_21.f17',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+]

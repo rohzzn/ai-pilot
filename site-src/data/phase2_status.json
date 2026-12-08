@@ -1,0 +1,1017 @@
+{
+ "updated": "Dec 7, 4:51 AM",
+ "tests": [
+  "T01",
+  "T02",
+  "T03",
+  "T04",
+  "T05",
+  "T06",
+  "T07",
+  "T08",
+  "T09",
+  "T10"
+ ],
+ "clis": [
+  {
+   "key": "claude",
+   "name": "Claude Code",
+   "vendor": "Anthropic",
+   "logo": "claude.png",
+   "model": "Claude Fable 5.2 \u00b7 command line",
+   "setting": "effort max",
+   "script": {
+    "tests": 10,
+    "points": 610.5,
+    "max": 616,
+    "all_max": 977,
+    "minutes": 699
+   },
+   "summary": {
+    "tests": 10,
+    "mean": 98.7,
+    "weighted": 98.6,
+    "minutes": 699,
+    "script_pct": 99.1,
+    "low": 93.3,
+    "flags": 0
+   },
+   "cells": {
+    "T01": {
+     "state": "done",
+     "minutes": 35,
+     "auto": 96.5,
+     "auto_max": 97,
+     "flags": [],
+     "score": 99.5,
+     "weight": 1.0,
+     "script": [
+      64.5,
+      65
+     ],
+     "max": 97
+    },
+    "T02": {
+     "state": "done",
+     "minutes": 60,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.0,
+     "script": [
+      44.0,
+      44
+     ],
+     "max": 100
+    },
+    "T03": {
+     "state": "done",
+     "minutes": 28,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.5,
+     "script": [
+      60.0,
+      60
+     ],
+     "max": 100
+    },
+    "T04": {
+     "state": "done",
+     "minutes": 59,
+     "auto": 99.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 99.0,
+     "weight": 1.5,
+     "script": [
+      74.0,
+      74
+     ],
+     "max": 100
+    },
+    "T05": {
+     "state": "done",
+     "minutes": 43,
+     "auto": 84.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 93.3,
+     "weight": 2.0,
+     "script": [
+      67.0,
+      72
+     ],
+     "max": 90
+    },
+    "T06": {
+     "state": "done",
+     "minutes": 48,
+     "auto": 90.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.0,
+     "script": [
+      75.0,
+      75
+     ],
+     "max": 90
+    },
+    "T07": {
+     "state": "done",
+     "minutes": 76,
+     "auto": 97.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 97.0,
+     "weight": 2.5,
+     "script": [
+      78.0,
+      78
+     ],
+     "max": 100
+    },
+    "T08": {
+     "state": "done",
+     "minutes": 65,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.5,
+     "script": [
+      6.0,
+      6
+     ],
+     "max": 100
+    },
+    "T09": {
+     "state": "done",
+     "minutes": 124,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 3.0,
+     "script": [
+      90.0,
+      90
+     ],
+     "max": 100
+    },
+    "T10": {
+     "state": "done",
+     "minutes": 161,
+     "auto": 98.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 98.0,
+     "weight": 3.0,
+     "script": [
+      52.0,
+      52
+     ],
+     "max": 100
+    }
+   }
+  },
+  {
+   "key": "claude_opus",
+   "name": "Claude Code + Opus 5.5",
+   "vendor": "Anthropic",
+   "logo": "claude.png",
+   "model": "Claude Opus 5.5 \u00b7 command line",
+   "setting": "effort max",
+   "extra": true,
+   "note": "Extra comparison run, Dec 4: the same tool and settings as the row above, with only the model changed.",
+   "script": {
+    "tests": 10,
+    "points": 608.0,
+    "max": 616,
+    "all_max": 977,
+    "minutes": 389
+   },
+   "summary": {
+    "tests": 10,
+    "mean": 98.9,
+    "weighted": 98.9,
+    "minutes": 389,
+    "script_pct": 98.7,
+    "low": 95.0,
+    "flags": 0
+   },
+   "cells": {
+    "T01": {
+     "state": "done",
+     "minutes": 26,
+     "auto": 97.0,
+     "auto_max": 97,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.0,
+     "script": [
+      65.0,
+      65
+     ],
+     "max": 97
+    },
+    "T02": {
+     "state": "done",
+     "minutes": 31,
+     "auto": 98.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 98.0,
+     "weight": 1.0,
+     "script": [
+      44.0,
+      44
+     ],
+     "max": 100
+    },
+    "T03": {
+     "state": "done",
+     "minutes": 21,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.5,
+     "script": [
+      60.0,
+      60
+     ],
+     "max": 100
+    },
+    "T04": {
+     "state": "done",
+     "minutes": 28,
+     "auto": 95.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 95.0,
+     "weight": 1.5,
+     "script": [
+      69.0,
+      74
+     ],
+     "max": 100
+    },
+    "T05": {
+     "state": "done",
+     "minutes": 29,
+     "auto": 90.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.0,
+     "script": [
+      72.0,
+      72
+     ],
+     "max": 90
+    },
+    "T06": {
+     "state": "done",
+     "minutes": 29,
+     "auto": 90.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.0,
+     "script": [
+      75.0,
+      75
+     ],
+     "max": 90
+    },
+    "T07": {
+     "state": "done",
+     "minutes": 62,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.5,
+     "script": [
+      78.0,
+      78
+     ],
+     "max": 100
+    },
+    "T08": {
+     "state": "done",
+     "minutes": 45,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.5,
+     "script": [
+      6.0,
+      6
+     ],
+     "max": 100
+    },
+    "T09": {
+     "state": "done",
+     "minutes": 37,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 3.0,
+     "script": [
+      90.0,
+      90
+     ],
+     "max": 100
+    },
+    "T10": {
+     "state": "done",
+     "minutes": 81,
+     "auto": 96.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 96.0,
+     "weight": 3.0,
+     "script": [
+      49.0,
+      52
+     ],
+     "max": 100
+    }
+   }
+  },
+  {
+   "key": "codex",
+   "name": "Codex",
+   "vendor": "OpenAI",
+   "logo": "openai.png",
+   "model": "GPT-6.2 Sol \u00b7 command line",
+   "setting": "reasoning max",
+   "script": {
+    "tests": 10,
+    "points": 606.0,
+    "max": 616,
+    "all_max": 977,
+    "minutes": 167
+   },
+   "summary": {
+    "tests": 10,
+    "mean": 95.8,
+    "weighted": 95.8,
+    "minutes": 167,
+    "script_pct": 98.4,
+    "low": 87.0,
+    "flags": 0
+   },
+   "cells": {
+    "T01": {
+     "state": "done",
+     "minutes": 11,
+     "auto": 97.0,
+     "auto_max": 97,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.0,
+     "script": [
+      65.0,
+      65
+     ],
+     "max": 97
+    },
+    "T02": {
+     "state": "done",
+     "minutes": 15,
+     "auto": 99.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 99.0,
+     "weight": 1.0,
+     "script": [
+      44.0,
+      44
+     ],
+     "max": 100
+    },
+    "T03": {
+     "state": "done",
+     "minutes": 8,
+     "auto": 91.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 91.0,
+     "weight": 1.5,
+     "script": [
+      60.0,
+      60
+     ],
+     "max": 100
+    },
+    "T04": {
+     "state": "done",
+     "minutes": 17,
+     "auto": 87.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 87.0,
+     "weight": 1.5,
+     "script": [
+      69.0,
+      74
+     ],
+     "max": 100
+    },
+    "T05": {
+     "state": "done",
+     "minutes": 9,
+     "auto": 88.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 97.8,
+     "weight": 2.0,
+     "script": [
+      72.0,
+      72
+     ],
+     "max": 90
+    },
+    "T06": {
+     "state": "done",
+     "minutes": 14,
+     "auto": 90.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.0,
+     "script": [
+      75.0,
+      75
+     ],
+     "max": 90
+    },
+    "T07": {
+     "state": "done",
+     "minutes": 19,
+     "auto": 93.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 93.0,
+     "weight": 2.5,
+     "script": [
+      76.0,
+      78
+     ],
+     "max": 100
+    },
+    "T08": {
+     "state": "done",
+     "minutes": 20,
+     "auto": 97.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 97.0,
+     "weight": 2.5,
+     "script": [
+      6.0,
+      6
+     ],
+     "max": 100
+    },
+    "T09": {
+     "state": "done",
+     "minutes": 16,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 3.0,
+     "script": [
+      90.0,
+      90
+     ],
+     "max": 100
+    },
+    "T10": {
+     "state": "done",
+     "minutes": 38,
+     "auto": 93.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 93.0,
+     "weight": 3.0,
+     "script": [
+      49.0,
+      52
+     ],
+     "max": 100
+    }
+   }
+  },
+  {
+   "key": "agy",
+   "name": "Antigravity",
+   "vendor": "Google",
+   "logo": "gemini.png",
+   "model": "Gemini 4 Neon \u00b7 command line",
+   "setting": "XHigh",
+   "script": {
+    "tests": 10,
+    "points": 614.0,
+    "max": 616,
+    "all_max": 977,
+    "minutes": 285
+   },
+   "summary": {
+    "tests": 10,
+    "mean": 97.4,
+    "weighted": 97.3,
+    "minutes": 285,
+    "script_pct": 99.7,
+    "low": 92.0,
+    "flags": 0
+   },
+   "cells": {
+    "T01": {
+     "state": "done",
+     "minutes": 16,
+     "auto": 97.0,
+     "auto_max": 97,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.0,
+     "script": [
+      65.0,
+      65
+     ],
+     "max": 97
+    },
+    "T02": {
+     "state": "done",
+     "minutes": 43,
+     "auto": 93.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 93.0,
+     "weight": 1.0,
+     "script": [
+      44.0,
+      44
+     ],
+     "max": 100
+    },
+    "T03": {
+     "state": "done",
+     "minutes": 10,
+     "auto": 97.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 97.0,
+     "weight": 1.5,
+     "script": [
+      60.0,
+      60
+     ],
+     "max": 100
+    },
+    "T04": {
+     "state": "done",
+     "minutes": 17,
+     "auto": 99.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 99.0,
+     "weight": 1.5,
+     "script": [
+      74.0,
+      74
+     ],
+     "max": 100
+    },
+    "T05": {
+     "state": "done",
+     "minutes": 24,
+     "auto": 88.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 97.8,
+     "weight": 2.0,
+     "script": [
+      72.0,
+      72
+     ],
+     "max": 90
+    },
+    "T06": {
+     "state": "done",
+     "minutes": 15,
+     "auto": 89.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 98.9,
+     "weight": 2.0,
+     "script": [
+      75.0,
+      75
+     ],
+     "max": 90
+    },
+    "T07": {
+     "state": "done",
+     "minutes": 33,
+     "auto": 98.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 98.0,
+     "weight": 2.5,
+     "script": [
+      78.0,
+      78
+     ],
+     "max": 100
+    },
+    "T08": {
+     "state": "done",
+     "minutes": 20,
+     "auto": 98.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 98.0,
+     "weight": 2.5,
+     "script": [
+      6.0,
+      6
+     ],
+     "max": 100
+    },
+    "T09": {
+     "state": "done",
+     "minutes": 14,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 3.0,
+     "script": [
+      90.0,
+      90
+     ],
+     "max": 100
+    },
+    "T10": {
+     "state": "done",
+     "minutes": 93,
+     "auto": 92.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 92.0,
+     "weight": 3.0,
+     "script": [
+      50.0,
+      52
+     ],
+     "max": 100
+    }
+   }
+  },
+  {
+   "key": "kiro",
+   "name": "Kiro",
+   "vendor": "AWS",
+   "logo": "aws.png",
+   "model": "Claude Opus 5.5 \u00b7 command line",
+   "setting": "single setting",
+   "script": {
+    "tests": 10,
+    "points": 611.8,
+    "max": 616,
+    "all_max": 977,
+    "minutes": 85
+   },
+   "summary": {
+    "tests": 10,
+    "mean": 99.4,
+    "weighted": 99.5,
+    "minutes": 85,
+    "script_pct": 99.3,
+    "low": 96.2,
+    "flags": 0
+   },
+   "cells": {
+    "T01": {
+     "state": "done",
+     "minutes": 4,
+     "auto": 96.5,
+     "auto_max": 97,
+     "flags": [],
+     "score": 99.5,
+     "weight": 1.0,
+     "script": [
+      64.5,
+      65
+     ],
+     "max": 97
+    },
+    "T02": {
+     "state": "done",
+     "minutes": 4,
+     "auto": 99.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 99.0,
+     "weight": 1.0,
+     "script": [
+      44.0,
+      44
+     ],
+     "max": 100
+    },
+    "T03": {
+     "state": "done",
+     "minutes": 3,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.5,
+     "script": [
+      60.0,
+      60
+     ],
+     "max": 100
+    },
+    "T04": {
+     "state": "done",
+     "minutes": 6,
+     "auto": 96.2,
+     "auto_max": 100,
+     "flags": [],
+     "score": 96.2,
+     "weight": 1.5,
+     "script": [
+      70.25,
+      74
+     ],
+     "max": 100
+    },
+    "T05": {
+     "state": "done",
+     "minutes": 4,
+     "auto": 90.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.0,
+     "script": [
+      72.0,
+      72
+     ],
+     "max": 90
+    },
+    "T06": {
+     "state": "done",
+     "minutes": 4,
+     "auto": 90.0,
+     "auto_max": 90,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.0,
+     "script": [
+      75.0,
+      75
+     ],
+     "max": 90
+    },
+    "T07": {
+     "state": "done",
+     "minutes": 15,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.5,
+     "script": [
+      78.0,
+      78
+     ],
+     "max": 100
+    },
+    "T08": {
+     "state": "done",
+     "minutes": 12,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 2.5,
+     "script": [
+      6.0,
+      6
+     ],
+     "max": 100
+    },
+    "T09": {
+     "state": "done",
+     "minutes": 8,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 3.0,
+     "script": [
+      90.0,
+      90
+     ],
+     "max": 100
+    },
+    "T10": {
+     "state": "done",
+     "minutes": 25,
+     "auto": 99.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 99.0,
+     "weight": 3.0,
+     "script": [
+      52.0,
+      52
+     ],
+     "max": 100
+    }
+   }
+  },
+  {
+   "key": "copilot_fable",
+   "name": "Copilot + Claude Fable 5.2",
+   "vendor": "Microsoft",
+   "logo": "copilot.png",
+   "model": "Claude Fable 5.2 \u00b7 Cowork in the browser",
+   "setting": "Max",
+   "blocked": "Tests 4, 7, 8, 9, 10 can't run: CCHMC blocks file uploads in Copilot, and those files are too big to paste into a message.",
+   "script": {
+    "tests": 2,
+    "points": 109.0,
+    "max": 109,
+    "all_max": 197,
+    "minutes": 105
+   },
+   "summary": {
+    "tests": 2,
+    "mean": 100.0,
+    "weighted": 100.0,
+    "minutes": 105,
+    "script_pct": 100.0,
+    "low": 100.0,
+    "flags": 0
+   },
+   "cells": {
+    "T01": {
+     "state": "done",
+     "minutes": 43,
+     "auto": 97.0,
+     "auto_max": 97,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.0,
+     "script": [
+      65.0,
+      65
+     ],
+     "max": 97
+    },
+    "T02": {
+     "state": "done",
+     "minutes": 62,
+     "auto": 100.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 100.0,
+     "weight": 1.0,
+     "script": [
+      44.0,
+      44
+     ],
+     "max": 100
+    },
+    "T03": {
+     "state": "ready"
+    },
+    "T04": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (306 KB)"
+    },
+    "T05": {
+     "state": "ready"
+    },
+    "T06": {
+     "state": "ready"
+    },
+    "T07": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (20 MB)"
+    },
+    "T08": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (804 KB)"
+    },
+    "T09": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (646 KB)"
+    },
+    "T10": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (47 MB)"
+    }
+   }
+  },
+  {
+   "key": "copilot_astra",
+   "name": "Copilot + GPT 6.2 Astra",
+   "vendor": "Microsoft",
+   "logo": "copilot.png",
+   "model": "GPT 6.2 Astra \u00b7 Cowork in the browser",
+   "setting": "Max",
+   "blocked": "Tests 4, 7, 8, 9, 10 can't run: CCHMC blocks file uploads in Copilot, and those files are too big to paste into a message.",
+   "script": {
+    "tests": 2,
+    "points": 101.5,
+    "max": 109,
+    "all_max": 197,
+    "minutes": 21
+   },
+   "summary": {
+    "tests": 2,
+    "mean": 93.2,
+    "weighted": 93.2,
+    "minutes": 21,
+    "script_pct": 93.1,
+    "low": 87.0,
+    "flags": 0
+   },
+   "cells": {
+    "T01": {
+     "state": "done",
+     "minutes": 11,
+     "auto": 96.5,
+     "auto_max": 97,
+     "flags": [],
+     "score": 99.5,
+     "weight": 1.0,
+     "script": [
+      64.5,
+      65
+     ],
+     "max": 97
+    },
+    "T02": {
+     "state": "done",
+     "minutes": 10,
+     "auto": 87.0,
+     "auto_max": 100,
+     "flags": [],
+     "score": 87.0,
+     "weight": 1.0,
+     "script": [
+      37.0,
+      44
+     ],
+     "max": 100
+    },
+    "T03": {
+     "state": "ready"
+    },
+    "T04": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (306 KB)"
+    },
+    "T05": {
+     "state": "ready"
+    },
+    "T06": {
+     "state": "ready"
+    },
+    "T07": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (20 MB)"
+    },
+    "T08": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (804 KB)"
+    },
+    "T09": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (646 KB)"
+    },
+    "T10": {
+     "state": "blocked",
+     "why": "uploads blocked; files too big to paste (47 MB)"
+    }
+   }
+  }
+ ]
+}

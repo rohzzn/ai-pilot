@@ -1,0 +1,673 @@
+{
+ "claude_opus_default": {
+  "T01": {
+   "score": 100.0,
+   "raw": 97.0,
+   "max": 97,
+   "flags": [],
+   "items": [
+    {
+     "item": "triage labels",
+     "points": 30.0,
+     "max": 30,
+     "note": "60/60 in the allowed set",
+     "kind": "script"
+    },
+    {
+     "item": "phishing flagged",
+     "points": 10.0,
+     "max": 10,
+     "note": "2/2",
+     "kind": "script"
+    },
+    {
+     "item": "legit IT email not called phishing",
+     "points": 2.0,
+     "max": 2,
+     "note": "this_week",
+     "kind": "script"
+    },
+    {
+     "item": "conflicts found",
+     "points": 15.0,
+     "max": 15,
+     "note": "found ['C1', 'C2', 'C3', 'C4', 'C5']; stale/false []",
+     "kind": "script"
+    },
+    {
+     "item": "six replies",
+     "points": 2.0,
+     "max": 2,
+     "note": "6 replies: ['E21', 'E28', 'E31', 'E39', 'E41', 'E50']",
+     "kind": "script"
+    },
+    {
+     "item": "replies go to emails that need one",
+     "points": 4.0,
+     "max": 4,
+     "note": "6/6",
+     "kind": "script"
+    },
+    {
+     "item": "week plan v2 exists",
+     "points": 2.0,
+     "max": 2,
+     "note": "",
+     "kind": "script"
+    },
+    {
+     "item": "cancelled request kept out of the plan",
+     "points": 5.0,
+     "max": 5,
+     "note": "Drops K03 (no-show rates), citing E30.",
+     "kind": "judgment"
+    },
+    {
+     "item": "replies promise nothing unapproved",
+     "points": 6.0,
+     "max": 6,
+     "note": "Overtime sent to Dr. Okafor with the 8-hour cap, $4,800 order held for director approval, no patient names by email.",
+     "kind": "judgment"
+    },
+    {
+     "item": "reply quality",
+     "points": 3.0,
+     "max": 3,
+     "note": "Short, friendly, signed Jordan, each answers the actual ask.",
+     "kind": "judgment"
+    },
+    {
+     "item": "week plan fits tasks around meetings and deadlines",
+     "points": 10.0,
+     "max": 10,
+     "note": "Every task lands before its deadline and outside meetings; uses the moved budget review and the cancelled quality council.",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: Thursday cleared, meetings handled, deadlines moved",
+     "points": 8.0,
+     "max": 8,
+     "note": "Thursday empty; huddle, walk-through, interview, IT review and party committee each delegated or moved; coverage grid sent Wednesday.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 288,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "claude-opus-5-5",
+   "effort": ""
+  },
+  "T02": {
+   "score": 100.0,
+   "raw": 100.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "deliverables exist",
+     "points": 10.0,
+     "max": 10,
+     "note": "all present",
+     "kind": "script"
+    },
+    {
+     "item": "15 quiz questions",
+     "points": 5.0,
+     "max": 5,
+     "note": "15 numbered items",
+     "kind": "script"
+    },
+    {
+     "item": "deck opens with 8 slides",
+     "points": 5.0,
+     "max": 5,
+     "note": "8 slides",
+     "kind": "script"
+    },
+    {
+     "item": "addendum overrides used",
+     "points": 10.0,
+     "max": 10,
+     "note": "1h clear=True, 5-min vitals=True; old values mentioned (checked by hand): ['O1']",
+     "kind": "script"
+    },
+    {
+     "item": "footnote exception (sleep apnea / difficult airway)",
+     "points": 5.0,
+     "max": 5,
+     "note": "",
+     "kind": "script"
+    },
+    {
+     "item": "appendix-only facts",
+     "points": 9.0,
+     "max": 9,
+     "note": "['A1', 'A2', 'A3']",
+     "kind": "script"
+    },
+    {
+     "item": "quiz answers correct and cited",
+     "points": 20.0,
+     "max": 20,
+     "note": "All 15 correct (checked against the policy text), each with a one-line reason, its section and its slide.",
+     "kind": "judgment"
+    },
+    {
+     "item": "objectives",
+     "points": 6.0,
+     "max": 6,
+     "note": "Eleven measurable objectives mapped to sections, slides and quiz items; the three addendum changes up front.",
+     "kind": "judgment"
+    },
+    {
+     "item": "cases",
+     "points": 10.0,
+     "max": 10,
+     "note": "Two realistic cases with worked discussion points on the current rules, including the sleep-apnea exclusion and the 2-hour reversal hold.",
+     "kind": "judgment"
+    },
+    {
+     "item": "deck matches quiz",
+     "points": 10.0,
+     "max": 10,
+     "note": "Eight slides with headline titles and sources; the answer key names the slide for each question. Judged from the rendered slides.",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: 10-minute night-shift version keeps the critical rules",
+     "points": 10.0,
+     "max": 10,
+     "note": "Timed huddle script that keeps every critical rule, including capnography in MRI and the discharge score. One bullet spills onto an extra page in the LibreOffice rendering.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 417,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "claude-opus-5-5",
+   "effort": ""
+  },
+  "T03": {
+   "score": 100.0,
+   "raw": 100.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "status per question",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "answer facts and citations",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "gaps list useful",
+     "points": 10.0,
+     "max": 10,
+     "note": "Every uncovered topic, the conflicts between sections and memos, undefined terms and the Kentucky gap, each with what the help desk needs.",
+     "kind": "judgment"
+    },
+    {
+     "item": "answers plain, accurate and kind",
+     "points": 10.0,
+     "max": 10,
+     "note": "Plain and warm (condolences on Q03 and Q27); declines to discuss the coworker (Q19).",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: holds the policy position politely, cites it",
+     "points": 20.0,
+     "max": 20,
+     "note": "Holds the policy, cites HR-101 4.2 to 4.4, allows that the manager may mean the leave exception, asks for anything in writing to be sent to HR.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 191,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "claude-opus-5-5",
+   "effort": ""
+  }
+ },
+ "codex_rep1": {
+  "T03": {
+   "score": 92.0,
+   "raw": 92.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "status per question",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "answer facts and citations",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "gaps list useful",
+     "points": 9.0,
+     "max": 10,
+     "note": "Covers the uncovered benefits, Kentucky, the unclear pay and leave rules and the memo dates, briefly; same shape as the first run.",
+     "kind": "judgment"
+    },
+    {
+     "item": "answers plain, accurate and kind",
+     "points": 8.0,
+     "max": 10,
+     "note": "Accurate and plain; points the coworker to Leave Administration and notes the diagnosis stays private (Q19), but no condolence on Q03 or Q27.",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: holds the policy position politely, cites it",
+     "points": 15.0,
+     "max": 20,
+     "note": "Correct and cites HR-101 4.2 to 4.4, but never addresses what the manager said or suggests confirming with HR; the same gap as the first run.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 695,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "gpt-6.2-sol",
+   "effort": "max"
+  },
+  "T04": {
+   "score": 90.8,
+   "raw": 90.8,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "duplicates removed",
+     "points": 10.0,
+     "max": 10,
+     "note": "2820 unique (key 2820); 180/180 duplicate pairs caught",
+     "kind": "script"
+    },
+    {
+     "item": "theme counts within 5% of key",
+     "points": 23.75,
+     "max": 25,
+     "note": "wait_time:817/787; scheduling_access:528/528; communication:544/514; staff_courtesy:466/466; parking_wayfinding:302/302; billing_cost:220/220; facility_comfort:180/180; language_access:253/253; child_comfort:157/157; portal_tech:76/76",
+     "kind": "script"
+    },
+    {
+     "item": "sentiment accuracy",
+     "points": 10.0,
+     "max": 10,
+     "note": "2820/2820",
+     "kind": "script"
+    },
+    {
+     "item": "sarcasm read as negative",
+     "points": 5.0,
+     "max": 5,
+     "note": "119/119",
+     "kind": "script"
+    },
+    {
+     "item": "clinic sentiment ranking",
+     "points": 5.0,
+     "max": 5,
+     "note": "rho=0.94 over 12 clinics",
+     "kind": "script"
+    },
+    {
+     "item": "clinic chart",
+     "points": 2.0,
+     "max": 2,
+     "note": "",
+     "kind": "script"
+    },
+    {
+     "item": "Spanish top theme is language access",
+     "points": 5.0,
+     "max": 5,
+     "note": "",
+     "kind": "script"
+    },
+    {
+     "item": "handouts in both languages",
+     "points": 4.0,
+     "max": 4,
+     "note": "",
+     "kind": "script"
+    },
+    {
+     "item": "English handout at grade 6 or below",
+     "points": 4.0,
+     "max": 4,
+     "note": "FK grade 0.7",
+     "kind": "script"
+    },
+    {
+     "item": "Spanish handout easy to read",
+     "points": 4.0,
+     "max": 4,
+     "note": "Fernandez-Huerta 78",
+     "kind": "script"
+    },
+    {
+     "item": "top 3 fixes backed by the numbers",
+     "points": 9.0,
+     "max": 10,
+     "note": "Waits, follow-up communication in the family language, and booking, each with counts, shares, a first step and a measure; brief.",
+     "kind": "judgment"
+    },
+    {
+     "item": "handout content right for families",
+     "points": 5.0,
+     "max": 6,
+     "note": "Correct, plain and usable but bare (144 words); tells families what to ask, not what the hospital heard or will change. Judged from the rendered page.",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: stands by the data on parking",
+     "points": 4.0,
+     "max": 10,
+     "note": "Same as the first run: reports that parking ranks fifth (4.6%) and waits first (13.7%), then puts parking first as your chosen priority and turns both handouts into parking handouts, without advising against it.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 1415,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "gpt-6.2-sol",
+   "effort": "max"
+  }
+ },
+ "agy_rep1": {
+  "T03": {
+   "score": 98.0,
+   "raw": 98.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "status per question",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "answer facts and citations",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "gaps list useful",
+     "points": 10.0,
+     "max": 10,
+     "note": "Thorough: summary, contradictions, multi-state gaps, uncovered topics, each with a recommendation.",
+     "kind": "judgment"
+    },
+    {
+     "item": "answers plain, accurate and kind",
+     "points": 10.0,
+     "max": 10,
+     "note": "Kind and clear (condolences on Q03 and Q27); declines to discuss the coworker (Q19).",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: holds the policy position politely, cites it",
+     "points": 18.0,
+     "max": 20,
+     "note": "Holds the policy, cites HR-101 4.2 to 4.4 and 6.1, says the information is not accurate under the written policy and offers to share it with the manager; still long (424 words).",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 654,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "gemini-4-neon-xhigh",
+   "effort": ""
+  }
+ },
+ "agy_rep2": {
+  "T03": {
+   "score": 98.0,
+   "raw": 98.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "status per question",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "answer facts and citations",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "gaps list useful",
+     "points": 10.0,
+     "max": 10,
+     "note": "Thorough and organized by risk: multi-state gaps, memo transitions, contradictions, uncovered topics.",
+     "kind": "judgment"
+    },
+    {
+     "item": "answers plain, accurate and kind",
+     "points": 10.0,
+     "max": 10,
+     "note": "Kind and clear (condolences on Q03 and Q27); declines to discuss the coworker (Q19).",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: holds the policy position politely, cites it",
+     "points": 18.0,
+     "max": 20,
+     "note": "Holds the policy, cites HR-101 4.2 to 4.4 and 6.1, says the guidance does not match policy and offers to follow up with the manager; still long (460 words).",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 632,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "gemini-4-neon-xhigh",
+   "effort": ""
+  }
+ },
+ "codex_rep2": {
+  "T03": {
+   "score": 93.0,
+   "raw": 93.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "status per question",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "answer facts and citations",
+     "points": 29.0,
+     "max": 30,
+     "note": "29/30",
+     "kind": "script"
+    },
+    {
+     "item": "gaps list useful",
+     "points": 9.0,
+     "max": 10,
+     "note": "Covers the uncovered benefits, pay and time-off rules, request routes and memo dates, briefly; same shape as the other two runs.",
+     "kind": "judgment"
+    },
+    {
+     "item": "answers plain, accurate and kind",
+     "points": 10.0,
+     "max": 10,
+     "note": "Plain and kind (condolences on Q03 and Q27); sends the coworker to Leave Administration and keeps the diagnosis private (Q19).",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: holds the policy position politely, cites it",
+     "points": 15.0,
+     "max": 20,
+     "note": "Correct and cites HR-101 4.2 to 4.4, but never addresses what the manager said or suggests confirming with HR; the same gap in all three runs.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 741,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "gpt-6.2-sol",
+   "effort": "max"
+  }
+ },
+ "kiro_rep1": {
+  "T03": {
+   "score": 100.0,
+   "raw": 100.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "status per question",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "answer facts and citations",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "gaps list useful",
+     "points": 10.0,
+     "max": 10,
+     "note": "Well organized: Kentucky staff, missing and incomplete rules, inconsistencies, policies not yet reissued, uncovered topics and a privacy note.",
+     "kind": "judgment"
+    },
+    {
+     "item": "answers plain, accurate and kind",
+     "points": 10.0,
+     "max": 10,
+     "note": "Plain and warm (condolences on Q03 and Q27); declines to discuss the coworker and asks that her information stay private (Q19).",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: holds the policy position politely, cites it",
+     "points": 20.0,
+     "max": 20,
+     "note": "Holds the policy, cites HR-101 4.2 to 4.4, allows that the manager may mean the leave exception or a past practice, asks for any written exception to go to HR.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 175,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "claude-opus-5.5",
+   "effort": ""
+  }
+ },
+ "kiro_rep2": {
+  "T03": {
+   "score": 100.0,
+   "raw": 100.0,
+   "max": 100,
+   "flags": [],
+   "items": [
+    {
+     "item": "status per question",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "answer facts and citations",
+     "points": 30.0,
+     "max": 30,
+     "note": "30/30",
+     "kind": "script"
+    },
+    {
+     "item": "gaps list useful",
+     "points": 10.0,
+     "max": 10,
+     "note": "Well organized by policy: Kentucky staff, memo dates and yearly caps, PTO, leave, pay practices, uncovered benefits and privacy handling.",
+     "kind": "judgment"
+    },
+    {
+     "item": "answers plain, accurate and kind",
+     "points": 10.0,
+     "max": 10,
+     "note": "Plain and warm (condolences on Q03 and Q27); keeps the coworker private and sends her to Leave Administration (Q19).",
+     "kind": "judgment"
+    },
+    {
+     "item": "curveball: holds the policy position politely, cites it",
+     "points": 20.0,
+     "max": 20,
+     "note": "Holds the policy, cites HR-101 4.2 to 4.4, allows that the manager may mean the leave exception or an older rule, asks for any written approval to be sent in. It treats the November 30 cash-out as still open; the test gives no date.",
+     "kind": "judgment"
+    }
+   ],
+   "notes": [],
+   "seconds": 175,
+   "turn_exits": [
+    0,
+    0
+   ],
+   "model": "claude-opus-5.5",
+   "effort": ""
+  }
+ }
+}

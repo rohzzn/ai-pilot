@@ -1,0 +1,13 @@
+clinic,unique_comments,positive_count,positive_pct,mixed_count,mixed_pct,negative_count,negative_pct,neutral_count,neutral_pct,avg_rating
+Urgent Care Liberty,361,114,31.6,36,10.0,211,58.4,0,0.0,3.0
+Urgent Care Anderson,270,95,35.2,35,13.0,140,51.9,0,0.0,3.1
+Gastroenterology,262,122,46.6,28,10.7,112,42.7,0,0.0,3.31
+Primary Care Eastgate,316,148,46.8,35,11.1,133,42.1,0,0.0,3.35
+Orthopaedics,303,159,52.5,26,8.6,118,38.9,0,0.0,3.5
+Behavioral Health,177,91,51.4,19,10.7,67,37.9,0,0.0,3.44
+Pulmonary,239,115,48.1,38,15.9,86,36.0,0,0.0,3.42
+Neurology,194,106,54.6,25,12.9,63,32.5,0,0.0,3.59
+Cardiology,237,137,57.8,24,10.1,76,32.1,0,0.0,3.7
+Endocrinology,171,97,56.7,22,12.9,52,30.4,0,0.0,3.68
+Allergy,165,112,67.9,18,10.9,35,21.2,0,0.0,3.93
+Dermatology,125,91,72.8,16,12.8,18,14.4,0,0.0,4.16

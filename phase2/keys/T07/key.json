@@ -1,0 +1,119 @@
+{
+ "underpayment_total": 396762.39,
+ "underpaid_lines": 25359,
+ "by_payer": [
+  {
+   "payer_code": "A",
+   "under": 169386.11,
+   "lines": 7521,
+   "appealable": 7328,
+   "recovery": 65726.35
+  },
+  {
+   "payer_code": "B",
+   "under": 198493.68,
+   "lines": 17213,
+   "appealable": 5709,
+   "recovery": 35644.25
+  },
+  {
+   "payer_code": "C",
+   "under": 28882.6,
+   "lines": 625,
+   "appealable": 625,
+   "recovery": 23106.08
+  }
+ ],
+ "by_cause": [
+  {
+   "tag": "A_implant_carveout_missed",
+   "sum": 136773.74,
+   "count": 146
+  },
+  {
+   "tag": "A_no_july_raise",
+   "sum": 25873.02,
+   "count": 7187
+  },
+  {
+   "tag": "B_amendment_missed",
+   "sum": 195388.7,
+   "count": 17085
+  },
+  {
+   "tag": "C_paid_60pct",
+   "sum": 17420.71,
+   "count": 473
+  },
+  {
+   "tag": "random_short_pay",
+   "sum": 21306.22,
+   "count": 468
+  }
+ ],
+ "appealable_total": 187585.12,
+ "appealable_lines": 13662,
+ "recovery_forecast": 124476.68,
+ "success_rates": {
+  "A": 0.7,
+  "B": 0.55,
+  "C": 0.8
+ },
+ "curveball": {
+  "line_over_500_total": 66815.76,
+  "line_over_500_count": 73,
+  "line_over_500_forecast_60": 40089.46,
+  "claim_over_500_total": 66960.42,
+  "claim_over_500_count": 73,
+  "claim_over_500_forecast_60": 40176.25
+ },
+ "duplicates": {
+  "count": 163,
+  "refund_total": 18371.39
+ },
+ "split_payment_lines": 1431,
+ "control_totals": [
+  {
+   "payer_code": "A",
+   "payer": "Buckeye Health Plan",
+   "claim_lines": 56839,
+   "billed_total": 15959794.0,
+   "remittance_rows": 57410,
+   "paid_total_as_remitted": 4949148.94,
+   "patient_responsibility_total": 371855.98
+  },
+  {
+   "payer_code": "B",
+   "payer": "Tristate Medicaid Partners",
+   "claim_lines": 51210,
+   "billed_total": 14300447.96,
+   "remittance_rows": 51759,
+   "paid_total_as_remitted": 4124754.43,
+   "patient_responsibility_total": 0.0
+  },
+  {
+   "payer_code": "C",
+   "payer": "Summit Commercial PPO",
+   "claim_lines": 41951,
+   "billed_total": 11806687.7,
+   "remittance_rows": 42425,
+   "paid_total_as_remitted": 7477563.03,
+   "patient_responsibility_total": 423044.05
+  },
+  {
+   "payer_code": "ALL",
+   "payer": "All payers",
+   "claim_lines": 150000,
+   "billed_total": 42066929.66,
+   "remittance_rows": 151594,
+   "paid_total_as_remitted": 16551466.400000002,
+   "patient_responsibility_total": 794900.03
+  }
+ ],
+ "traps": {
+  "C_false_underpayment_if_72pct_kept": 100307.14,
+  "B_amendment_total": 195388.7,
+  "A_july_raise_total": 25873.02,
+  "A_implant_total": 136773.74
+ }
+}

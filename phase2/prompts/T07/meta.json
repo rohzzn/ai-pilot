@@ -1,0 +1,13 @@
+{
+ "id": "T07",
+ "level": 4,
+ "title": "Underpayment hunt",
+ "category": "Finance & Revenue Cycle",
+ "limit_min": 150,
+ "deliverables": [
+  "underpayments.xlsx",
+  "cfo_summary.md|docx",
+  "cfo_summary_v2.md"
+ ],
+ "web": false
+}

@@ -1,0 +1,3 @@
+Average wait times fluctuated between 19.6 and 23.8 minutes from January through September, with a gradual decline from March to July. They then rose each month from August onward, reaching 31.2 minutes in December, up 10.6 minutes from January.
+
+Method: Averaged across all clinics and visit types, counting each unique visit once; excluded no-shows, missing wait times, and two negative wait times as presumed data errors.

@@ -1,0 +1,37 @@
+Subject: RE: Data request RDS-2291 - still waiting?
+
+From: Marcus Lee (Research Data Services)
+To: Jordan Rivera (Research Data Services)
+Date: Monday, November 16, 2026, 9:40 AM
+
+Jordan, can you reply to Dr. Patel? Background for you:
+- The extract is built and passed our first validation on Nov 10.
+- We can't release it yet. Her IRB amendment adding the 2025 encounters (IRB #2023-0417, Amendment 3) is still under review. The IRB office expects a decision by Thursday, Dec 3.
+- After approval, final QA takes 5 business days, because the 2025 data adds about 180,000 rows.
+- So the earliest realistic delivery is Thursday, Dec 10, and only if the IRB approves on Dec 3.
+- We CAN send a de-identified 2023-2024 sample (about 10% of rows) this week if she wants to start writing her analysis code.
+- Please don't promise anything earlier than Dec 10.
+Thanks,
+Marcus
+
+-----Original Message-----
+From: Dr. Anita Patel (Pulmonary Medicine)
+To: Research Data Services
+Date: Monday, November 16, 2026, 8:12 AM
+Subject: RE: Data request RDS-2291 - still waiting?
+
+It has now been five weeks since I submitted request RDS-2291 for the asthma readmissions extract. My K23 resubmission is due Friday, January 8, and I can't finish the preliminary analysis without this data. Nobody has told me what is going on. Can someone please give me a straight answer?
+
+Anita
+
+-----Original Message-----
+From: Research Data Services
+To: Dr. Anita Patel
+Date: Monday, October 12, 2026, 3:05 PM
+Subject: Data request RDS-2291 received
+
+Thank you for your request (RDS-2291: asthma readmissions 2023-2025, ages 2-17). Typical turnaround is 4-6 weeks after all approvals are in place. We will contact you if we need anything else.
+
+Research Data Services
+
+[FICTIONAL TEST DOCUMENT created for the CCHMC AI pilot. Not real people, data or policy.]

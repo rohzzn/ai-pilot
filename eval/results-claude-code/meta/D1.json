@@ -1,0 +1,22 @@
+{
+ "session_id": "03a05f85-bea1-43bc-ad68-6fe7336d698e",
+ "total_cost_usd": 0.288968,
+ "num_turns": 4,
+ "duration_ms": 30189,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "D1",
+ "exit": 0,
+ "seconds": 31,
+ "tools_used": {
+  "Bash": 3
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/D1",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: clinic_visits.csv (in the current folder).\n\nAnalyze the attached clinic visit file. First check data quality (duplicates, missing values, impossible values) and tell me exactly what you removed. Then give the average and median wait time by clinic, sorted from longest to shortest."
+}

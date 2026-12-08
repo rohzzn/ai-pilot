@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No-show rate by clinic</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1f2933;
+    --muted: #5f6b7a;
+    --grid: #e3e7ec;
+    --axis: #9aa5b1;
+    --bar: #2b6cb0;
+    --border: #cbd2d9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181d;
+      --text: #e6eaef;
+      --muted: #9aa5b1;
+      --grid: #2a313a;
+      --axis: #5f6b7a;
+      --bar: #63a4e8;
+      --border: #3a434e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.4;
+  }
+  main { max-width: 780px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 0.9rem; margin: 0 0 20px; }
+  .controls { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  label { font-size: 0.95rem; font-weight: 600; }
+  select {
+    font: inherit;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+  }
+  #summary { font-size: 0.95rem; margin: 0 0 4px; min-height: 1.4em; }
+  svg { display: block; width: 100%; height: auto; }
+  .grid { stroke: var(--grid); stroke-width: 1; }
+  .baseline { stroke: var(--axis); stroke-width: 1; }
+  .tick, .count { fill: var(--muted); font-size: 12px; }
+  .clinic { fill: var(--text); font-size: 13px; font-weight: 600; }
+  .value { fill: var(--text); font-size: 13px; font-weight: 600; }
+  .axis-title { fill: var(--muted); font-size: 12px; }
+  .bar { fill: var(--bar); }
+  .bar.small { fill-opacity: 0.45; }
+  .note { color: var(--muted); font-size: 0.85rem; margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>No-show rate by clinic</h1>
+  <p class="sub">Scheduled visits, 3 Jan – 31 Dec 2025. Source: clinic_visits.csv, 600 visits after removing 5 exact duplicate rows.</p>
+
+  <div class="controls">
+    <label for="insurance">Insurance type</label>
+    <select id="insurance"></select>
+  </div>
+
+  <p id="summary" aria-live="polite"></p>
+  <svg id="chart" viewBox="0 0 720 400" role="img" aria-labelledby="chart-desc">
+    <desc id="chart-desc"></desc>
+  </svg>
+  <p class="note" id="small-note" hidden></p>
+</main>
+
+<script>
+// Counts from clinic_visits.csv after dropping exact duplicate rows (605 rows -> 600).
+// Each entry: [clinic, insurance, visits, no-shows]
+var DATA = [
+  ["Cardiology",       "Commercial", 48,  3],
+  ["Cardiology",       "Medicaid",   46, 10],
+  ["Cardiology",       "Self-pay",    5,  0],
+  ["Endocrinology",    "Commercial", 53,  2],
+  ["Endocrinology",    "Medicaid",   50,  8],
+  ["Endocrinology",    "Self-pay",    8,  3],
+  ["Gastroenterology", "Commercial", 58,  3],
+  ["Gastroenterology", "Medicaid",   55,  6],
+  ["Gastroenterology", "Self-pay",    6,  1],
+  ["Neurology",        "Commercial", 67, 11],
+  ["Neurology",        "Medicaid",   54, 12],
+  ["Neurology",        "Self-pay",    9,  1],
+  ["Pulmonary",        "Commercial", 75,  3],
+  ["Pulmonary",        "Medicaid",   52,  7],
+  ["Pulmonary",        "Self-pay",   14,  3]
+];
+
+var ALL = "All";
+var SMALL_N = 20; // bars built on fewer visits than this are drawn lighter
+
+function unique(values) {
+  return values.filter(function (v, i) { return values.indexOf(v) === i; });
+}
+
+var CLINICS = unique(DATA.map(function (d) { return d[0]; }));
+var INSURANCES = unique(DATA.map(function (d) { return d[1]; }));
+
+// Per-clinic totals for one insurance type (or all of them).
+function summarize(insurance) {
+  return CLINICS.map(function (clinic) {
+    var visits = 0, noShows = 0;
+    DATA.forEach(function (d) {
+      if (d[0] === clinic && (insurance === ALL || d[1] === insurance)) {
+        visits += d[2];
+        noShows += d[3];
+      }
+    });
+    return {
+      clinic: clinic,
+      visits: visits,
+      noShows: noShows,
+      rate: visits > 0 ? noShows / visits : null
+    };
+  });
+}
+
+// One y-axis for every filter, so bar heights stay comparable when switching.
+var Y_MAX = (function () {
+  var max = 0;
+  [ALL].concat(INSURANCES).forEach(function (ins) {
+    summarize(ins).forEach(function (r) {
+      if (r.rate !== null && r.rate > max) max = r.rate;
+    });
+  });
+  return Math.max(0.1, Math.ceil(max * 10 - 1e-9) / 10);
+})();
+
+function pct(rate) {
+  return (rate * 100).toFixed(1) + "%";
+}
+
+var SVG_NS = "http://www.w3.org/2000/svg";
+
+function el(name, attrs, text) {
+  var node = document.createElementNS(SVG_NS, name);
+  for (var key in attrs) node.setAttribute(key, attrs[key]);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function render(insurance) {
+  var rows = summarize(insurance);
+  var svg = document.getElementById("chart");
+  var desc = document.getElementById("chart-desc");
+  while (svg.lastChild && svg.lastChild !== desc) svg.removeChild(svg.lastChild);
+
+  var W = 720, H = 400;
+  var m = { top: 28, right: 12, bottom: 58, left: 52 };
+  var plotW = W - m.left - m.right;
+  var plotH = H - m.top - m.bottom;
+  var y = function (rate) { return m.top + plotH * (1 - rate / Y_MAX); };
+
+  // Gridlines and y-axis labels every 10 percentage points
+  var steps = Math.round(Y_MAX * 10);
+  for (var i = 0; i <= steps; i++) {
+    var rate = i / 10;
+    svg.appendChild(el("line", {
+      x1: m.left, x2: W - m.right, y1: y(rate), y2: y(rate),
+      "class": i === 0 ? "baseline" : "grid"
+    }));
+    svg.appendChild(el("text", {
+      x: m.left - 8, y: y(rate) + 4, "text-anchor": "end", "class": "tick"
+    }, (rate * 100).toFixed(0) + "%"));
+  }
+  svg.appendChild(el("text", {
+    x: 14, y: m.top + plotH / 2, "text-anchor": "middle", "class": "axis-title",
+    transform: "rotate(-90 14 " + (m.top + plotH / 2) + ")"
+  }, "No-show rate"));
+
+  var band = plotW / rows.length;
+  var barW = band * 0.56;
+
+  rows.forEach(function (r, idx) {
+    var cx = m.left + band * (idx + 0.5);
+    var counts = r.noShows + " of " + r.visits + " visits";
+
+    if (r.rate === null) {
+      svg.appendChild(el("text", {
+        x: cx, y: y(0) - 8, "text-anchor": "middle", "class": "count"
+      }, "no visits"));
+    } else {
+      var top = y(r.rate);
+      var bar = el("rect", {
+        x: cx - barW / 2, y: top, width: barW, height: y(0) - top,
+        "class": r.visits < SMALL_N ? "bar small" : "bar"
+      });
+      bar.appendChild(el("title", {}, r.clinic + ": " + pct(r.rate) + " (" + counts + ")"));
+      svg.appendChild(bar);
+      svg.appendChild(el("text", {
+        x: cx, y: top - 7, "text-anchor": "middle", "class": "value"
+      }, pct(r.rate)));
+    }
+
+    svg.appendChild(el("text", {
+      x: cx, y: y(0) + 20, "text-anchor": "middle", "class": "clinic"
+    }, r.clinic));
+    svg.appendChild(el("text", {
+      x: cx, y: y(0) + 38, "text-anchor": "middle", "class": "count"
+    }, r.visits > 0 ? counts : ""));
+  });
+
+  // Text summary above the chart
+  var visits = 0, noShows = 0;
+  rows.forEach(function (r) { visits += r.visits; noShows += r.noShows; });
+  var who = insurance === ALL ? "All insurance types" : insurance;
+  document.getElementById("summary").textContent = visits > 0
+    ? who + ": " + noShows + " no-shows out of " + visits + " visits (" + pct(noShows / visits) + " overall)"
+    : who + ": no visits";
+
+  // Screen-reader description of the chart
+  desc.textContent = "Bar chart of no-show rate by clinic, " + (insurance === ALL ? "all insurance types" : insurance + " only") + ". " +
+    rows.map(function (r) {
+      return r.clinic + ": " + (r.rate === null ? "no visits" : pct(r.rate) + ", " + r.noShows + " of " + r.visits + " visits");
+    }).join("; ") + ".";
+
+  // Warn when any bar rests on very few visits
+  var note = document.getElementById("small-note");
+  var anySmall = rows.some(function (r) { return r.visits > 0 && r.visits < SMALL_N; });
+  note.hidden = !anySmall;
+  note.textContent = anySmall
+    ? "Lighter bars are based on fewer than " + SMALL_N + " visits, so one or two no-shows move the rate a lot."
+    : "";
+}
+
+var select = document.getElementById("insurance");
+[ALL].concat(INSURANCES).forEach(function (ins) {
+  var option = document.createElement("option");
+  option.value = ins;
+  option.textContent = ins === ALL ? "All insurance types" : ins;
+  select.appendChild(option);
+});
+select.addEventListener("change", function () { render(select.value); });
+render(ALL);
+</script>
+</body>
+</html>

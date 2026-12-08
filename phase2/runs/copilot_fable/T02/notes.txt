@@ -1,0 +1,3 @@
+Turn 1 hit the 45-minute limit: stopped at 52m 4s (7 minutes late on our side). Its activity log shows deck.pptx, a reworked deck_r2.pptx and the three written files being made in its sandbox, but none had reached the chat's Output panel, so nothing was delivered. Most of the time went on PowerPoint layout experiments (probe.pptx).
+Turn 2 (the curveball) was sent as in the CLI protocol, with the 22-minute limit.
+Turn 2 finished in 9m 52s and saved all five files (the four module files plus night_shift_10min.md) to the Output panel at 17:53; files downloaded from there.

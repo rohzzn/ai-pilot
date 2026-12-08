@@ -1,0 +1,33 @@
+code,description,rate
+99202,"New patient visit, straightforward",72.00
+99203,"New patient visit, low",110.00
+99204,"New patient visit, moderate",165.00
+99205,"New patient visit, high",215.00
+99212,"Established visit, straightforward",55.00
+99213,"Established visit, low",90.00
+99214,"Established visit, moderate",128.00
+99215,"Established visit, high",180.00
+94010,Spirometry,34.00
+94060,Spirometry before and after bronchodilator,58.00
+94726,Plethysmography,62.00
+93000,Electrocardiogram,17.00
+93306,Echocardiogram complete,210.00
+71045,"Chest X-ray, 1 view",26.00
+71046,"Chest X-ray, 2 views",32.00
+76705,"Abdominal ultrasound, limited",98.00
+70450,CT head without contrast,118.00
+72148,MRI lumbar spine,230.00
+80048,Basic metabolic panel,9.50
+80053,Comprehensive metabolic panel,11.20
+85025,Complete blood count,8.10
+87635,SARS-CoV-2 PCR,41.00
+87880,Strep A rapid test,13.00
+81001,Urinalysis,3.40
+96372,Injection,14.00
+90471,Immunization administration,18.00
+20610,"Joint injection, major",62.00
+29125,Short arm splint,48.00
+12002,Simple repair 2.6-7.5 cm,105.00
+10060,Drainage of abscess,112.00
+C1713,Anchor/screw for bone fixation (implant),160.00
+L8699,"Prosthetic implant, not otherwise specified",220.00

@@ -1,0 +1,3633 @@
+{
+ "slug": "copilot",
+ "logo": "copilot.png",
+ "tint": "#E6EDFA",
+ "name": "Copilot",
+ "vendor": "Microsoft 365 Copilot, by Microsoft",
+ "tagline": "AI inside Word, Excel, PowerPoint, Outlook and Teams, grounded in your work data.",
+ "hipaa_short": "Microsoft BAA",
+ "what": "Microsoft 365 Copilot brings AI chat, search, notebooks and agents to the Microsoft 365 Copilot app and into Word, Excel, PowerPoint, Outlook and Teams. It works from the data each person can already open, through Work IQ. Copilot Chat comes free with eligible Microsoft 365 plans. The Copilot license adds work-data grounding, Researcher, Analyst and Copilot inside the apps, while Cowork and Autopilot bill by usage.",
+ "works_on": [
+  {
+   "label": "Web",
+   "logo": null
+  },
+  {
+   "label": "Windows",
+   "logo": "windows.png"
+  },
+  {
+   "label": "macOS, iOS and CarPlay",
+   "logo": "apple.svg"
+  },
+  {
+   "label": "Android",
+   "logo": "android.svg"
+  },
+  {
+   "label": "Word",
+   "logo": "word.png"
+  },
+  {
+   "label": "Excel",
+   "logo": "excel.png"
+  },
+  {
+   "label": "PowerPoint",
+   "logo": "powerpoint.png"
+  },
+  {
+   "label": "Outlook",
+   "logo": "outlook.png"
+  },
+  {
+   "label": "Teams",
+   "logo": "teams.png"
+  },
+  {
+   "label": "OneNote",
+   "logo": "onenote.png"
+  },
+  {
+   "label": "SharePoint",
+   "logo": "sharepoint.png"
+  },
+  {
+   "label": "OneDrive",
+   "logo": "onedrive.png"
+  },
+  {
+   "label": "Edge",
+   "logo": "edge.png"
+  }
+ ],
+ "highlights": [
+  "Copilot in Word, Excel, PowerPoint, Outlook and Teams",
+  "Works from data each person can already access",
+  "Copilot Cowork delegates multi-step work, built with Anthropic",
+  "Researcher and Analyst agents",
+  "Model choice: OpenAI GPT-5.x and Anthropic Claude",
+  "Copilot Studio and Agent Builder for custom agents",
+  "Purview, SharePoint Advanced Management and data protection",
+  "Dragon Copilot for ambient clinical notes"
+ ],
+ "plans": [
+  {
+   "name": "Copilot Chat",
+   "price": "Included",
+   "unit": "",
+   "note": "With eligible Microsoft 365 plans",
+   "desc": "Web-grounded AI chat. Agents are billed pay-as-you-go."
+  },
+  {
+   "name": "Microsoft 365 Copilot Business",
+   "price": "$18",
+   "unit": "user / month",
+   "note": "Yearly promo to Dec 31, 2026 ($21 list) · up to 300 users",
+   "desc": "Copilot in the apps, work-data chat, Researcher and Analyst, model choice and analytics."
+  },
+  {
+   "name": "Business Standard + Copilot",
+   "price": "$23.50",
+   "unit": "user / month",
+   "note": "Billed yearly ($28.20 monthly)",
+   "desc": "Office apps, email and Teams with Copilot included."
+  },
+  {
+   "name": "Business Premium + Copilot",
+   "price": "$32",
+   "unit": "user / month",
+   "note": "Billed yearly ($38.40 monthly)",
+   "desc": "Adds advanced security, device management and data protection."
+  },
+  {
+   "name": "Microsoft 365 Copilot (enterprise)",
+   "price": "$30",
+   "unit": "user / month",
+   "note": "Billed yearly · confirm with Microsoft",
+   "desc": "Add-on for organizations above 300 users on Microsoft 365 E3 or E5."
+  },
+  {
+   "name": "Microsoft 365 E7",
+   "price": "$99",
+   "unit": "user / month",
+   "note": "Since May 2026 · reported price",
+   "desc": "E5 plus Copilot, Agent 365 and Entra Suite."
+  },
+  {
+   "name": "Cowork, Autopilot and Work IQ API",
+   "price": "Usage-based",
+   "unit": "",
+   "note": "",
+   "desc": "Pay-as-you-go Copilot credits on top of a license."
+  },
+  {
+   "name": "Copilot Studio",
+   "price": "Credits or license",
+   "unit": "",
+   "note": "",
+   "desc": "For building and running custom agents."
+  },
+  {
+   "name": "Dragon Copilot",
+   "price": "Contact sales",
+   "unit": "",
+   "note": "",
+   "desc": "Separate license for clinical documentation."
+  }
+ ],
+ "hipaa": {
+  "status": "Microsoft BAA",
+  "text": "Microsoft's HIPAA BAA, part of its Product Terms for enterprise customers, lists Microsoft 365 Copilot among the covered services. Before using patient data, check with Microsoft that usage-billed features (Cowork, Autopilot) and third-party models (Anthropic, xAI) are covered too. Dragon Copilot is built for clinical use."
+ },
+ "good_to_know": [
+  "Copilot only sees what each person can already open, so fix oversharing in SharePoint before rollout.",
+  "Copilot Chat is free with Microsoft 365; grounding in work data needs a Copilot license.",
+  "Admins switch Anthropic and xAI models on or off by user or group.",
+  "Cowork, Autopilot and the Work IQ API use pay-as-you-go Copilot credits.",
+  "Microsoft Ignite runs November 17–20, 2026, so expect new announcements this week."
+ ],
+ "models": [
+  {
+   "name": "OpenAI GPT-5.5 Thinking",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "desc": "Multistep reasoning model in Copilot Chat; Microsoft gives Copilot licensees priority access to the latest GPT-5.x models.",
+   "fields": [
+    [
+     "Type",
+     "Reasoning"
+    ],
+    [
+     "Released",
+     "May 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, files → Text"
+    ],
+    [
+     "Where you can use it",
+     "Copilot Chat, Researcher, agents"
+    ],
+    [
+     "Price",
+     "Included in license"
+    ]
+   ],
+   "best_for": "Complex questions over work data"
+  },
+  {
+   "name": "Anthropic Claude (Sonnet 5 and others)",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    },
+    {
+     "src": "claude.png",
+     "alt": "Claude"
+    },
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    }
+   ],
+   "desc": "Claude models selectable in Copilot Chat, Researcher and Word; Sonnet 5 is Word's default for higher-reasoning edits. Admins enable Anthropic models per user or group.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Jun 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, files → Text"
+    ],
+    [
+     "Where you can use it",
+     "Copilot Chat, Researcher, Word, Copilot Studio"
+    ],
+    [
+     "Price",
+     "Included in license"
+    ]
+   ],
+   "best_for": "Long documents, careful editing, research"
+  },
+  {
+   "name": "OpenAI GPT-5.5 Instant",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "desc": "Fast responses for everyday chat.",
+   "fields": [
+    [
+     "Type",
+     "Fast/small"
+    ],
+    [
+     "Released",
+     "May 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, files → Text"
+    ],
+    [
+     "Where you can use it",
+     "Copilot Chat"
+    ],
+    [
+     "Price",
+     "Included in license"
+    ]
+   ],
+   "best_for": "Quick answers and drafting"
+  },
+  {
+   "name": "GitHub Copilot model picker",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "githubcopilot.svg",
+     "alt": "GitHub Copilot"
+    },
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    },
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    },
+    {
+     "src": "google.svg",
+     "alt": "Google"
+    }
+   ],
+   "desc": "GitHub Copilot lets developers choose among OpenAI, Anthropic, Google and other models.",
+   "fields": [
+    [
+     "Type",
+     "Coding"
+    ],
+    [
+     "Released",
+     "Jun 2025"
+    ],
+    [
+     "Context window",
+     "Varies"
+    ],
+    [
+     "Max output",
+     "Varies"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, code, images → Text, code"
+    ],
+    [
+     "Where you can use it",
+     "GitHub Copilot"
+    ],
+    [
+     "Price",
+     "Plan-based premium requests"
+    ]
+   ],
+   "best_for": "Coding"
+  },
+  {
+   "name": "ChatGPT Images 2.0",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "desc": "Image generation and editing inside Copilot Cowork.",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "Aug 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Images"
+    ],
+    [
+     "Where you can use it",
+     "Copilot Cowork"
+    ],
+    [
+     "Price",
+     "Usage-based"
+    ]
+   ],
+   "best_for": "Visuals in delegated tasks"
+  },
+  {
+   "name": "MAI-Image-2-Efficient",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "desc": "Microsoft's fast image model, available in Copilot in PowerPoint.",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "Jul 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Images"
+    ],
+    [
+     "Where you can use it",
+     "PowerPoint, Create"
+    ],
+    [
+     "Price",
+     "Included"
+    ]
+   ],
+   "best_for": "Slide visuals"
+  },
+  {
+   "name": "FLUX.2 Flex (Black Forest Labs)",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "desc": "Third-party image model offered in PowerPoint.",
+   "fields": [
+    [
+     "Type",
+     "Image"
+    ],
+    [
+     "Released",
+     "Jun 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Images"
+    ],
+    [
+     "Where you can use it",
+     "PowerPoint"
+    ],
+    [
+     "Price",
+     "Included"
+    ]
+   ],
+   "best_for": "Alternative image styles"
+  },
+  {
+   "name": "Microsoft Foundry model catalog",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    },
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    }
+   ],
+   "desc": "Bring-your-own models (OpenAI, Anthropic, open models and more) into Copilot Studio agents through Microsoft Foundry.",
+   "fields": [
+    [
+     "Type",
+     "Other"
+    ],
+    [
+     "Released",
+     "Nov 2025"
+    ],
+    [
+     "Context window",
+     "Varies"
+    ],
+    [
+     "Max output",
+     "Varies"
+    ],
+    [
+     "Takes in → gives back",
+     "Varies → Varies"
+    ],
+    [
+     "Where you can use it",
+     "Copilot Studio, Foundry"
+    ],
+    [
+     "Price",
+     "Azure consumption"
+    ]
+   ],
+   "best_for": "Custom agents with a specific model"
+  },
+  {
+   "name": "xAI models",
+   "api": "",
+   "status": "Preview",
+   "faded": false,
+   "logos": [],
+   "desc": "xAI models admins can enable for specific users and groups.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "May 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Text"
+    ],
+    [
+     "Where you can use it",
+     "Copilot Chat (admin-enabled)"
+    ],
+    [
+     "Price",
+     "Included in license"
+    ]
+   ],
+   "best_for": "Teams that want another model choice"
+  },
+  {
+   "name": "GPT-5.1 for declarative agents",
+   "api": "",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "desc": "Declarative agents moved to GPT-5.1 with automatic model selection in Feb 2026.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Feb 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Text"
+    ],
+    [
+     "Where you can use it",
+     "Agent Builder agents"
+    ],
+    [
+     "Price",
+     "Included"
+    ]
+   ],
+   "best_for": ""
+  },
+  {
+   "name": "GPT-5.2 (Quick Response / Think Deeper)",
+   "api": "",
+   "status": "Legacy",
+   "faded": true,
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "desc": "Early-2026 default in the Copilot Chat model selector, with Quick Response and Think Deeper modes.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Jan 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, files → Text"
+    ],
+    [
+     "Where you can use it",
+     "Copilot Chat"
+    ],
+    [
+     "Price",
+     "Included"
+    ]
+   ],
+   "best_for": ""
+  }
+ ],
+ "models_note": "8 current, 11 listed",
+ "categories": [
+  {
+   "id": "chat",
+   "name": "Chat & everyday assistant"
+  },
+  {
+   "id": "search",
+   "name": "Search & deep research"
+  },
+  {
+   "id": "memory",
+   "name": "Memory & personalization"
+  },
+  {
+   "id": "workspaces",
+   "name": "Projects, spaces & knowledge"
+  },
+  {
+   "id": "files",
+   "name": "Files, data & analysis"
+  },
+  {
+   "id": "create",
+   "name": "Docs, slides, canvases & apps"
+  },
+  {
+   "id": "media",
+   "name": "Images, video, audio & voice"
+  },
+  {
+   "id": "agents",
+   "name": "Agents & automation"
+  },
+  {
+   "id": "custom",
+   "name": "Custom assistants & skills"
+  },
+  {
+   "id": "integrations",
+   "name": "Connectors, plugins & integrations"
+  },
+  {
+   "id": "surfaces",
+   "name": "Apps, devices & surfaces"
+  },
+  {
+   "id": "collab",
+   "name": "Collaboration & sharing"
+  },
+  {
+   "id": "coding",
+   "name": "Coding tools"
+  },
+  {
+   "id": "platform",
+   "name": "API & developer platform"
+  },
+  {
+   "id": "admin",
+   "name": "Admin, governance & analytics"
+  },
+  {
+   "id": "security",
+   "name": "Security, privacy & compliance"
+  },
+  {
+   "id": "health",
+   "name": "Healthcare & life sciences"
+  },
+  {
+   "id": "plans",
+   "name": "Plans, pricing & limits"
+  },
+  {
+   "id": "learning",
+   "name": "Learning, training & community"
+  }
+ ],
+ "features": [
+  {
+   "cat": "chat",
+   "name": "Microsoft 365 Copilot Chat",
+   "logos": [],
+   "badges": [],
+   "desc": "Secure AI chat grounded in the web and, with a Copilot license, in your work data via Work IQ.",
+   "plans": "Free with eligible Microsoft 365 plans; work grounding needs a Copilot license",
+   "where": "Web · Desktop · Mobile · Teams · Outlook",
+   "date": "Sep 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Unified web and work chat",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "One chat with a Work IQ button that switches access to work data on or off.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop · Mobile",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Model choice",
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    },
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Pick OpenAI or Anthropic models (xAI optional) per chat; admins control access by group.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Regenerate and switch model",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Try again for a new answer, or re-ask with a different model.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Voice",
+   "logos": [],
+   "badges": [],
+   "desc": "Talk with Copilot on mobile, desktop and web.",
+   "plans": "All Copilot users",
+   "where": "Mobile · Desktop · Web",
+   "date": "Sep 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Vision for screen and camera",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot analyzes a shared desktop screen or a live phone camera feed.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Desktop · Mobile",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Take Screenshot tool",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Capture a screenshot and include it in a prompt.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Open files inside chat",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    },
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Cited Word, Excel, PowerPoint and PDF files and Outlook emails open next to the chat.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Inline images in answers",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Shows relevant images from your files and meetings inside responses.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Rich web answer cards",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Weather, stocks and similar Bing answer cards in chat.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Agent recommendations",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot suggests installed agents that fit what you're asking.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Copilot Library",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "One place for all your Copilot-generated images and pages.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Chat history with infinite scroll and filters",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Scroll back through all chats and filter history.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Microsoft 365 Copilot Search",
+   "logos": [],
+   "badges": [],
+   "desc": "AI enterprise search across Microsoft 365 and connected sources, with chat built into results for follow-ups.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop · Mobile",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Researcher",
+   "logos": [
+    {
+     "src": "hubspot.svg",
+     "alt": "HubSpot"
+    }
+   ],
+   "badges": [],
+   "desc": "Deep-research agent over work data and the web, with citations, model and mode selection, and connectors such as HubSpot and Canva.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Apr 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Web grounding",
+   "logos": [],
+   "badges": [],
+   "desc": "Copilot grounds answers in the web through Bing; admins can switch it off.",
+   "plans": "All Copilot users",
+   "where": "All",
+   "date": "Sep 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Authoritative sites",
+   "logos": [
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Admins mark up to 100 SharePoint sites as authoritative so Copilot Search ranks them first.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Admin center",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Meeting search",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Find meetings by topic, keywords or organizer across the past two months of bodies, chats and transcripts.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Search filters and sorting",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Source filters, date sorting for mail, attachments as pills and people search by department.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Context IQ",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    },
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Scope a prompt to a Teams channel, SharePoint list or specific files.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Delegate calendar search",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Delegates can search another person's meetings in Copilot Chat.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "Copilot Memory and personalization",
+   "logos": [],
+   "badges": [],
+   "desc": "Copilot remembers your preferences and context, and you can set custom instructions.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop · Mobile",
+   "date": "Jul 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "memory",
+   "name": "People Skills",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "AI-inferred skills profiles for people in your organization; admins can delete the data.",
+   "plans": "Microsoft 365 Copilot (E3/E5 inferencing)",
+   "where": "Web · Desktop",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Copilot Notebooks",
+   "logos": [],
+   "badges": [],
+   "desc": "Gather files, pages, emails, meetings and web links as references and chat over them.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop · Mobile",
+   "date": "Apr 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Notebook outputs",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Turn a notebook into a Word document, Excel workbook, PowerPoint deck, mind map or audio overview.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Notebooks in OneNote",
+   "logos": [
+    {
+     "src": "onenote.png",
+     "alt": "Microsoft OneNote"
+    },
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot Notebooks inside OneNote on web, iPhone and iPad, with a redesigned overview.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Mobile",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Multimodal capture",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Capture audio, images and typed notes in one session and organize them into a Copilot Page.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Mobile",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Copilot Pages",
+   "logos": [],
+   "badges": [],
+   "desc": "Editable AI-generated pages to share and co-edit; on mobile Copilot can edit pages by command.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop · Mobile",
+   "date": "Sep 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Analyst",
+   "logos": [
+    {
+     "src": "python.svg",
+     "alt": "Python"
+    }
+   ],
+   "badges": [],
+   "desc": "Data-science agent that reasons over files and runs Python for analysis and charts.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Apr 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Edit with Copilot in Excel",
+   "logos": [
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    },
+    {
+     "src": "python.svg",
+     "alt": "Python"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Build and change workbooks by chat, run Python, jump to changes and see Copilot attribution.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Excel",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "COPILOT function in Excel",
+   "logos": [
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    }
+   ],
+   "badges": [],
+   "desc": "Use =COPILOT() inside cells to classify, summarize or generate text.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Excel",
+   "date": "Aug 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Code interpreter on found files",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Analyze files you locate through Copilot search.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "OneDrive and SharePoint file Copilot",
+   "logos": [
+    {
+     "src": "onedrive.png",
+     "alt": "Microsoft OneDrive"
+    },
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "File summaries, suggested prompts in previews and a floating Copilot button.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "List email attachments",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Ask Copilot to list attachments from sent or received mail.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Copilot in Word",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    },
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Drafts and edits documents directly with tracked, reversible changes, with OpenAI and Anthropic models to choose from.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Word",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Copilot in PowerPoint",
+   "logos": [
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    },
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Builds decks from files, emails, meetings, Teams chats and the web; reuses an attached deck's style; adds custom skills and attached images.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "PowerPoint",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Copilot in Outlook",
+   "logos": [
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Summarizes threads, drafts with coaching, schedules meetings, preps you for meetings, triages mail and reasons over your whole inbox.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Outlook",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Copilot in Teams",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Meeting recaps and Q&A, plus Copilot Chat in chats, channels, meetings and the Queues app.",
+   "plans": "Microsoft 365 Copilot (needs Teams)",
+   "where": "Teams",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Copilot in Forms, Planner and SharePoint",
+   "logos": [
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Improve forms and analyze responses, manage Planner tasks by chat, and plan and build SharePoint solutions.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Forms · Planner · SharePoint",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Create",
+   "logos": [],
+   "badges": [],
+   "desc": "Make images, posters, banners and videos in the Copilot app, with brand kits.",
+   "plans": "Microsoft 365 Copilot (priority)",
+   "where": "Web · Desktop",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Brand kits",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Upload brand guidelines to generate a brand kit, then apply it to visuals and decks.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Office files from agents",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    },
+    {
+     "src": "onedrive.png",
+     "alt": "Microsoft OneDrive"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Agents generate Word, Excel and PowerPoint files saved to OneDrive.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Explain in PowerPoint",
+   "logos": [
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Explain slide text, shapes and images, including during PowerPoint Live.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "PowerPoint",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Voice Q&A in Word",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Ask spoken questions during Read Aloud and audio overviews.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Word",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Image generation",
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Generate images with MAI-Image-2-Efficient, ChatGPT Images 2.0 or FLUX.2 Flex depending on the app.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Video generation",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "AI video creation, controlled by an admin setting.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "media",
+   "name": "Designer image editing in PowerPoint",
+   "logos": [
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Upscale, remove backgrounds and move elements in images.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "PowerPoint",
+   "date": "Mar 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Copilot Cowork",
+   "logos": [
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    },
+    {
+     "src": "edge.png",
+     "alt": "Microsoft Edge"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Delegate multi-step outcomes across Microsoft 365 and outside data with approvals; built with Anthropic, runs in your tenant's cloud, can use your local Edge browser.",
+   "plans": "Usage-based (Copilot credits)",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Copilot Autopilot",
+   "logos": [],
+   "badges": [
+    "New",
+    "Frontier"
+   ],
+   "desc": "Advanced autonomous experience in the Copilot app, billed by usage. Rolling out to Frontier customers from November 17, 2026.",
+   "plans": "Usage-based (Copilot credits)",
+   "where": "Web · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Facilitator",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    }
+   ],
+   "badges": [],
+   "desc": "Takes meeting notes, tracks agenda and action items in Teams.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Teams",
+   "date": "Sep 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Workflows and App Builder agents",
+   "logos": [],
+   "badges": [],
+   "desc": "Describe an automation or a simple app and the agent builds it.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Planner Agent",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Ask questions and manage tasks in Planner by chat, including basic plans.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Planner",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Learning Agent",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Personalized microlearning and learning paths.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Desktop",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Employee Self-Service agent",
+   "logos": [],
+   "badges": [],
+   "desc": "HR and IT self-service agent with a brandable landing page.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "SharePoint list agent",
+   "logos": [
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Creates Microsoft Lists, with schemas, from plain-language prompts.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "SharePoint",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Scheduled prompts",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Run recurring prompts on a schedule, including prompts to agents such as Analyst.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "AI Workflows in Teams",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot-powered scheduled prompt templates in the Teams Workflows app.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Teams",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Multi-agent workflows",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Agents call other agents, and you can see their interactions.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Agent tasks in the Windows taskbar",
+   "logos": [
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Status of long-running agent tasks shows in the taskbar.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Windows",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Copilot Mode in Edge",
+   "logos": [
+    {
+     "src": "edge.png",
+     "alt": "Microsoft Edge"
+    }
+   ],
+   "badges": [],
+   "desc": "Agentic browsing in Microsoft Edge.",
+   "plans": "All Copilot users",
+   "where": "Edge",
+   "date": "Jul 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Sales, Service and Finance agents",
+   "logos": [],
+   "badges": [],
+   "desc": "Role agents that work with CRM and ERP data.",
+   "plans": "Separate role licenses",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Agent Builder",
+   "logos": [
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [],
+   "desc": "Build declarative agents in the Copilot app with instructions, knowledge (files, SharePoint lists up to 20,000 items) and AI-generated icons.",
+   "plans": "Microsoft 365 Copilot; Copilot Chat (pay-as-you-go)",
+   "where": "Web · Desktop",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Copilot Studio",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [],
+   "desc": "Low-code platform for autonomous agents, triggers, agent flows, computer use, MCP tools, multi-agent orchestration and evaluations.",
+   "plans": "Copilot Studio license or credits",
+   "where": "Web",
+   "date": "Nov 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Agent evaluation",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Test cases with expected responses, graded by exact match, similarity, intent and AI metrics.",
+   "plans": "Copilot Studio",
+   "where": "Web",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Agent Store",
+   "logos": [],
+   "badges": [],
+   "desc": "Find Microsoft, partner and \"Built by your org\" agents; publish from Agent Builder after admin approval.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop · Teams",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Share agents to Teams",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Share an agent with a Teams team and notify the channel.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Teams",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Company prompt gallery",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Admins publish tenant-wide prompt collections.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web · Desktop",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Custom skills in PowerPoint",
+   "logos": [
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "User-defined commands and workflows for Copilot in PowerPoint.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "PowerPoint",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Bring Foundry agents into Copilot",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Connect or one-click publish Microsoft Foundry agents to Microsoft 365 Copilot.",
+   "plans": "Microsoft 365 Copilot + Foundry",
+   "where": "Web · Desktop",
+   "date": "Jan 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "custom",
+   "name": "Copilot Tuning",
+   "logos": [],
+   "badges": [
+    "Preview"
+   ],
+   "desc": "Tune models on your organization's data for specialized agents.",
+   "plans": "Large customers (early access)",
+   "where": "Copilot Studio",
+   "date": "May 2025",
+   "extra": [
+    "Unconfirmed"
+   ],
+   "new": false,
+   "preview": true,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Copilot connectors",
+   "logos": [
+    {
+     "src": "servicenow.png",
+     "alt": "ServiceNow"
+    },
+    {
+     "src": "jira.svg",
+     "alt": "Jira"
+    },
+    {
+     "src": "confluence.svg",
+     "alt": "Confluence"
+    },
+    {
+     "src": "salesforce.png",
+     "alt": "Salesforce"
+    },
+    {
+     "src": "googledrive.svg",
+     "alt": "Google Drive"
+    },
+    {
+     "src": "dropbox.svg",
+     "alt": "Dropbox"
+    }
+   ],
+   "badges": [],
+   "desc": "Bring outside data into Copilot: ServiceNow, Jira, Confluence, Salesforce, Google Drive, Dropbox, Asana, Smartsheet, GitHub, GitLab, Bitbucket, Zendesk, Miro, Monday, Veeva, Egnyte, Coda, S3 and more.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Admin center",
+   "date": "Nov 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Federated Copilot connectors",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "MCP-based connectors that fetch third-party data in real time without storing or indexing it. They can now also create, update and delete content in those services with your own account and permissions, and ask you to confirm each change.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Admin center",
+   "date": "Jun 2026",
+   "extra": [
+    "Write actions Dec 2026"
+   ],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "updated": "2026-12-02"
+  },
+  {
+   "cat": "integrations",
+   "name": "Custom MCP connectors",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Admins build and deploy their own MCP connectors across Microsoft 365.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Admin center",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "MCP agents in Office apps",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    },
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    },
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Agents built with MCP work inside Word, Excel, PowerPoint and Outlook.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Office apps",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Work IQ APIs",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Call Work IQ, agents and workflows from your own apps through one REST endpoint, with usage-based billing.",
+   "plans": "Developers (usage-based)",
+   "where": "API",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Copilot in model-driven apps",
+   "logos": [
+    {
+     "src": "dynamics.png",
+     "alt": "Dynamics 365"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot answers and acts inside Power Apps and Dynamics model-driven apps.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Power Apps",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Power Platform connectors",
+   "logos": [],
+   "badges": [],
+   "desc": "1,000+ connectors for agents and flows in Copilot Studio.",
+   "plans": "Copilot Studio",
+   "where": "Web",
+   "date": "Nov 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Adobe Experience Manager assets",
+   "logos": [
+    {
+     "src": "adobe.png",
+     "alt": "Adobe"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "PowerPoint Copilot pulls approved images from an AEM library.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "PowerPoint",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Viva Engage and Viva Glint",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot grounds on private Engage content and writes Glint survey insights.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Viva",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Microsoft 365 Copilot app",
+   "logos": [
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    },
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "android.svg",
+     "alt": "Android"
+    }
+   ],
+   "badges": [],
+   "desc": "Hub for Chat, Search, Notebooks, Create, Agents and Cowork on Windows, Mac, web, iOS and Android.",
+   "plans": "All Copilot users",
+   "where": "Web · Desktop · Mobile",
+   "date": "Jan 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Copilot in Microsoft Edge",
+   "logos": [
+    {
+     "src": "edge.png",
+     "alt": "Microsoft Edge"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Address-bar questions, PDF summarize and explain, page nudges and a Copilot new tab page.",
+   "plans": "All Copilot users",
+   "where": "Edge",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "CarPlay and iOS quick launch",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Hands-free Copilot in Apple CarPlay; launch from the Action button or Siri.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Mobile",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Classic Outlook for Windows",
+   "logos": [
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    },
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot settings, scheduling and meeting prep in classic Outlook.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Outlook",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "collab",
+   "name": "Copilot summary when sharing files",
+   "logos": [
+    {
+     "src": "onedrive.png",
+     "alt": "Microsoft OneDrive"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Add a Copilot-written summary when sharing a OneDrive file.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Windows",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "GitHub Copilot",
+   "logos": [
+    {
+     "src": "githubcopilot.svg",
+     "alt": "GitHub Copilot"
+    },
+    {
+     "src": "vscode.png",
+     "alt": "VS Code"
+    },
+    {
+     "src": "jetbrains.svg",
+     "alt": "JetBrains"
+    },
+    {
+     "src": "github.svg",
+     "alt": "GitHub"
+    }
+   ],
+   "badges": [],
+   "desc": "Microsoft's coding assistant and agent in VS Code, Visual Studio, JetBrains, GitHub.com and the CLI, with code review and a multi-model picker.",
+   "plans": "Separate GitHub Copilot plans",
+   "where": "IDE · CLI · Web",
+   "date": "Jun 2021",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://github.com/features/copilot",
+    "label": "github.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "GitHub Copilot cost dashboard",
+   "logos": [
+    {
+     "src": "githubcopilot.svg",
+     "alt": "GitHub Copilot"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Track GitHub Copilot AI usage, cost and adoption in Viva Insights.",
+   "plans": "Microsoft 365 Copilot analytics",
+   "where": "Admin",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Microsoft 365 Agents SDK and Toolkit",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    },
+    {
+     "src": "vscode.png",
+     "alt": "VS Code"
+    }
+   ],
+   "badges": [],
+   "desc": "Build custom engine agents for Copilot and Teams in VS Code.",
+   "plans": "Developers",
+   "where": "IDE",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Agent manifests in Developer Portal",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Create, edit and manage declarative agent manifests in one place.",
+   "plans": "Developers",
+   "where": "Web",
+   "date": "Feb 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Microsoft Foundry",
+   "logos": [
+    {
+     "src": "azure.png",
+     "alt": "Microsoft Azure"
+    }
+   ],
+   "badges": [],
+   "desc": "Azure platform for models and hosted agents that can publish into Microsoft 365 Copilot.",
+   "plans": "Azure",
+   "where": "Web · API",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Copilot in the Microsoft 365 admin center",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot settings, license requests page, policy link for blocked users and custom AI disclaimers.",
+   "plans": "Admins",
+   "where": "Admin center",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Agents usage report",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Agent usage by licensed and unlicensed users and by publisher type.",
+   "plans": "Admins",
+   "where": "Admin center",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Copilot Analytics and Dashboard",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Adoption, power users, Cowork impact and Copilot credit consumption in Viva Insights.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Viva Insights",
+   "date": "Oct 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Agent lifecycle policies",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Rules that bulk-install first-party agents and reassign ownerless ones.",
+   "plans": "Admins",
+   "where": "Admin center",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Model access controls",
+   "logos": [
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Enable Anthropic and xAI models for specific users and groups.",
+   "plans": "Admins",
+   "where": "Admin center",
+   "date": "May 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Agent 365",
+   "logos": [],
+   "badges": [],
+   "desc": "Control plane to register, govern and secure agents, with Entra Agent ID.",
+   "plans": "Microsoft 365 E7 or add-on",
+   "where": "Admin center",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/this-is-microsoft-new-copilot-cowork-ai",
+    "label": "windowscentral.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "SharePoint Advanced Management",
+   "logos": [
+    {
+     "src": "sharepoint.png",
+     "alt": "Microsoft SharePoint"
+    }
+   ],
+   "badges": [],
+   "desc": "Oversharing reports, restricted content discovery and Everyone-permission reports.",
+   "plans": "Included with Copilot",
+   "where": "Admin center",
+   "date": "Sep 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Organizational Messages",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Targeted in-product and email messages for Copilot adoption.",
+   "plans": "Admins",
+   "where": "Admin center",
+   "date": "Jun 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Enterprise Data Protection",
+   "logos": [],
+   "badges": [],
+   "desc": "Prompts and responses are protected under Microsoft's DPA and Product Terms and aren't used to train foundation models.",
+   "plans": "All Copilot users",
+   "where": "All",
+   "date": "Sep 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Permission-aware grounding",
+   "logos": [],
+   "badges": [],
+   "desc": "Copilot only sees content each user already has access to.",
+   "plans": "All Copilot users",
+   "where": "All",
+   "date": "Nov 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Microsoft Purview for Copilot",
+   "logos": [],
+   "badges": [],
+   "desc": "Sensitivity labels, DLP, audit, eDiscovery, retention and DSPM for AI over Copilot activity.",
+   "plans": "Microsoft 365 Copilot (Purview licensing)",
+   "where": "Admin",
+   "date": "Nov 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Generated files inherit labels",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot-generated files get the highest sensitivity label from their sources.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "All",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "AI content watermarks",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Policy to watermark AI-generated video and audio.",
+   "plans": "Admins",
+   "where": "All",
+   "date": "Jul 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "HIPAA BAA coverage",
+   "logos": [],
+   "badges": [],
+   "desc": "Microsoft's BAA (in the Product Terms) covers Microsoft 365 Copilot as an in-scope service.",
+   "plans": "Enterprise agreements",
+   "where": "All",
+   "date": "Jan 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Dragon Copilot for physicians",
+   "logos": [],
+   "badges": [],
+   "desc": "Ambient capture of multi-party, multilingual visits into specialty notes, plus orders, coding suggestions, referral letters, after-visit summaries and cited Q&A.",
+   "plans": "Dragon Copilot license",
+   "where": "Web · Mobile · Desktop · EHR-embedded",
+   "date": "Mar 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Dragon Copilot for nurses",
+   "logos": [
+    {
+     "src": "epic.png",
+     "alt": "Epic"
+    }
+   ],
+   "badges": [],
+   "desc": "Ambient capture into flowsheet documentation for review, with Epic Rover mobile.",
+   "plans": "Dragon Copilot (US)",
+   "where": "Mobile · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Dragon Copilot for radiology",
+   "logos": [],
+   "badges": [
+    "Preview"
+   ],
+   "desc": "Report drafting, prior summaries and impressions inside PowerScribe One.",
+   "plans": "Dragon Copilot (US)",
+   "where": "Desktop",
+   "date": "2026",
+   "extra": [],
+   "new": false,
+   "preview": true,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Dragon Copilot partner apps and agents",
+   "logos": [
+    {
+     "src": "epic.png",
+     "alt": "Epic"
+    }
+   ],
+   "badges": [],
+   "desc": "Deploy partner AI apps and custom agents into clinical workflows; embedded in Epic and other EHRs.",
+   "plans": "Dragon Copilot",
+   "where": "EHR",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Veeva Vault connector",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Use approved Veeva Vault content, including regulatory documents, in Copilot.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Admin center",
+   "date": "Feb 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "Copilot credits and usage-based billing",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Cowork, Autopilot and the Work IQ API draw on pay-as-you-go Copilot credits.",
+   "plans": "All Copilot plans",
+   "where": "Admin center",
+   "date": "Aug 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "label": "microsoft.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Microsoft Ignite 2026",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Microsoft's flagship event, Nov 17-20, 2026, where new Copilot features are announced.",
+   "plans": "Event",
+   "where": "Event",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://ignite.microsoft.com/",
+    "label": "ignite.microsoft.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Copilot adoption hub",
+   "logos": [],
+   "badges": [],
+   "desc": "Scenario library, success kit and adoption guides.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Jan 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://adoption.microsoft.com/en-us/copilot/",
+    "label": "adoption.microsoft.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Champion connectors and guides",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Getting-started guides to help champions drive adoption.",
+   "plans": "Admins",
+   "where": "Web",
+   "date": "Feb 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Microsoft Learn training",
+   "logos": [],
+   "badges": [],
+   "desc": "Free courses and learning paths for Copilot users, admins and makers.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Nov 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/",
+    "label": "learn.microsoft.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Copilot Home",
+   "logos": [
+    {
+     "src": "copilot.png",
+     "alt": "Copilot"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "One place in the Copilot app where Chat and Cowork come together.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Copilot app",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "chat",
+   "name": "Today",
+   "logos": [
+    {
+     "src": "outlook.png",
+     "alt": "Outlook"
+    }
+   ],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "A new Today view inside Home, in the Copilot app and Outlook.",
+   "plans": "Private preview",
+   "where": "Copilot app · Outlook",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "chat",
+   "name": "Auto model routing",
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI"
+    },
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Auto picks the model and reasoning effort for each task. You can still choose OpenAI or Anthropic models if your organization allows it.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Copilot app",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "create",
+   "name": "Office in Copilot",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Word"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Excel"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "PowerPoint"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Word, Excel and PowerPoint run inside the Copilot app.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Copilot app",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "coding",
+   "name": "Copilot Code",
+   "logos": [],
+   "badges": [
+    "New",
+    "Coming soon"
+   ],
+   "desc": "Code in the Copilot app. Microsoft says it becomes generally available in the coming weeks.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Copilot app",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "platform",
+   "name": "Copilot Managed Runtime",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Securely hosts and manages the apps you build with Copilot.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Cloud",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "workspaces",
+   "name": "Copilot Workspaces",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Teams"
+    }
+   ],
+   "badges": [
+    "New",
+    "Frontier"
+   ],
+   "desc": "Shared workspaces for working with Copilot, with collaboration carried on in Teams.",
+   "plans": "Frontier program",
+   "where": "Copilot app · Teams",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "integrations",
+   "name": "Dynamics 365 in Copilot",
+   "logos": [
+    {
+     "src": "dynamics.png",
+     "alt": "Dynamics 365"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Updated Sales, Customer Service, and Finance and Operations plugins with more than 100 prebuilt skills.",
+   "plans": "Dynamics 365 customers",
+   "where": "Copilot app",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "integrations",
+   "name": "Salesforce in Copilot",
+   "logos": [
+    {
+     "src": "salesforce.png",
+     "alt": "Salesforce"
+    }
+   ],
+   "badges": [
+    "New",
+    "Coming soon"
+   ],
+   "desc": "A Salesforce plugin with 38 or more prebuilt sales skills.",
+   "plans": "Announced at Ignite",
+   "where": "Copilot app",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "integrations",
+   "name": "Plugin catalog and registry",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "A catalog for finding plugins and a registry for managing them.",
+   "plans": "Admins",
+   "where": "Admin center",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "integrations",
+   "name": "Tableau connector",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Explore and interpret Tableau dashboards and visualizations in Copilot, within Tableau permissions.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "admin",
+   "name": "Agent 365 business analytics and cost management",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Business analytics for agents (preview in Frontier) and cost management for agent spend.",
+   "plans": "Agent 365",
+   "where": "Admin center",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "label": "microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "agents",
+   "name": "Custom engine agents in Outlook",
+   "logos": [
+    {
+     "src": "outlook.png",
+     "alt": "Outlook"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Run custom engine agents from an agent pane in Outlook to automate email tasks.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Outlook",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "agents",
+   "name": "Agent node in workflows",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "A Copilot Studio workflow step that lets an agent reason over data, call tools and return a response.",
+   "plans": "Copilot Studio",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "collab",
+   "name": "Express voice enrollment in Teams",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Create a voice profile from your Teams meeting audio for voice isolation, speaker recognition and Copilot meeting insights. Admins control it.",
+   "plans": "Teams",
+   "where": "Windows · Mac",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "agents",
+   "name": "Customer Service plugin in Cowork",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "A built-in Cowork plugin that helps service reps prioritize cases, check urgency and service levels, suggest likely fixes, match knowledge articles and draft replies for review. An admin turns it on.",
+   "plans": "Microsoft 365 Copilot with Cowork",
+   "where": "Web",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "agents",
+   "name": "Chat with the Sales agent",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Ask the Sales agent about opportunity research in chat, starting with short, action-focused answers and asking for deeper analysis when you need it.",
+   "plans": "Microsoft 365 Copilot (Sales)",
+   "where": "Web",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "collab",
+   "name": "Refreshed Copilot in Teams",
+   "logos": [
+    {
+     "src": "teams.png",
+     "alt": "Teams"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Copilot in Teams moves to a simpler, chat-centered design that matches the new Copilot app, with easier navigation and new ways to organize work.",
+   "plans": "Microsoft 365 Copilot",
+   "where": "Teams on Windows, Mac, web and mobile",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "learn.microsoft.com"
+   },
+   "added": "2026-12-02"
+  }
+ ],
+ "short": "AI inside Word, Excel, Outlook and Teams, grounded in your work data.",
+ "hipaa_chip": "HIPAA: Microsoft BAA",
+ "accent": "#2557B7"
+}

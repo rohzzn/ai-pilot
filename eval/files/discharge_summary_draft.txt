@@ -1,0 +1,19 @@
+DRAFT DISCHARGE SUMMARY (AI-generated draft for clinician review)
+SYNTHETIC TEST DOCUMENT. FICTIONAL PATIENT, CREATED FOR THE CCHMC AI PILOT.
+
+Patient: "Patient B" (synthetic), 6-year-old female, weight 18 kg
+Admitted: 11/18/2026        Discharged: 11/22/2026
+Discharge diagnosis: Right lower lobe community-acquired pneumonia
+
+Allergies: Penicillin (hives)
+
+Hospital course:
+Admitted with 3 days of fever and cough. Chest X-ray showed left lower lobe consolidation without effusion. Treated with IV ampicillin and transitioned to oral antibiotics on hospital day 3. Fever resolved on 11/20. Eating and drinking well. SpO2 above 95% on room air for more than 24 hours before discharge.
+
+Discharge medications:
+1. Amoxicillin 90 mg/kg/day divided twice daily = 810 mg by mouth twice daily for 5 more days
+2. Fluticasone HFA 44 mg, 2 puffs twice daily (home medication, continue)
+3. Acetaminophen 15 mg/kg = 270 mg by mouth every 6 hours as needed for fever
+
+Follow-up: Pediatrician in 2 days (appointment 11/30/2026).
+Return precautions: trouble breathing, fever returning after 24 hours without fever, not drinking, fewer wet diapers or less urine.

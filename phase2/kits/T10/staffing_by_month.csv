@@ -1,0 +1,961 @@
+month,clinic_id,clinic_name,provider_fte_budgeted,provider_fte_vacant,exam_rooms,exam_room_utilization_pct
+2024-07,C01,Primary Care Eastgate,5.8,0.2,12,59
+2024-08,C01,Primary Care Eastgate,5.8,0.4,12,71
+2024-09,C01,Primary Care Eastgate,5.8,0.5,12,63
+2024-10,C01,Primary Care Eastgate,5.8,0.0,12,70
+2024-11,C01,Primary Care Eastgate,5.8,0.4,12,70
+2024-12,C01,Primary Care Eastgate,5.8,0.2,12,61
+2025-01,C01,Primary Care Eastgate,5.8,0.2,12,69
+2025-02,C01,Primary Care Eastgate,5.8,0.3,12,66
+2025-03,C01,Primary Care Eastgate,5.8,0.4,12,64
+2025-04,C01,Primary Care Eastgate,5.8,0.3,12,66
+2025-05,C01,Primary Care Eastgate,5.8,0.2,12,64
+2025-06,C01,Primary Care Eastgate,5.8,0.4,12,63
+2025-07,C01,Primary Care Eastgate,5.8,0.3,12,64
+2025-08,C01,Primary Care Eastgate,5.8,0.0,12,66
+2025-09,C01,Primary Care Eastgate,5.8,0.3,12,69
+2025-10,C01,Primary Care Eastgate,5.8,0.0,12,62
+2025-11,C01,Primary Care Eastgate,5.8,0.0,12,59
+2025-12,C01,Primary Care Eastgate,5.8,0.4,12,65
+2026-01,C01,Primary Care Eastgate,5.8,0.0,12,66
+2026-02,C01,Primary Care Eastgate,5.8,0.0,12,64
+2026-03,C01,Primary Care Eastgate,5.8,0.0,12,58
+2026-04,C01,Primary Care Eastgate,5.8,0.3,12,68
+2026-05,C01,Primary Care Eastgate,5.8,0.3,12,68
+2026-06,C01,Primary Care Eastgate,5.8,0.0,12,67
+2024-07,C02,Primary Care Liberty,5.3,0.0,11,68
+2024-08,C02,Primary Care Liberty,5.3,0.4,11,67
+2024-09,C02,Primary Care Liberty,5.3,0.4,11,65
+2024-10,C02,Primary Care Liberty,5.3,0.1,11,60
+2024-11,C02,Primary Care Liberty,5.3,0.1,11,59
+2024-12,C02,Primary Care Liberty,5.3,0.0,11,69
+2025-01,C02,Primary Care Liberty,5.3,0.1,11,64
+2025-02,C02,Primary Care Liberty,5.3,0.2,11,69
+2025-03,C02,Primary Care Liberty,5.3,0.0,11,64
+2025-04,C02,Primary Care Liberty,5.3,0.4,11,56
+2025-05,C02,Primary Care Liberty,5.3,0.1,11,68
+2025-06,C02,Primary Care Liberty,5.3,0.0,11,66
+2025-07,C02,Primary Care Liberty,5.3,0.1,11,67
+2025-08,C02,Primary Care Liberty,5.3,0.1,11,67
+2025-09,C02,Primary Care Liberty,5.3,0.1,11,65
+2025-10,C02,Primary Care Liberty,5.3,0.0,11,65
+2025-11,C02,Primary Care Liberty,5.3,0.2,11,72
+2025-12,C02,Primary Care Liberty,5.3,0.0,11,69
+2026-01,C02,Primary Care Liberty,5.3,0.1,11,65
+2026-02,C02,Primary Care Liberty,5.3,0.3,11,64
+2026-03,C02,Primary Care Liberty,5.3,0.4,11,59
+2026-04,C02,Primary Care Liberty,5.3,0.0,11,65
+2026-05,C02,Primary Care Liberty,5.3,0.2,11,54
+2026-06,C02,Primary Care Liberty,5.3,0.4,11,69
+2024-07,C03,Primary Care Anderson,5.0,0.4,11,65
+2024-08,C03,Primary Care Anderson,5.0,0.4,11,69
+2024-09,C03,Primary Care Anderson,5.0,0.0,11,67
+2024-10,C03,Primary Care Anderson,5.0,0.0,11,61
+2024-11,C03,Primary Care Anderson,5.0,0.0,11,63
+2024-12,C03,Primary Care Anderson,5.0,0.1,11,57
+2025-01,C03,Primary Care Anderson,5.0,0.2,11,66
+2025-02,C03,Primary Care Anderson,5.0,0.1,11,56
+2025-03,C03,Primary Care Anderson,5.0,0.4,11,70
+2025-04,C03,Primary Care Anderson,5.0,0.4,11,62
+2025-05,C03,Primary Care Anderson,5.0,0.2,11,63
+2025-06,C03,Primary Care Anderson,5.0,0.2,11,64
+2025-07,C03,Primary Care Anderson,5.0,0.0,11,69
+2025-08,C03,Primary Care Anderson,5.0,0.2,11,65
+2025-09,C03,Primary Care Anderson,5.0,0.2,11,70
+2025-10,C03,Primary Care Anderson,5.0,0.1,11,64
+2025-11,C03,Primary Care Anderson,5.0,0.0,11,65
+2025-12,C03,Primary Care Anderson,5.0,0.4,11,63
+2026-01,C03,Primary Care Anderson,5.0,0.0,11,69
+2026-02,C03,Primary Care Anderson,5.0,0.2,11,61
+2026-03,C03,Primary Care Anderson,5.0,0.1,11,68
+2026-04,C03,Primary Care Anderson,5.0,0.0,11,66
+2026-05,C03,Primary Care Anderson,5.0,0.6,11,70
+2026-06,C03,Primary Care Anderson,5.0,0.0,11,67
+2024-07,C04,Primary Care Westside,4.7,0.1,10,63
+2024-08,C04,Primary Care Westside,4.7,0.0,10,63
+2024-09,C04,Primary Care Westside,4.7,0.5,10,67
+2024-10,C04,Primary Care Westside,4.7,0.1,10,67
+2024-11,C04,Primary Care Westside,4.7,0.5,10,67
+2024-12,C04,Primary Care Westside,4.7,0.0,10,67
+2025-01,C04,Primary Care Westside,4.7,0.2,10,60
+2025-02,C04,Primary Care Westside,4.7,0.4,10,71
+2025-03,C04,Primary Care Westside,4.7,0.0,10,65
+2025-04,C04,Primary Care Westside,4.7,0.1,10,66
+2025-05,C04,Primary Care Westside,4.7,0.3,10,64
+2025-06,C04,Primary Care Westside,4.7,0.0,10,63
+2025-07,C04,Primary Care Westside,4.7,0.4,10,61
+2025-08,C04,Primary Care Westside,4.7,0.0,10,62
+2025-09,C04,Primary Care Westside,4.7,0.3,10,58
+2025-10,C04,Primary Care Westside,4.7,0.3,10,70
+2025-11,C04,Primary Care Westside,4.7,0.0,10,66
+2025-12,C04,Primary Care Westside,4.7,0.0,10,60
+2026-01,C04,Primary Care Westside,4.7,0.4,10,71
+2026-02,C04,Primary Care Westside,4.7,0.1,10,64
+2026-03,C04,Primary Care Westside,4.7,0.1,10,57
+2026-04,C04,Primary Care Westside,4.7,0.2,10,67
+2026-05,C04,Primary Care Westside,4.7,0.4,10,63
+2026-06,C04,Primary Care Westside,4.7,0.2,10,65
+2024-07,C05,Urgent Care Liberty,6.8,0.0,14,63
+2024-08,C05,Urgent Care Liberty,6.8,0.0,14,60
+2024-09,C05,Urgent Care Liberty,6.8,0.7,14,55
+2024-10,C05,Urgent Care Liberty,6.8,0.6,14,68
+2024-11,C05,Urgent Care Liberty,6.8,0.6,14,63
+2024-12,C05,Urgent Care Liberty,6.8,0.0,14,66
+2025-01,C05,Urgent Care Liberty,6.8,0.0,14,53
+2025-02,C05,Urgent Care Liberty,6.8,0.0,14,63
+2025-03,C05,Urgent Care Liberty,6.8,0.1,14,64
+2025-04,C05,Urgent Care Liberty,6.8,0.3,14,61
+2025-05,C05,Urgent Care Liberty,6.8,0.0,14,68
+2025-06,C05,Urgent Care Liberty,6.8,0.1,14,67
+2025-07,C05,Urgent Care Liberty,6.8,0.0,14,67
+2025-08,C05,Urgent Care Liberty,6.8,0.4,14,60
+2025-09,C05,Urgent Care Liberty,6.8,0.4,14,63
+2025-10,C05,Urgent Care Liberty,6.8,0.3,14,61
+2025-11,C05,Urgent Care Liberty,6.8,0.3,14,55
+2025-12,C05,Urgent Care Liberty,6.8,0.0,14,68
+2026-01,C05,Urgent Care Liberty,6.8,0.4,14,60
+2026-02,C05,Urgent Care Liberty,6.8,0.1,14,68
+2026-03,C05,Urgent Care Liberty,6.8,0.4,14,63
+2026-04,C05,Urgent Care Liberty,6.8,0.5,14,66
+2026-05,C05,Urgent Care Liberty,6.8,0.2,14,60
+2026-06,C05,Urgent Care Liberty,6.8,0.4,14,63
+2024-07,C06,Urgent Care Anderson,6.2,0.7,13,65
+2024-08,C06,Urgent Care Anderson,6.2,0.1,13,69
+2024-09,C06,Urgent Care Anderson,6.2,0.2,13,60
+2024-10,C06,Urgent Care Anderson,6.2,0.4,13,65
+2024-11,C06,Urgent Care Anderson,6.2,0.5,13,56
+2024-12,C06,Urgent Care Anderson,6.2,0.3,13,60
+2025-01,C06,Urgent Care Anderson,6.2,0.4,13,64
+2025-02,C06,Urgent Care Anderson,6.2,0.1,13,58
+2025-03,C06,Urgent Care Anderson,6.2,0.2,13,60
+2025-04,C06,Urgent Care Anderson,6.2,0.0,13,64
+2025-05,C06,Urgent Care Anderson,6.2,0.3,13,62
+2025-06,C06,Urgent Care Anderson,6.2,0.7,13,59
+2025-07,C06,Urgent Care Anderson,6.2,0.4,13,65
+2025-08,C06,Urgent Care Anderson,6.2,0.4,13,72
+2025-09,C06,Urgent Care Anderson,6.2,0.8,13,58
+2025-10,C06,Urgent Care Anderson,6.2,0.0,13,62
+2025-11,C06,Urgent Care Anderson,6.2,0.4,13,58
+2025-12,C06,Urgent Care Anderson,6.2,0.1,13,63
+2026-01,C06,Urgent Care Anderson,6.2,0.2,13,61
+2026-02,C06,Urgent Care Anderson,6.2,0.1,13,63
+2026-03,C06,Urgent Care Anderson,6.2,0.2,13,58
+2026-04,C06,Urgent Care Anderson,6.2,0.0,13,63
+2026-05,C06,Urgent Care Anderson,6.2,0.3,13,58
+2026-06,C06,Urgent Care Anderson,6.2,0.4,13,64
+2024-07,C07,Urgent Care Fairfield,4.8,0.3,10,61
+2024-08,C07,Urgent Care Fairfield,4.8,0.3,10,57
+2024-09,C07,Urgent Care Fairfield,4.8,0.0,10,57
+2024-10,C07,Urgent Care Fairfield,4.8,0.2,10,62
+2024-11,C07,Urgent Care Fairfield,4.8,0.0,10,61
+2024-12,C07,Urgent Care Fairfield,4.8,0.0,10,63
+2025-01,C07,Urgent Care Fairfield,4.8,0.2,10,66
+2025-02,C07,Urgent Care Fairfield,4.8,0.0,10,60
+2025-03,C07,Urgent Care Fairfield,4.8,0.0,10,56
+2025-04,C07,Urgent Care Fairfield,4.8,0.2,10,62
+2025-05,C07,Urgent Care Fairfield,4.8,0.2,10,61
+2025-06,C07,Urgent Care Fairfield,4.8,0.2,10,65
+2025-07,C07,Urgent Care Fairfield,4.8,0.3,10,55
+2025-08,C07,Urgent Care Fairfield,4.8,0.0,10,62
+2025-09,C07,Urgent Care Fairfield,4.8,0.0,10,56
+2025-10,C07,Urgent Care Fairfield,4.8,0.0,10,60
+2025-11,C07,Urgent Care Fairfield,4.8,0.2,10,63
+2025-12,C07,Urgent Care Fairfield,4.8,0.1,10,65
+2026-01,C07,Urgent Care Fairfield,4.8,0.5,10,61
+2026-02,C07,Urgent Care Fairfield,4.8,0.5,10,57
+2026-03,C07,Urgent Care Fairfield,4.8,0.3,10,53
+2026-04,C07,Urgent Care Fairfield,4.8,0.0,10,57
+2026-05,C07,Urgent Care Fairfield,4.8,0.2,10,65
+2026-06,C07,Urgent Care Fairfield,4.8,0.4,10,58
+2024-07,C08,Adolescent Medicine,1.7,0.1,3,74
+2024-08,C08,Adolescent Medicine,1.7,0.1,3,67
+2024-09,C08,Adolescent Medicine,1.7,0.1,3,71
+2024-10,C08,Adolescent Medicine,1.7,0.1,3,69
+2024-11,C08,Adolescent Medicine,1.7,0.0,3,64
+2024-12,C08,Adolescent Medicine,1.7,0.2,3,66
+2025-01,C08,Adolescent Medicine,1.7,0.1,3,74
+2025-02,C08,Adolescent Medicine,1.7,0.0,3,71
+2025-03,C08,Adolescent Medicine,1.7,0.1,3,67
+2025-04,C08,Adolescent Medicine,1.7,0.2,3,74
+2025-05,C08,Adolescent Medicine,1.7,0.0,3,72
+2025-06,C08,Adolescent Medicine,1.7,0.2,3,69
+2025-07,C08,Adolescent Medicine,1.7,0.1,3,56
+2025-08,C08,Adolescent Medicine,1.7,0.1,3,72
+2025-09,C08,Adolescent Medicine,1.7,0.0,3,66
+2025-10,C08,Adolescent Medicine,1.7,0.0,3,64
+2025-11,C08,Adolescent Medicine,1.7,0.1,3,70
+2025-12,C08,Adolescent Medicine,1.7,0.1,3,67
+2026-01,C08,Adolescent Medicine,1.7,0.1,3,73
+2026-02,C08,Adolescent Medicine,1.7,0.2,3,69
+2026-03,C08,Adolescent Medicine,1.7,0.0,3,61
+2026-04,C08,Adolescent Medicine,1.7,0.0,3,63
+2026-05,C08,Adolescent Medicine,1.7,0.0,3,70
+2026-06,C08,Adolescent Medicine,1.7,0.0,3,79
+2024-07,C09,Allergy,1.8,0.0,3,79
+2024-08,C09,Allergy,1.8,0.0,3,80
+2024-09,C09,Allergy,1.8,0.0,3,82
+2024-10,C09,Allergy,1.8,0.1,3,80
+2024-11,C09,Allergy,1.8,0.0,3,86
+2024-12,C09,Allergy,1.8,0.1,3,75
+2025-01,C09,Allergy,1.8,0.0,3,82
+2025-02,C09,Allergy,1.8,0.1,3,84
+2025-03,C09,Allergy,1.8,0.0,3,84
+2025-04,C09,Allergy,1.8,0.0,3,75
+2025-05,C09,Allergy,1.8,0.0,3,84
+2025-06,C09,Allergy,1.8,0.0,3,88
+2025-07,C09,Allergy,1.8,0.2,3,74
+2025-08,C09,Allergy,1.8,0.1,3,72
+2025-09,C09,Allergy,1.8,0.1,3,82
+2025-10,C09,Allergy,1.8,0.1,3,84
+2025-11,C09,Allergy,1.8,0.0,3,76
+2025-12,C09,Allergy,1.8,0.0,3,80
+2026-01,C09,Allergy,1.8,0.0,3,71
+2026-02,C09,Allergy,1.8,0.0,3,75
+2026-03,C09,Allergy,1.8,0.0,3,79
+2026-04,C09,Allergy,1.8,0.1,3,84
+2026-05,C09,Allergy,1.8,0.1,3,76
+2026-06,C09,Allergy,1.8,0.0,3,73
+2024-07,C10,Cardiology,2.1,0.0,4,79
+2024-08,C10,Cardiology,2.1,0.1,4,85
+2024-09,C10,Cardiology,2.1,0.2,4,77
+2024-10,C10,Cardiology,2.1,0.1,4,80
+2024-11,C10,Cardiology,2.1,0.0,4,76
+2024-12,C10,Cardiology,2.1,0.1,4,80
+2025-01,C10,Cardiology,2.1,0.3,4,82
+2025-02,C10,Cardiology,2.1,0.0,4,79
+2025-03,C10,Cardiology,2.1,0.1,4,77
+2025-04,C10,Cardiology,2.1,0.1,4,81
+2025-05,C10,Cardiology,2.1,0.1,4,87
+2025-06,C10,Cardiology,2.1,0.0,4,82
+2025-07,C10,Cardiology,2.1,0.0,4,79
+2025-08,C10,Cardiology,2.1,0.1,4,85
+2025-09,C10,Cardiology,2.1,0.2,4,82
+2025-10,C10,Cardiology,2.1,0.0,4,80
+2025-11,C10,Cardiology,2.1,0.0,4,83
+2025-12,C10,Cardiology,2.1,0.2,4,80
+2026-01,C10,Cardiology,2.1,0.1,4,85
+2026-02,C10,Cardiology,2.1,0.0,4,80
+2026-03,C10,Cardiology,2.1,0.0,4,77
+2026-04,C10,Cardiology,2.1,0.3,4,81
+2026-05,C10,Cardiology,2.1,0.1,4,78
+2026-06,C10,Cardiology,2.1,0.2,4,82
+2024-07,C11,Dermatology,2.3,0.3,5,79
+2024-08,C11,Dermatology,2.3,0.2,5,88
+2024-09,C11,Dermatology,2.3,0.2,5,91
+2024-10,C11,Dermatology,2.3,0.2,5,87
+2024-11,C11,Dermatology,2.3,0.2,5,81
+2024-12,C11,Dermatology,2.3,0.2,5,83
+2025-01,C11,Dermatology,2.3,0.3,5,84
+2025-02,C11,Dermatology,2.3,0.2,5,82
+2025-03,C11,Dermatology,2.3,0.1,5,82
+2025-04,C11,Dermatology,2.3,0.3,5,85
+2025-05,C11,Dermatology,2.3,0.2,5,87
+2025-06,C11,Dermatology,2.3,0.2,5,88
+2025-07,C11,Dermatology,2.3,0.3,5,90
+2025-08,C11,Dermatology,2.3,0.3,5,79
+2025-09,C11,Dermatology,2.3,0.3,5,94
+2025-10,C11,Dermatology,2.3,0.1,5,82
+2025-11,C11,Dermatology,2.3,0.0,5,81
+2025-12,C11,Dermatology,2.3,0.1,5,83
+2026-01,C11,Dermatology,2.3,0.3,5,85
+2026-02,C11,Dermatology,2.3,0.0,5,82
+2026-03,C11,Dermatology,2.3,0.2,5,96
+2026-04,C11,Dermatology,2.3,0.2,5,89
+2026-05,C11,Dermatology,2.3,0.2,5,90
+2026-06,C11,Dermatology,2.3,0.1,5,81
+2024-07,C12,Developmental Pediatrics,1.6,0.2,3,96
+2024-08,C12,Developmental Pediatrics,1.6,0.0,3,83
+2024-09,C12,Developmental Pediatrics,1.6,0.1,3,84
+2024-10,C12,Developmental Pediatrics,1.6,0.1,3,89
+2024-11,C12,Developmental Pediatrics,1.6,0.1,3,85
+2024-12,C12,Developmental Pediatrics,1.6,0.2,3,98
+2025-01,C12,Developmental Pediatrics,1.6,0.0,3,98
+2025-02,C12,Developmental Pediatrics,1.6,0.1,3,98
+2025-03,C12,Developmental Pediatrics,1.6,0.2,3,93
+2025-04,C12,Developmental Pediatrics,1.6,0.1,3,91
+2025-05,C12,Developmental Pediatrics,1.6,0.1,3,98
+2025-06,C12,Developmental Pediatrics,1.6,0.2,3,94
+2025-07,C12,Developmental Pediatrics,1.6,0.1,3,92
+2025-08,C12,Developmental Pediatrics,1.6,0.2,3,91
+2025-09,C12,Developmental Pediatrics,1.6,0.1,3,88
+2025-10,C12,Developmental Pediatrics,1.6,0.1,3,97
+2025-11,C12,Developmental Pediatrics,1.6,0.1,3,90
+2025-12,C12,Developmental Pediatrics,1.6,0.1,3,89
+2026-01,C12,Developmental Pediatrics,1.6,0.2,3,98
+2026-02,C12,Developmental Pediatrics,1.6,0.1,3,98
+2026-03,C12,Developmental Pediatrics,1.6,0.2,3,88
+2026-04,C12,Developmental Pediatrics,1.6,0.1,3,88
+2026-05,C12,Developmental Pediatrics,1.6,0.2,3,86
+2026-06,C12,Developmental Pediatrics,1.6,0.1,3,92
+2024-07,C13,Endocrinology,1.9,0.1,4,90
+2024-08,C13,Endocrinology,1.9,0.1,4,82
+2024-09,C13,Endocrinology,1.9,0.0,4,89
+2024-10,C13,Endocrinology,1.9,0.1,4,79
+2024-11,C13,Endocrinology,1.9,0.1,4,86
+2024-12,C13,Endocrinology,1.9,0.1,4,87
+2025-01,C13,Endocrinology,1.9,0.1,4,76
+2025-02,C13,Endocrinology,1.9,0.0,4,83
+2025-03,C13,Endocrinology,1.9,0.1,4,85
+2025-04,C13,Endocrinology,1.9,0.0,4,79
+2025-05,C13,Endocrinology,1.9,0.0,4,86
+2025-06,C13,Endocrinology,1.9,0.1,4,80
+2025-07,C13,Endocrinology,1.9,0.1,4,81
+2025-08,C13,Endocrinology,1.9,0.1,4,84
+2025-09,C13,Endocrinology,1.9,0.1,4,77
+2025-10,C13,Endocrinology,1.9,0.1,4,79
+2025-11,C13,Endocrinology,1.9,0.0,4,82
+2025-12,C13,Endocrinology,1.9,0.0,4,80
+2026-01,C13,Endocrinology,1.9,0.1,4,77
+2026-02,C13,Endocrinology,1.9,0.0,4,85
+2026-03,C13,Endocrinology,1.9,0.1,4,76
+2026-04,C13,Endocrinology,1.9,0.1,4,92
+2026-05,C13,Endocrinology,1.9,0.1,4,81
+2026-06,C13,Endocrinology,1.9,0.1,4,78
+2024-07,C14,Gastroenterology,2.6,0.2,5,82
+2024-08,C14,Gastroenterology,2.6,0.1,5,81
+2024-09,C14,Gastroenterology,2.6,0.4,5,88
+2024-10,C14,Gastroenterology,2.6,0.3,5,79
+2024-11,C14,Gastroenterology,2.6,0.2,5,88
+2024-12,C14,Gastroenterology,2.6,0.1,5,83
+2025-01,C14,Gastroenterology,2.6,0.1,5,83
+2025-02,C14,Gastroenterology,2.6,0.0,5,91
+2025-03,C14,Gastroenterology,2.6,0.1,5,83
+2025-04,C14,Gastroenterology,2.6,0.1,5,84
+2025-05,C14,Gastroenterology,2.6,0.2,5,85
+2025-06,C14,Gastroenterology,2.6,0.3,5,78
+2025-07,C14,Gastroenterology,2.6,0.2,5,92
+2025-08,C14,Gastroenterology,2.6,0.3,5,94
+2025-09,C14,Gastroenterology,2.6,0.1,5,82
+2025-10,C14,Gastroenterology,2.6,0.4,5,87
+2025-11,C14,Gastroenterology,2.6,0.2,5,86
+2025-12,C14,Gastroenterology,2.6,0.2,5,89
+2026-01,C14,Gastroenterology,2.6,0.1,5,89
+2026-02,C14,Gastroenterology,2.6,0.3,5,84
+2026-03,C14,Gastroenterology,2.6,0.1,5,86
+2026-04,C14,Gastroenterology,2.6,0.3,5,79
+2026-05,C14,Gastroenterology,2.6,0.3,5,79
+2026-06,C14,Gastroenterology,2.6,0.2,5,84
+2024-07,C15,Hematology,1.0,0.0,2,67
+2024-08,C15,Hematology,1.0,0.0,2,73
+2024-09,C15,Hematology,1.0,0.1,2,76
+2024-10,C15,Hematology,1.0,0.1,2,75
+2024-11,C15,Hematology,1.0,0.0,2,74
+2024-12,C15,Hematology,1.0,0.0,2,68
+2025-01,C15,Hematology,1.0,0.0,2,72
+2025-02,C15,Hematology,1.0,0.0,2,78
+2025-03,C15,Hematology,1.0,0.0,2,77
+2025-04,C15,Hematology,1.0,0.1,2,71
+2025-05,C15,Hematology,1.0,0.0,2,77
+2025-06,C15,Hematology,1.0,0.0,2,71
+2025-07,C15,Hematology,1.0,0.0,2,67
+2025-08,C15,Hematology,1.0,0.0,2,71
+2025-09,C15,Hematology,1.0,0.0,2,80
+2025-10,C15,Hematology,1.0,0.0,2,71
+2025-11,C15,Hematology,1.0,0.1,2,69
+2025-12,C15,Hematology,1.0,0.1,2,81
+2026-01,C15,Hematology,1.0,0.0,2,68
+2026-02,C15,Hematology,1.0,0.0,2,71
+2026-03,C15,Hematology,1.0,0.0,2,70
+2026-04,C15,Hematology,1.0,0.0,2,72
+2026-05,C15,Hematology,1.0,0.0,2,73
+2026-06,C15,Hematology,1.0,0.0,2,75
+2024-07,C16,Infectious Disease,0.8,0.0,2,70
+2024-08,C16,Infectious Disease,0.8,0.1,2,71
+2024-09,C16,Infectious Disease,0.8,0.0,2,72
+2024-10,C16,Infectious Disease,0.8,0.0,2,67
+2024-11,C16,Infectious Disease,0.8,0.0,2,74
+2024-12,C16,Infectious Disease,0.8,0.0,2,74
+2025-01,C16,Infectious Disease,0.8,0.0,2,78
+2025-02,C16,Infectious Disease,0.8,0.0,2,73
+2025-03,C16,Infectious Disease,0.8,0.0,2,71
+2025-04,C16,Infectious Disease,0.8,0.0,2,75
+2025-05,C16,Infectious Disease,0.8,0.0,2,73
+2025-06,C16,Infectious Disease,0.8,0.0,2,73
+2025-07,C16,Infectious Disease,0.8,0.1,2,68
+2025-08,C16,Infectious Disease,0.8,0.0,2,72
+2025-09,C16,Infectious Disease,0.8,0.1,2,66
+2025-10,C16,Infectious Disease,0.8,0.0,2,68
+2025-11,C16,Infectious Disease,0.8,0.0,2,68
+2025-12,C16,Infectious Disease,0.8,0.0,2,78
+2026-01,C16,Infectious Disease,0.8,0.1,2,74
+2026-02,C16,Infectious Disease,0.8,0.0,2,72
+2026-03,C16,Infectious Disease,0.8,0.0,2,65
+2026-04,C16,Infectious Disease,0.8,0.0,2,73
+2026-05,C16,Infectious Disease,0.8,0.0,2,77
+2026-06,C16,Infectious Disease,0.8,0.0,2,72
+2024-07,C17,Nephrology,1.1,0.1,2,79
+2024-08,C17,Nephrology,1.1,0.1,2,85
+2024-09,C17,Nephrology,1.1,0.0,2,78
+2024-10,C17,Nephrology,1.1,0.0,2,72
+2024-11,C17,Nephrology,1.1,0.0,2,83
+2024-12,C17,Nephrology,1.1,0.0,2,75
+2025-01,C17,Nephrology,1.1,0.1,2,82
+2025-02,C17,Nephrology,1.1,0.1,2,75
+2025-03,C17,Nephrology,1.1,0.1,2,78
+2025-04,C17,Nephrology,1.1,0.0,2,78
+2025-05,C17,Nephrology,1.1,0.0,2,75
+2025-06,C17,Nephrology,1.1,0.1,2,83
+2025-07,C17,Nephrology,1.1,0.0,2,78
+2025-08,C17,Nephrology,1.1,0.0,2,75
+2025-09,C17,Nephrology,1.1,0.1,2,83
+2025-10,C17,Nephrology,1.1,0.1,2,73
+2025-11,C17,Nephrology,1.1,0.0,2,69
+2025-12,C17,Nephrology,1.1,0.1,2,76
+2026-01,C17,Nephrology,1.1,0.0,2,86
+2026-02,C17,Nephrology,1.1,0.0,2,78
+2026-03,C17,Nephrology,1.1,0.0,2,84
+2026-04,C17,Nephrology,1.1,0.0,2,76
+2026-05,C17,Nephrology,1.1,0.1,2,73
+2026-06,C17,Nephrology,1.1,0.0,2,72
+2024-07,C18,Neurology,2.9,0.1,6,89
+2024-08,C18,Neurology,2.9,0.2,6,94
+2024-09,C18,Neurology,2.9,0.3,6,89
+2024-10,C18,Neurology,2.9,0.0,6,90
+2024-11,C18,Neurology,2.9,0.2,6,89
+2024-12,C18,Neurology,2.9,0.1,6,91
+2025-01,C18,Neurology,2.9,0.2,6,88
+2025-02,C18,Neurology,2.9,0.2,6,88
+2025-03,C18,Neurology,2.9,0.5,6,88
+2025-04,C18,Neurology,2.9,0.3,6,86
+2025-05,C18,Neurology,2.9,0.3,6,83
+2025-06,C18,Neurology,2.9,0.1,6,92
+2025-07,C18,Neurology,2.9,0.1,6,82
+2025-08,C18,Neurology,2.9,0.2,6,87
+2025-09,C18,Neurology,2.9,0.3,6,93
+2025-10,C18,Neurology,2.9,0.4,6,85
+2025-11,C18,Neurology,2.9,0.3,6,85
+2025-12,C18,Neurology,2.9,0.1,6,92
+2026-01,C18,Neurology,2.9,0.2,6,93
+2026-02,C18,Neurology,2.9,0.3,6,91
+2026-03,C18,Neurology,2.9,0.4,6,84
+2026-04,C18,Neurology,2.9,0.3,6,95
+2026-05,C18,Neurology,2.9,0.0,6,90
+2026-06,C18,Neurology,2.9,0.1,6,87
+2024-07,C19,Orthopaedics,3.6,0.2,7,78
+2024-08,C19,Orthopaedics,3.6,0.0,7,73
+2024-09,C19,Orthopaedics,3.6,0.2,7,82
+2024-10,C19,Orthopaedics,3.6,0.0,7,75
+2024-11,C19,Orthopaedics,3.6,0.1,7,76
+2024-12,C19,Orthopaedics,3.6,0.0,7,72
+2025-01,C19,Orthopaedics,3.6,0.1,7,81
+2025-02,C19,Orthopaedics,3.6,0.0,7,75
+2025-03,C19,Orthopaedics,3.6,0.0,7,81
+2025-04,C19,Orthopaedics,3.6,0.3,7,73
+2025-05,C19,Orthopaedics,3.6,0.3,7,75
+2025-06,C19,Orthopaedics,3.6,0.2,7,76
+2025-07,C19,Orthopaedics,3.6,0.2,7,72
+2025-08,C19,Orthopaedics,3.6,0.1,7,74
+2025-09,C19,Orthopaedics,3.6,0.3,7,72
+2025-10,C19,Orthopaedics,3.6,0.0,7,67
+2025-11,C19,Orthopaedics,3.6,0.3,7,74
+2025-12,C19,Orthopaedics,3.6,0.2,7,79
+2026-01,C19,Orthopaedics,3.6,0.2,7,68
+2026-02,C19,Orthopaedics,3.6,0.0,7,73
+2026-03,C19,Orthopaedics,3.6,0.0,7,80
+2026-04,C19,Orthopaedics,3.6,0.1,7,81
+2026-05,C19,Orthopaedics,3.6,0.2,7,72
+2026-06,C19,Orthopaedics,3.6,0.2,7,73
+2024-07,C20,Otolaryngology,2.7,0.0,5,76
+2024-08,C20,Otolaryngology,2.7,0.2,5,88
+2024-09,C20,Otolaryngology,2.7,0.3,5,81
+2024-10,C20,Otolaryngology,2.7,0.1,5,79
+2024-11,C20,Otolaryngology,2.7,0.2,5,90
+2024-12,C20,Otolaryngology,2.7,0.0,5,82
+2025-01,C20,Otolaryngology,2.7,0.2,5,76
+2025-02,C20,Otolaryngology,2.7,0.2,5,79
+2025-03,C20,Otolaryngology,2.7,0.0,5,81
+2025-04,C20,Otolaryngology,2.7,0.0,5,72
+2025-05,C20,Otolaryngology,2.7,0.1,5,81
+2025-06,C20,Otolaryngology,2.7,0.1,5,78
+2025-07,C20,Otolaryngology,2.7,0.2,5,77
+2025-08,C20,Otolaryngology,2.7,0.1,5,81
+2025-09,C20,Otolaryngology,2.7,0.0,5,78
+2025-10,C20,Otolaryngology,2.7,0.1,5,76
+2025-11,C20,Otolaryngology,2.7,0.0,5,77
+2025-12,C20,Otolaryngology,2.7,0.0,5,78
+2026-01,C20,Otolaryngology,2.7,0.2,5,83
+2026-02,C20,Otolaryngology,2.7,0.1,5,81
+2026-03,C20,Otolaryngology,2.7,0.2,5,81
+2026-04,C20,Otolaryngology,2.7,0.0,5,78
+2026-05,C20,Otolaryngology,2.7,0.0,5,88
+2026-06,C20,Otolaryngology,2.7,0.1,5,83
+2024-07,C21,Ophthalmology,2.2,0.1,4,84
+2024-08,C21,Ophthalmology,2.2,0.1,4,81
+2024-09,C21,Ophthalmology,2.2,0.1,4,91
+2024-10,C21,Ophthalmology,2.2,0.4,4,80
+2024-11,C21,Ophthalmology,2.2,0.0,4,87
+2024-12,C21,Ophthalmology,2.2,0.1,4,83
+2025-01,C21,Ophthalmology,2.2,0.1,4,81
+2025-02,C21,Ophthalmology,2.2,0.0,4,81
+2025-03,C21,Ophthalmology,2.2,0.0,4,86
+2025-04,C21,Ophthalmology,2.2,0.2,4,79
+2025-05,C21,Ophthalmology,2.2,0.0,4,82
+2025-06,C21,Ophthalmology,2.2,0.0,4,83
+2025-07,C21,Ophthalmology,2.2,0.0,4,87
+2025-08,C21,Ophthalmology,2.2,0.1,4,86
+2025-09,C21,Ophthalmology,2.2,0.0,4,84
+2025-10,C21,Ophthalmology,2.2,0.0,4,89
+2025-11,C21,Ophthalmology,2.2,0.2,4,80
+2025-12,C21,Ophthalmology,2.2,0.0,4,79
+2026-01,C21,Ophthalmology,2.2,0.1,4,85
+2026-02,C21,Ophthalmology,2.2,0.1,4,80
+2026-03,C21,Ophthalmology,2.2,0.1,4,84
+2026-04,C21,Ophthalmology,2.2,0.1,4,84
+2026-05,C21,Ophthalmology,2.2,0.1,4,81
+2026-06,C21,Ophthalmology,2.2,0.0,4,84
+2024-07,C22,Pulmonary,2.0,0.3,4,87
+2024-08,C22,Pulmonary,2.0,0.1,4,77
+2024-09,C22,Pulmonary,2.0,0.2,4,81
+2024-10,C22,Pulmonary,2.0,0.2,4,73
+2024-11,C22,Pulmonary,2.0,0.1,4,86
+2024-12,C22,Pulmonary,2.0,0.3,4,90
+2025-01,C22,Pulmonary,2.0,0.2,4,82
+2025-02,C22,Pulmonary,2.0,0.2,4,84
+2025-03,C22,Pulmonary,2.0,0.2,4,81
+2025-04,C22,Pulmonary,2.0,0.3,4,76
+2025-05,C22,Pulmonary,2.0,0.1,4,76
+2025-06,C22,Pulmonary,2.0,0.2,4,74
+2025-07,C22,Pulmonary,2.0,0.2,4,77
+2025-08,C22,Pulmonary,2.0,0.1,4,82
+2025-09,C22,Pulmonary,2.0,0.1,4,81
+2025-10,C22,Pulmonary,2.0,0.2,4,81
+2025-11,C22,Pulmonary,2.0,0.1,4,81
+2025-12,C22,Pulmonary,2.0,0.0,4,87
+2026-01,C22,Pulmonary,2.0,0.2,4,79
+2026-02,C22,Pulmonary,2.0,0.1,4,87
+2026-03,C22,Pulmonary,2.0,0.2,4,81
+2026-04,C22,Pulmonary,2.0,0.1,4,87
+2026-05,C22,Pulmonary,2.0,0.1,4,73
+2026-06,C22,Pulmonary,2.0,0.1,4,82
+2024-07,C23,Rheumatology,0.9,0.0,2,87
+2024-08,C23,Rheumatology,0.9,0.0,2,92
+2024-09,C23,Rheumatology,0.9,0.0,2,90
+2024-10,C23,Rheumatology,0.9,0.0,2,87
+2024-11,C23,Rheumatology,0.9,0.0,2,81
+2024-12,C23,Rheumatology,0.9,0.1,2,86
+2025-01,C23,Rheumatology,0.9,0.0,2,81
+2025-02,C23,Rheumatology,0.9,0.0,2,88
+2025-03,C23,Rheumatology,0.9,0.1,2,79
+2025-04,C23,Rheumatology,0.9,0.0,2,91
+2025-05,C23,Rheumatology,0.9,0.0,2,86
+2025-06,C23,Rheumatology,0.9,0.0,2,83
+2025-07,C23,Rheumatology,0.9,0.0,2,85
+2025-08,C23,Rheumatology,0.9,0.0,2,84
+2025-09,C23,Rheumatology,0.9,0.0,2,85
+2025-10,C23,Rheumatology,0.9,0.0,2,85
+2025-11,C23,Rheumatology,0.9,0.1,2,85
+2025-12,C23,Rheumatology,0.9,0.0,2,85
+2026-01,C23,Rheumatology,0.9,0.0,2,93
+2026-02,C23,Rheumatology,0.9,0.1,2,84
+2026-03,C23,Rheumatology,0.9,0.0,2,81
+2026-04,C23,Rheumatology,0.9,0.0,2,89
+2026-05,C23,Rheumatology,0.9,0.0,2,85
+2026-06,C23,Rheumatology,0.9,0.0,2,90
+2024-07,C24,Sleep Medicine,1.2,0.0,2,86
+2024-08,C24,Sleep Medicine,1.2,0.1,2,85
+2024-09,C24,Sleep Medicine,1.2,0.1,2,87
+2024-10,C24,Sleep Medicine,1.2,0.1,2,90
+2024-11,C24,Sleep Medicine,1.2,0.1,2,91
+2024-12,C24,Sleep Medicine,1.2,0.1,2,83
+2025-01,C24,Sleep Medicine,1.2,0.1,2,92
+2025-02,C24,Sleep Medicine,1.2,0.0,2,85
+2025-03,C24,Sleep Medicine,1.2,0.2,2,89
+2025-04,C24,Sleep Medicine,1.2,0.0,2,89
+2025-05,C24,Sleep Medicine,1.2,0.1,2,83
+2025-06,C24,Sleep Medicine,1.2,0.1,2,87
+2025-07,C24,Sleep Medicine,1.2,0.1,2,84
+2025-08,C24,Sleep Medicine,1.2,0.1,2,94
+2025-09,C24,Sleep Medicine,1.2,0.1,2,85
+2025-10,C24,Sleep Medicine,1.2,0.1,2,85
+2025-11,C24,Sleep Medicine,1.2,0.1,2,89
+2025-12,C24,Sleep Medicine,1.2,0.1,2,88
+2026-01,C24,Sleep Medicine,1.2,0.1,2,87
+2026-02,C24,Sleep Medicine,1.2,0.1,2,94
+2026-03,C24,Sleep Medicine,1.2,0.0,2,88
+2026-04,C24,Sleep Medicine,1.2,0.1,2,87
+2026-05,C24,Sleep Medicine,1.2,0.1,2,91
+2026-06,C24,Sleep Medicine,1.2,0.0,2,92
+2024-07,C25,Sports Medicine,2.4,0.1,5,69
+2024-08,C25,Sports Medicine,2.4,0.0,5,71
+2024-09,C25,Sports Medicine,2.4,0.2,5,71
+2024-10,C25,Sports Medicine,2.4,0.0,5,67
+2024-11,C25,Sports Medicine,2.4,0.4,5,63
+2024-12,C25,Sports Medicine,2.4,0.0,5,69
+2025-01,C25,Sports Medicine,2.4,0.0,5,75
+2025-02,C25,Sports Medicine,2.4,0.1,5,65
+2025-03,C25,Sports Medicine,2.4,0.1,5,72
+2025-04,C25,Sports Medicine,2.4,0.1,5,71
+2025-05,C25,Sports Medicine,2.4,0.0,5,65
+2025-06,C25,Sports Medicine,2.4,0.1,5,62
+2025-07,C25,Sports Medicine,2.4,0.2,5,69
+2025-08,C25,Sports Medicine,2.4,0.0,5,69
+2025-09,C25,Sports Medicine,2.4,0.1,5,69
+2025-10,C25,Sports Medicine,2.4,0.1,5,70
+2025-11,C25,Sports Medicine,2.4,0.1,5,70
+2025-12,C25,Sports Medicine,2.4,0.1,5,70
+2026-01,C25,Sports Medicine,2.4,0.0,5,65
+2026-02,C25,Sports Medicine,2.4,0.0,5,66
+2026-03,C25,Sports Medicine,2.4,0.0,5,69
+2026-04,C25,Sports Medicine,2.4,0.1,5,62
+2026-05,C25,Sports Medicine,2.4,0.1,5,73
+2026-06,C25,Sports Medicine,2.4,0.0,5,63
+2024-07,C26,Urology,1.4,0.1,3,79
+2024-08,C26,Urology,1.4,0.2,3,82
+2024-09,C26,Urology,1.4,0.1,3,82
+2024-10,C26,Urology,1.4,0.1,3,87
+2024-11,C26,Urology,1.4,0.0,3,77
+2024-12,C26,Urology,1.4,0.1,3,79
+2025-01,C26,Urology,1.4,0.0,3,82
+2025-02,C26,Urology,1.4,0.1,3,89
+2025-03,C26,Urology,1.4,0.1,3,76
+2025-04,C26,Urology,1.4,0.1,3,80
+2025-05,C26,Urology,1.4,0.1,3,79
+2025-06,C26,Urology,1.4,0.0,3,79
+2025-07,C26,Urology,1.4,0.1,3,80
+2025-08,C26,Urology,1.4,0.1,3,84
+2025-09,C26,Urology,1.4,0.1,3,84
+2025-10,C26,Urology,1.4,0.1,3,80
+2025-11,C26,Urology,1.4,0.0,3,83
+2025-12,C26,Urology,1.4,0.0,3,84
+2026-01,C26,Urology,1.4,0.0,3,84
+2026-02,C26,Urology,1.4,0.0,3,76
+2026-03,C26,Urology,1.4,0.0,3,78
+2026-04,C26,Urology,1.4,0.0,3,85
+2026-05,C26,Urology,1.4,0.0,3,82
+2026-06,C26,Urology,1.4,0.1,3,80
+2024-07,C27,Eastgate Pediatrics,4.3,0.2,9,60
+2024-08,C27,Eastgate Pediatrics,4.3,0.1,9,58
+2024-09,C27,Eastgate Pediatrics,4.3,0.1,9,69
+2024-10,C27,Eastgate Pediatrics,4.3,0.0,9,66
+2024-11,C27,Eastgate Pediatrics,4.3,0.0,9,73
+2024-12,C27,Eastgate Pediatrics,4.3,0.1,9,71
+2025-01,C27,Eastgate Pediatrics,4.3,0.1,9,64
+2025-02,C27,Eastgate Pediatrics,4.3,0.4,9,67
+2025-03,C27,Eastgate Pediatrics,4.3,0.0,9,64
+2025-04,C27,Eastgate Pediatrics,4.3,0.2,9,64
+2025-05,C27,Eastgate Pediatrics,4.3,0.2,9,66
+2025-06,C27,Eastgate Pediatrics,4.3,0.1,9,63
+2025-07,C27,Eastgate Pediatrics,4.3,0.0,9,59
+2025-08,C27,Eastgate Pediatrics,4.3,0.0,9,71
+2025-09,C27,Eastgate Pediatrics,4.3,0.3,9,71
+2025-10,C27,Eastgate Pediatrics,4.3,0.0,9,64
+2025-11,C41,Eastgate Children's Health,4.3,0.2,9,73
+2025-12,C41,Eastgate Children's Health,4.3,0.0,9,56
+2026-01,C41,Eastgate Children's Health,4.3,0.2,9,67
+2026-02,C41,Eastgate Children's Health,4.3,0.0,9,64
+2026-03,C41,Eastgate Children's Health,4.3,0.3,9,61
+2026-04,C41,Eastgate Children's Health,4.3,0.3,9,68
+2026-05,C41,Eastgate Children's Health,4.3,0.1,9,62
+2026-06,C41,Eastgate Children's Health,4.3,0.0,9,64
+2024-07,C28,Behavioral Health,2.8,0.2,6,89
+2024-08,C28,Behavioral Health,2.8,0.3,6,85
+2024-09,C28,Behavioral Health,2.8,0.6,6,87
+2024-10,C28,Behavioral Health,2.8,0.4,6,89
+2024-11,C28,Behavioral Health,2.8,0.2,6,85
+2024-12,C28,Behavioral Health,2.8,0.2,6,95
+2025-01,C28,Behavioral Health,2.8,0.2,6,95
+2025-02,C28,Behavioral Health,2.8,0.2,6,90
+2025-03,C28,Behavioral Health,2.8,0.3,6,83
+2025-04,C28,Behavioral Health,2.8,0.4,6,90
+2025-05,C28,Behavioral Health,2.8,0.1,6,92
+2025-06,C28,Behavioral Health,2.8,0.2,6,89
+2025-07,C28,Behavioral Health,2.8,0.3,6,94
+2025-08,C28,Behavioral Health,2.8,0.2,6,87
+2025-09,C28,Behavioral Health,2.8,0.1,6,98
+2025-10,C28,Behavioral Health,2.8,0.2,6,83
+2025-11,C28,Behavioral Health,2.8,0.1,6,97
+2025-12,C28,Behavioral Health,2.8,0.3,6,95
+2026-01,C28,Behavioral Health,2.8,0.1,6,88
+2026-02,C28,Behavioral Health,2.8,0.3,6,95
+2026-03,C28,Behavioral Health,2.8,0.3,6,89
+2026-04,C28,Behavioral Health,2.8,0.2,6,89
+2026-05,C28,Behavioral Health,2.8,0.2,6,88
+2026-06,C28,Behavioral Health,2.8,0.3,6,93
+2024-07,C29,Feeding Program,0.7,0.0,2,85
+2024-08,C29,Feeding Program,0.7,0.0,2,91
+2024-09,C29,Feeding Program,0.7,0.0,2,92
+2024-10,C29,Feeding Program,0.7,0.0,2,92
+2024-11,C29,Feeding Program,0.7,0.0,2,87
+2024-12,C29,Feeding Program,0.7,0.0,2,85
+2025-01,C29,Feeding Program,0.7,0.0,2,85
+2025-02,C29,Feeding Program,0.7,0.0,2,82
+2025-03,C29,Feeding Program,0.7,0.0,2,90
+2025-04,C29,Feeding Program,0.7,0.0,2,90
+2025-05,C29,Feeding Program,0.7,0.0,2,83
+2025-06,C29,Feeding Program,0.7,0.0,2,91
+2025-07,C29,Feeding Program,0.7,0.0,2,85
+2025-08,C29,Feeding Program,0.7,0.0,2,93
+2025-09,C29,Feeding Program,0.7,0.0,2,86
+2025-10,C29,Feeding Program,0.7,0.1,2,91
+2025-11,C29,Feeding Program,0.7,0.0,2,91
+2025-12,C29,Feeding Program,0.7,0.0,2,89
+2026-01,C29,Feeding Program,0.7,0.0,2,96
+2026-02,C29,Feeding Program,0.7,0.0,2,89
+2026-03,C29,Feeding Program,0.7,0.1,2,81
+2026-04,C29,Feeding Program,0.7,0.0,2,92
+2026-05,C29,Feeding Program,0.7,0.0,2,90
+2026-06,C29,Feeding Program,0.7,0.0,2,94
+2024-07,C30,Genetics,0.8,0.1,2,96
+2024-08,C30,Genetics,0.8,0.1,2,92
+2024-09,C30,Genetics,0.8,0.1,2,89
+2024-10,C30,Genetics,0.8,0.1,2,91
+2024-11,C30,Genetics,0.8,0.0,2,91
+2024-12,C30,Genetics,0.8,0.1,2,93
+2025-01,C30,Genetics,0.8,0.1,2,91
+2025-02,C30,Genetics,0.8,0.1,2,90
+2025-03,C30,Genetics,0.8,0.1,2,93
+2025-04,C30,Genetics,0.8,0.1,2,87
+2025-05,C30,Genetics,0.8,0.1,2,90
+2025-06,C30,Genetics,0.8,0.1,2,86
+2025-07,C30,Genetics,0.8,0.1,2,92
+2025-08,C30,Genetics,0.8,0.1,2,92
+2025-09,C30,Genetics,0.8,0.0,2,92
+2025-10,C30,Genetics,0.8,0.1,2,89
+2025-11,C30,Genetics,0.8,0.0,2,92
+2025-12,C30,Genetics,0.8,0.1,2,91
+2026-01,C30,Genetics,0.8,0.0,2,95
+2026-02,C30,Genetics,0.8,0.1,2,97
+2026-03,C30,Genetics,0.8,0.1,2,88
+2026-04,C30,Genetics,0.8,0.1,2,98
+2026-05,C30,Genetics,0.8,0.0,2,93
+2026-06,C30,Genetics,0.8,0.1,2,86
+2024-07,C31,Plastic Surgery,1.0,0.0,2,87
+2024-08,C31,Plastic Surgery,1.0,0.1,2,89
+2024-09,C31,Plastic Surgery,1.0,0.1,2,81
+2024-10,C31,Plastic Surgery,1.0,0.0,2,80
+2024-11,C31,Plastic Surgery,1.0,0.0,2,88
+2024-12,C31,Plastic Surgery,1.0,0.0,2,84
+2025-01,C31,Plastic Surgery,1.0,0.2,2,81
+2025-02,C31,Plastic Surgery,1.0,0.0,2,79
+2025-03,C31,Plastic Surgery,1.0,0.0,2,83
+2025-04,C31,Plastic Surgery,1.0,0.1,2,81
+2025-05,C31,Plastic Surgery,1.0,0.0,2,78
+2025-06,C31,Plastic Surgery,1.0,0.1,2,83
+2025-07,C31,Plastic Surgery,1.0,0.0,2,79
+2025-08,C31,Plastic Surgery,1.0,0.0,2,89
+2025-09,C31,Plastic Surgery,1.0,0.0,2,84
+2025-10,C31,Plastic Surgery,1.0,0.1,2,80
+2025-11,C31,Plastic Surgery,1.0,0.1,2,87
+2025-12,C31,Plastic Surgery,1.0,0.0,2,82
+2026-01,C31,Plastic Surgery,1.0,0.0,2,78
+2026-02,C31,Plastic Surgery,1.0,0.1,2,84
+2026-03,C31,Plastic Surgery,1.0,0.0,2,81
+2026-04,C31,Plastic Surgery,1.0,0.0,2,84
+2026-05,C31,Plastic Surgery,1.0,0.1,2,82
+2026-06,C31,Plastic Surgery,1.0,0.1,2,82
+2024-07,C32,General Surgery,1.7,0.0,3,76
+2024-08,C32,General Surgery,1.7,0.1,3,80
+2024-09,C32,General Surgery,1.7,0.0,3,80
+2024-10,C32,General Surgery,1.7,0.2,3,77
+2024-11,C32,General Surgery,1.7,0.1,3,76
+2024-12,C32,General Surgery,1.7,0.1,3,75
+2025-01,C32,General Surgery,1.7,0.1,3,86
+2025-02,C32,General Surgery,1.7,0.0,3,74
+2025-03,C32,General Surgery,1.7,0.1,3,78
+2025-04,C32,General Surgery,1.7,0.1,3,70
+2025-05,C32,General Surgery,1.7,0.0,3,75
+2025-06,C32,General Surgery,1.7,0.1,3,74
+2025-07,C32,General Surgery,1.7,0.1,3,77
+2025-08,C32,General Surgery,1.7,0.0,3,68
+2025-09,C32,General Surgery,1.7,0.1,3,73
+2025-10,C32,General Surgery,1.7,0.0,3,76
+2025-11,C32,General Surgery,1.7,0.0,3,72
+2025-12,C32,General Surgery,1.7,0.0,3,76
+2026-01,C32,General Surgery,1.7,0.1,3,69
+2026-02,C32,General Surgery,1.7,0.1,3,66
+2026-03,C32,General Surgery,1.7,0.1,3,77
+2026-04,C32,General Surgery,1.7,0.1,3,71
+2026-05,C32,General Surgery,1.7,0.2,3,78
+2026-06,C32,General Surgery,1.7,0.0,3,82
+2024-07,C33,Audiology,1.8,0.1,3,78
+2024-08,C33,Audiology,1.8,0.0,3,76
+2024-09,C33,Audiology,1.8,0.1,3,71
+2024-10,C33,Audiology,1.8,0.0,3,75
+2024-11,C33,Audiology,1.8,0.1,3,75
+2024-12,C33,Audiology,1.8,0.0,3,75
+2025-01,C33,Audiology,1.8,0.2,3,77
+2025-02,C33,Audiology,1.8,0.1,3,76
+2025-03,C33,Audiology,1.8,0.0,3,70
+2025-04,C33,Audiology,1.8,0.3,3,82
+2025-05,C33,Audiology,1.8,0.0,3,69
+2025-06,C33,Audiology,1.8,0.1,3,82
+2025-07,C33,Audiology,1.8,0.0,3,75
+2025-08,C33,Audiology,1.8,0.0,3,79
+2025-09,C33,Audiology,1.8,0.0,3,78
+2025-10,C33,Audiology,1.8,0.0,3,75
+2025-11,C33,Audiology,1.8,0.1,3,80
+2025-12,C33,Audiology,1.8,0.1,3,77
+2026-01,C33,Audiology,1.8,0.0,3,84
+2026-02,C33,Audiology,1.8,0.1,3,75
+2026-03,C33,Audiology,1.8,0.1,3,84
+2026-04,C33,Audiology,1.8,0.1,3,78
+2026-05,C33,Audiology,1.8,0.1,3,73
+2026-06,C33,Audiology,1.8,0.1,3,78
+2024-07,C34,Speech Therapy,2.0,0.1,4,88
+2024-08,C34,Speech Therapy,2.0,0.2,4,91
+2024-09,C34,Speech Therapy,2.0,0.2,4,85
+2024-10,C34,Speech Therapy,2.0,0.2,4,89
+2024-11,C34,Speech Therapy,2.0,0.2,4,94
+2024-12,C34,Speech Therapy,2.0,0.2,4,85
+2025-01,C34,Speech Therapy,2.0,0.2,4,88
+2025-02,C34,Speech Therapy,2.0,0.2,4,85
+2025-03,C34,Speech Therapy,2.0,0.2,4,87
+2025-04,C34,Speech Therapy,2.0,0.2,4,90
+2025-05,C34,Speech Therapy,2.0,0.1,4,81
+2025-06,C34,Speech Therapy,2.0,0.1,4,93
+2025-07,C34,Speech Therapy,2.0,0.1,4,91
+2025-08,C34,Speech Therapy,2.0,0.2,4,88
+2025-09,C34,Speech Therapy,2.0,0.2,4,89
+2025-10,C34,Speech Therapy,2.0,0.2,4,83
+2025-11,C34,Speech Therapy,2.0,0.2,4,86
+2025-12,C34,Speech Therapy,2.0,0.1,4,87
+2026-01,C34,Speech Therapy,2.0,0.0,4,88
+2026-02,C34,Speech Therapy,2.0,0.2,4,88
+2026-03,C34,Speech Therapy,2.0,0.2,4,85
+2026-04,C34,Speech Therapy,2.0,0.2,4,87
+2026-05,C34,Speech Therapy,2.0,0.1,4,88
+2026-06,C34,Speech Therapy,2.0,0.2,4,83
+2024-07,C35,Physical Therapy,2.9,0.0,6,67
+2024-08,C35,Physical Therapy,2.9,0.1,6,68
+2024-09,C35,Physical Therapy,2.9,0.2,6,76
+2024-10,C35,Physical Therapy,2.9,0.0,6,79
+2024-11,C35,Physical Therapy,2.9,0.0,6,73
+2024-12,C35,Physical Therapy,2.9,0.0,6,73
+2025-01,C35,Physical Therapy,2.9,0.1,6,73
+2025-02,C35,Physical Therapy,2.9,0.1,6,76
+2025-03,C35,Physical Therapy,2.9,0.2,6,69
+2025-04,C35,Physical Therapy,2.9,0.0,6,73
+2025-05,C35,Physical Therapy,2.9,0.0,6,79
+2025-06,C35,Physical Therapy,2.9,0.0,6,73
+2025-07,C35,Physical Therapy,2.9,0.0,6,78
+2025-08,C35,Physical Therapy,2.9,0.2,6,72
+2025-09,C35,Physical Therapy,2.9,0.0,6,71
+2025-10,C35,Physical Therapy,2.9,0.1,6,68
+2025-11,C35,Physical Therapy,2.9,0.0,6,74
+2025-12,C35,Physical Therapy,2.9,0.3,6,71
+2026-01,C35,Physical Therapy,2.9,0.0,6,67
+2026-02,C35,Physical Therapy,2.9,0.0,6,71
+2026-03,C35,Physical Therapy,2.9,0.3,6,78
+2026-04,C35,Physical Therapy,2.9,0.1,6,77
+2026-05,C35,Physical Therapy,2.9,0.3,6,72
+2026-06,C35,Physical Therapy,2.9,0.3,6,68
+2024-07,C36,Occupational Therapy,1.7,0.0,3,83
+2024-08,C36,Occupational Therapy,1.7,0.1,3,85
+2024-09,C36,Occupational Therapy,1.7,0.1,3,81
+2024-10,C36,Occupational Therapy,1.7,0.1,3,80
+2024-11,C36,Occupational Therapy,1.7,0.1,3,80
+2024-12,C36,Occupational Therapy,1.7,0.1,3,88
+2025-01,C36,Occupational Therapy,1.7,0.1,3,79
+2025-02,C36,Occupational Therapy,1.7,0.0,3,77
+2025-03,C36,Occupational Therapy,1.7,0.0,3,78
+2025-04,C36,Occupational Therapy,1.7,0.2,3,84
+2025-05,C36,Occupational Therapy,1.7,0.1,3,86
+2025-06,C36,Occupational Therapy,1.7,0.1,3,82
+2025-07,C36,Occupational Therapy,1.7,0.1,3,78
+2025-08,C36,Occupational Therapy,1.7,0.2,3,82
+2025-09,C36,Occupational Therapy,1.7,0.1,3,82
+2025-10,C36,Occupational Therapy,1.7,0.2,3,85
+2025-11,C36,Occupational Therapy,1.7,0.1,3,80
+2025-12,C36,Occupational Therapy,1.7,0.1,3,85
+2026-01,C36,Occupational Therapy,1.7,0.1,3,77
+2026-02,C36,Occupational Therapy,1.7,0.1,3,83
+2026-03,C36,Occupational Therapy,1.7,0.0,3,80
+2026-04,C36,Occupational Therapy,1.7,0.1,3,71
+2026-05,C36,Occupational Therapy,1.7,0.1,3,83
+2026-06,C36,Occupational Therapy,1.7,0.0,3,88
+2024-07,C37,Dental,2.1,0.0,4,81
+2024-08,C37,Dental,2.1,0.1,4,84
+2024-09,C37,Dental,2.1,0.1,4,78
+2024-10,C37,Dental,2.1,0.1,4,76
+2024-11,C37,Dental,2.1,0.1,4,75
+2024-12,C37,Dental,2.1,0.0,4,72
+2025-01,C37,Dental,2.1,0.0,4,75
+2025-02,C37,Dental,2.1,0.0,4,77
+2025-03,C37,Dental,2.1,0.1,4,82
+2025-04,C37,Dental,2.1,0.1,4,76
+2025-05,C37,Dental,2.1,0.0,4,74
+2025-06,C37,Dental,2.1,0.0,4,83
+2025-07,C37,Dental,2.1,0.1,4,76
+2025-08,C37,Dental,2.1,0.2,4,78
+2025-09,C37,Dental,2.1,0.0,4,72
+2025-10,C37,Dental,2.1,0.0,4,86
+2025-11,C37,Dental,2.1,0.0,4,88
+2025-12,C37,Dental,2.1,0.0,4,83
+2026-01,C37,Dental,2.1,0.1,4,83
+2026-02,C37,Dental,2.1,0.1,4,79
+2026-03,C37,Dental,2.1,0.2,4,79
+2026-04,C37,Dental,2.1,0.1,4,79
+2026-05,C37,Dental,2.1,0.2,4,80
+2026-06,C37,Dental,2.1,0.0,4,79
+2024-07,C38,Teen Health Center,1.2,0.0,2,66
+2024-08,C38,Teen Health Center,1.2,0.0,2,64
+2024-09,C38,Teen Health Center,1.2,0.1,2,68
+2024-10,C38,Teen Health Center,1.2,0.0,2,63
+2024-11,C38,Teen Health Center,1.2,0.0,2,66
+2024-12,C38,Teen Health Center,1.2,0.1,2,69
+2025-01,C38,Teen Health Center,1.2,0.0,2,75
+2025-02,C38,Teen Health Center,1.2,0.0,2,69
+2025-03,C38,Teen Health Center,1.2,0.0,2,66
+2025-04,C38,Teen Health Center,1.2,0.0,2,69
+2025-05,C38,Teen Health Center,1.2,0.1,2,66
+2025-06,C38,Teen Health Center,1.2,0.0,2,70
+2025-07,C38,Teen Health Center,1.2,0.1,2,73
+2025-08,C38,Teen Health Center,1.2,0.0,2,64
+2025-09,C38,Teen Health Center,1.2,0.1,2,74
+2025-10,C38,Teen Health Center,1.2,0.1,2,73
+2025-11,C38,Teen Health Center,1.2,0.0,2,66
+2025-12,C38,Teen Health Center,1.2,0.1,2,69
+2026-01,C38,Teen Health Center,1.2,0.1,2,64
+2026-02,C38,Teen Health Center,1.2,0.0,2,71
+2026-03,C38,Teen Health Center,1.2,0.1,2,68
+2026-04,C38,Teen Health Center,1.2,0.1,2,64
+2026-05,C38,Teen Health Center,1.2,0.0,2,69
+2026-06,C38,Teen Health Center,1.2,0.0,2,69
+2024-07,C39,Complex Care,0.6,0.0,2,76
+2024-08,C39,Complex Care,0.6,0.0,2,77
+2024-09,C39,Complex Care,0.6,0.0,2,76
+2024-10,C39,Complex Care,0.6,0.0,2,72
+2024-11,C39,Complex Care,0.6,0.0,2,78
+2024-12,C39,Complex Care,0.6,0.0,2,68
+2025-01,C39,Complex Care,0.6,0.0,2,76
+2025-02,C39,Complex Care,0.6,0.0,2,73
+2025-03,C39,Complex Care,0.6,0.0,2,79
+2025-04,C39,Complex Care,0.6,0.0,2,80
+2025-05,C39,Complex Care,0.6,0.0,2,77
+2025-06,C39,Complex Care,0.6,0.0,2,73
+2025-07,C39,Complex Care,0.6,0.0,2,71
+2025-08,C39,Complex Care,0.6,0.0,2,74
+2025-09,C39,Complex Care,0.6,0.0,2,78
+2025-10,C39,Complex Care,0.6,0.0,2,68
+2025-11,C39,Complex Care,0.6,0.0,2,71
+2025-12,C39,Complex Care,0.6,0.0,2,76
+2026-01,C39,Complex Care,0.6,0.0,2,76
+2026-02,C39,Complex Care,0.6,0.0,2,80
+2026-03,C39,Complex Care,0.6,0.0,2,73
+2026-04,C39,Complex Care,0.6,0.0,2,82
+2026-05,C39,Complex Care,0.6,0.0,2,68
+2026-06,C39,Complex Care,0.6,0.0,2,76
+2024-07,C40,Sickle Cell Center,0.5,0.0,2,73
+2024-08,C40,Sickle Cell Center,0.5,0.0,2,76
+2024-09,C40,Sickle Cell Center,0.5,0.0,2,65
+2024-10,C40,Sickle Cell Center,0.5,0.0,2,78
+2024-11,C40,Sickle Cell Center,0.5,0.0,2,74
+2024-12,C40,Sickle Cell Center,0.5,0.0,2,69
+2025-01,C40,Sickle Cell Center,0.5,0.0,2,71
+2025-02,C40,Sickle Cell Center,0.5,0.0,2,73
+2025-03,C40,Sickle Cell Center,0.5,0.0,2,74
+2025-04,C40,Sickle Cell Center,0.5,0.0,2,76
+2025-05,C40,Sickle Cell Center,0.5,0.0,2,73
+2025-06,C40,Sickle Cell Center,0.5,0.0,2,63
+2025-07,C40,Sickle Cell Center,0.5,0.0,2,74
+2025-08,C40,Sickle Cell Center,0.5,0.1,2,78
+2025-09,C40,Sickle Cell Center,0.5,0.0,2,71
+2025-10,C40,Sickle Cell Center,0.5,0.0,2,67
+2025-11,C40,Sickle Cell Center,0.5,0.0,2,69
+2025-12,C40,Sickle Cell Center,0.5,0.0,2,67
+2026-01,C40,Sickle Cell Center,0.5,0.0,2,74
+2026-02,C40,Sickle Cell Center,0.5,0.0,2,81
+2026-03,C40,Sickle Cell Center,0.5,0.0,2,76
+2026-04,C40,Sickle Cell Center,0.5,0.0,2,79
+2026-05,C40,Sickle Cell Center,0.5,0.0,2,69
+2026-06,C40,Sickle Cell Center,0.5,0.0,2,74

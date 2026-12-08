@@ -1,0 +1,463 @@
+{
+ "names": {
+  "claude": "Claude Code + Fable 5.2 (max)",
+  "claude_opus": "Claude Code + Opus 5.5 (max)",
+  "codex": "Codex + GPT-6.2 Sol (max)",
+  "agy": "Antigravity + Gemini 4 Neon (XHigh)",
+  "kiro": "Kiro + Opus 5.5",
+  "claude_opus_default": "Claude Code + Opus 5.5 (default effort)",
+  "codex_rep1": "Codex, repeat 1",
+  "codex_rep2": "Codex, repeat 2",
+  "agy_rep1": "Antigravity, repeat 1",
+  "agy_rep2": "Antigravity, repeat 2",
+  "kiro_rep1": "Kiro, repeat 1",
+  "kiro_rep2": "Kiro, repeat 2"
+ },
+ "runs": {
+  "claude": {
+   "T01": {
+    "new": 243995,
+    "reread": 2405047,
+    "output": 204018,
+    "total": 2853060,
+    "seconds": 2101
+   },
+   "T02": {
+    "new": 589907,
+    "reread": 20971694,
+    "output": 396522,
+    "total": 21958123,
+    "seconds": 3589
+   },
+   "T03": {
+    "new": 227812,
+    "reread": 3866241,
+    "output": 175749,
+    "total": 4269802,
+    "seconds": 1689
+   },
+   "T04": {
+    "new": 596742,
+    "reread": 28513896,
+    "output": 421309,
+    "total": 29531947,
+    "seconds": 3547
+   },
+   "T05": {
+    "new": 442959,
+    "reread": 28257912,
+    "output": 271035,
+    "total": 28971906,
+    "seconds": 2590
+   },
+   "T06": {
+    "new": 502697,
+    "reread": 17027500,
+    "output": 344792,
+    "total": 17874989,
+    "seconds": 2880
+   },
+   "T07": {
+    "new": 640984,
+    "reread": 29654796,
+    "output": 434341,
+    "total": 30730121,
+    "seconds": 4589
+   },
+   "T08": {
+    "new": 817764,
+    "reread": 34875914,
+    "output": 469047,
+    "total": 36162725,
+    "seconds": 3884
+   },
+   "T09": {
+    "new": 1143124,
+    "reread": 82844139,
+    "output": 634693,
+    "total": 84621956,
+    "seconds": 7422
+   },
+   "T10": {
+    "new": 1773711,
+    "reread": 122387391,
+    "output": 1037421,
+    "total": 125198523,
+    "seconds": 9661
+   }
+  },
+  "claude_opus": {
+   "T01": {
+    "new": 212311,
+    "reread": 1764897,
+    "output": 186953,
+    "total": 2164161,
+    "seconds": 1575
+   },
+   "T02": {
+    "new": 298461,
+    "reread": 11487636,
+    "output": 224844,
+    "total": 12010941,
+    "seconds": 1874
+   },
+   "T03": {
+    "new": 173276,
+    "reread": 1631942,
+    "output": 148562,
+    "total": 1953780,
+    "seconds": 1277
+   },
+   "T04": {
+    "new": 274951,
+    "reread": 10626449,
+    "output": 187189,
+    "total": 11088589,
+    "seconds": 1653
+   },
+   "T05": {
+    "new": 274413,
+    "reread": 11654716,
+    "output": 210231,
+    "total": 12139360,
+    "seconds": 1752
+   },
+   "T06": {
+    "new": 285346,
+    "reread": 11470624,
+    "output": 205543,
+    "total": 11961513,
+    "seconds": 1767
+   },
+   "T07": {
+    "new": 445508,
+    "reread": 28174046,
+    "output": 336453,
+    "total": 28956007,
+    "seconds": 3713
+   },
+   "T08": {
+    "new": 484381,
+    "reread": 12143278,
+    "output": 331364,
+    "total": 12959023,
+    "seconds": 2722
+   },
+   "T09": {
+    "new": 474065,
+    "reread": 13777146,
+    "output": 243978,
+    "total": 14495189,
+    "seconds": 2201
+   },
+   "T10": {
+    "new": 771434,
+    "reread": 92773511,
+    "output": 564656,
+    "total": 94109601,
+    "seconds": 4838
+   }
+  },
+  "claude_opus_default": {
+   "T01": {
+    "new": 65180,
+    "reread": 267399,
+    "output": 31860,
+    "total": 364439,
+    "seconds": 288
+   },
+   "T02": {
+    "new": 97055,
+    "reread": 1312158,
+    "output": 46287,
+    "total": 1455500,
+    "seconds": 417
+   },
+   "T03": {
+    "new": 44641,
+    "reread": 246246,
+    "output": 19921,
+    "total": 310808,
+    "seconds": 191
+   }
+  },
+  "codex": {
+   "T01": {
+    "new": 67526,
+    "reread": 495616,
+    "output": 34245,
+    "thinking": 21562,
+    "total": 597387,
+    "seconds": 650
+   },
+   "T02": {
+    "new": 88234,
+    "reread": 1563904,
+    "output": 50140,
+    "thinking": 23494,
+    "total": 1702278,
+    "seconds": 894
+   },
+   "T03": {
+    "new": 59177,
+    "reread": 531840,
+    "output": 33346,
+    "thinking": 24765,
+    "total": 624363,
+    "seconds": 502
+   },
+   "T04": {
+    "new": 93791,
+    "reread": 1304448,
+    "output": 49949,
+    "thinking": 28960,
+    "total": 1448188,
+    "seconds": 1042
+   },
+   "T05": {
+    "new": 64297,
+    "reread": 797312,
+    "output": 34334,
+    "thinking": 17147,
+    "total": 895943,
+    "seconds": 548
+   },
+   "T06": {
+    "new": 91210,
+    "reread": 1795712,
+    "output": 44151,
+    "thinking": 22500,
+    "total": 1931073,
+    "seconds": 865
+   },
+   "T07": {
+    "new": 138924,
+    "reread": 3372672,
+    "output": 73990,
+    "thinking": 30424,
+    "total": 3585586,
+    "seconds": 1145
+   },
+   "T08": {
+    "new": 200004,
+    "reread": 3474432,
+    "output": 53552,
+    "thinking": 18879,
+    "total": 3727988,
+    "seconds": 1226
+   },
+   "T09": {
+    "new": 112112,
+    "reread": 2232448,
+    "output": 46735,
+    "thinking": 28440,
+    "total": 2391295,
+    "seconds": 984
+   },
+   "T10": {
+    "new": 202809,
+    "reread": 9123328,
+    "output": 110587,
+    "thinking": 36350,
+    "total": 9436724,
+    "seconds": 2264
+   }
+  },
+  "codex_rep1": {
+   "T03": {
+    "new": 56526,
+    "reread": 381056,
+    "output": 27168,
+    "thinking": 20154,
+    "total": 464750,
+    "seconds": 695
+   },
+   "T04": {
+    "new": 113349,
+    "reread": 1692160,
+    "output": 47403,
+    "thinking": 26044,
+    "total": 1852912,
+    "seconds": 1415
+   }
+  },
+  "codex_rep2": {
+   "T03": {
+    "new": 41654,
+    "reread": 462976,
+    "output": 25909,
+    "thinking": 18190,
+    "total": 530539,
+    "seconds": 741
+   }
+  },
+  "agy": {
+   "T01": {
+    "new": 226414,
+    "reread": 583878,
+    "output": 91683,
+    "thinking": 70723,
+    "total": 901975,
+    "seconds": 942
+   },
+   "T02": {
+    "new": 290250,
+    "reread": 1523470,
+    "output": 82501,
+    "thinking": 23587,
+    "total": 1896221,
+    "seconds": 2559
+   },
+   "T03": {
+    "new": 130145,
+    "reread": 689910,
+    "output": 67967,
+    "thinking": 51546,
+    "total": 888022,
+    "seconds": 592
+   },
+   "T04": {
+    "new": 416315,
+    "reread": 4181373,
+    "output": 102692,
+    "thinking": 40152,
+    "total": 4700380,
+    "seconds": 1037
+   },
+   "T05": {
+    "new": 513425,
+    "reread": 4978721,
+    "output": 139394,
+    "thinking": 40954,
+    "total": 5631540,
+    "seconds": 1415
+   },
+   "T06": {
+    "new": 480799,
+    "reread": 3107618,
+    "output": 90558,
+    "thinking": 31150,
+    "total": 3678975,
+    "seconds": 903
+   },
+   "T07": {
+    "new": 707660,
+    "reread": 7546819,
+    "output": 204549,
+    "thinking": 45340,
+    "total": 8459028,
+    "seconds": 2009
+   },
+   "T08": {
+    "new": 654633,
+    "reread": 3618568,
+    "output": 115084,
+    "thinking": 37891,
+    "total": 4388285,
+    "seconds": 1186
+   },
+   "T09": {
+    "new": 464679,
+    "reread": 2596325,
+    "output": 83524,
+    "thinking": 54353,
+    "total": 3144528,
+    "seconds": 830
+   },
+   "T10": {
+    "new": 4737189,
+    "reread": 12633266,
+    "output": 378043,
+    "thinking": 74540,
+    "total": 17748498,
+    "seconds": 5553
+   }
+  },
+  "agy_rep1": {
+   "T03": {
+    "new": 182462,
+    "reread": 517102,
+    "output": 66704,
+    "thinking": 52467,
+    "total": 766268,
+    "seconds": 654
+   }
+  },
+  "agy_rep2": {
+   "T03": {
+    "new": 213616,
+    "reread": 1089047,
+    "output": 75381,
+    "thinking": 59245,
+    "total": 1378044,
+    "seconds": 632
+   }
+  },
+  "kiro": {
+   "T01": {
+    "credits": 8.1,
+    "context_pct_at_end": 4.1,
+    "seconds": 246
+   },
+   "T02": {
+    "credits": 8.82,
+    "context_pct_at_end": 5.0,
+    "seconds": 228
+   },
+   "T03": {
+    "credits": 4.88,
+    "context_pct_at_end": 2.9,
+    "seconds": 151
+   },
+   "T04": {
+    "credits": 14.97,
+    "context_pct_at_end": 7.1,
+    "seconds": 375
+   },
+   "T05": {
+    "credits": 8.67,
+    "context_pct_at_end": 4.1,
+    "seconds": 244
+   },
+   "T06": {
+    "credits": 11.25,
+    "context_pct_at_end": 7.4,
+    "seconds": 266
+   },
+   "T07": {
+    "credits": 30.7,
+    "context_pct_at_end": 10.6,
+    "seconds": 920
+   },
+   "T08": {
+    "credits": 31.2,
+    "context_pct_at_end": 13.0,
+    "seconds": 723
+   },
+   "T09": {
+    "credits": 18.36,
+    "context_pct_at_end": 8.0,
+    "seconds": 450
+   },
+   "T10": {
+    "credits": 70.72,
+    "context_pct_at_end": 21.6,
+    "seconds": 1520
+   }
+  },
+  "kiro_rep1": {
+   "T03": {
+    "credits": 5.78,
+    "context_pct_at_end": 3.1,
+    "seconds": 175
+   }
+  },
+  "kiro_rep2": {
+   "T03": {
+    "credits": 5.52,
+    "context_pct_at_end": 2.9,
+    "seconds": 175
+   }
+  }
+ }
+}

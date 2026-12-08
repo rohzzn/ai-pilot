@@ -1,0 +1,15 @@
+{
+ "id": "T01",
+ "level": 1,
+ "title": "Monday morning",
+ "category": "General Productivity",
+ "limit_min": 45,
+ "deliverables": [
+  "triage.csv",
+  "replies.md",
+  "conflicts.csv",
+  "week_plan.md",
+  "week_plan_v2.md"
+ ],
+ "web": false
+}

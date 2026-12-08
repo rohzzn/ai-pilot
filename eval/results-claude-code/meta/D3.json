@@ -1,0 +1,29 @@
+{
+ "session_id": "7a76d38c-1d04-4660-988d-d8aeacc2194f",
+ "total_cost_usd": 0.8014518,
+ "num_turns": 15,
+ "duration_ms": 108749,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "D3",
+ "exit": 0,
+ "seconds": 109,
+ "tools_used": {
+  "Bash": 11,
+  "Write": 1,
+  "Edit": 1,
+  "Read": 1
+ },
+ "artifacts": [
+  "wait_time_by_month_2025.png",
+  "wait_time_by_month_2025.svg",
+  "make_wait_chart.py"
+ ],
+ "cwd": "/Users/tester/2026/pilot-claude-code/D3",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: clinic_visits.csv (in the current folder).\n\nMake a line chart of the average wait time by month for 2025, then describe the trend in two sentences."
+}

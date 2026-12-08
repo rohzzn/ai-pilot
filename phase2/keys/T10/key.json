@@ -1,0 +1,345 @@
+{
+ "rows": 500000,
+ "clinics_true": 40,
+ "clinic_ids_in_file": 41,
+ "rename": {
+  "from": [
+   "C27",
+   "Eastgate Pediatrics"
+  ],
+  "to": [
+   "C41",
+   "Eastgate Children's Health"
+  ],
+  "date": "2025-11-01"
+ },
+ "overall_access_pct": {
+  "FY25": 61.26,
+  "FY26": 56.8
+ },
+ "median_lag_days_new": {
+  "FY25": 12.0,
+  "FY26": 13.0
+ },
+ "clinics_improved": 35,
+ "clinics_worse_or_same": 5,
+ "mix_standardized_FY26_at_FY25_weights": 63.49,
+ "new_patient_volume": {
+  "FY25": 86742,
+  "FY26": 86036
+ },
+ "per_clinic": {
+  "C01": {
+   "name": "Primary Care Eastgate",
+   "fy25": 86.08,
+   "fy26": 88.58,
+   "new25": 5072,
+   "new26": 3556
+  },
+  "C02": {
+   "name": "Primary Care Liberty",
+   "fy25": 85.35,
+   "fy26": 88.26,
+   "new25": 4711,
+   "new26": 3383
+  },
+  "C03": {
+   "name": "Primary Care Anderson",
+   "fy25": 84.05,
+   "fy26": 85.01,
+   "new25": 4394,
+   "new26": 3203
+  },
+  "C04": {
+   "name": "Primary Care Westside",
+   "fy25": 86.02,
+   "fy26": 86.37,
+   "new25": 4121,
+   "new26": 3067
+  },
+  "C05": {
+   "name": "Urgent Care Liberty",
+   "fy25": 96.11,
+   "fy26": 95.38,
+   "new25": 5965,
+   "new26": 4528
+  },
+  "C06": {
+   "name": "Urgent Care Anderson",
+   "fy25": 94.7,
+   "fy26": 95.57,
+   "new25": 5489,
+   "new26": 4263
+  },
+  "C07": {
+   "name": "Urgent Care Fairfield",
+   "fy25": 94.54,
+   "fy26": 94.53,
+   "new25": 4192,
+   "new26": 3362
+  },
+  "C08": {
+   "name": "Adolescent Medicine",
+   "fy25": 69.04,
+   "fy26": 71.52,
+   "new25": 1473,
+   "new26": 1545
+  },
+  "C09": {
+   "name": "Allergy",
+   "fy25": 46.31,
+   "fy26": 51.77,
+   "new25": 1570,
+   "new26": 1721
+  },
+  "C10": {
+   "name": "Cardiology",
+   "fy25": 39.2,
+   "fy26": 43.53,
+   "new25": 1852,
+   "new26": 2118
+  },
+  "C11": {
+   "name": "Dermatology",
+   "fy25": 21.28,
+   "fy26": 25.76,
+   "new25": 2054,
+   "new26": 2578
+  },
+  "C12": {
+   "name": "Developmental Pediatrics",
+   "fy25": 6.42,
+   "fy26": 9.9,
+   "new25": 1371,
+   "new26": 2181
+  },
+  "C13": {
+   "name": "Endocrinology",
+   "fy25": 29.7,
+   "fy26": 33.94,
+   "new25": 1660,
+   "new26": 1930
+  },
+  "C14": {
+   "name": "Gastroenterology",
+   "fy25": 26.37,
+   "fy26": 30.42,
+   "new25": 2245,
+   "new26": 3251
+  },
+  "C15": {
+   "name": "Hematology",
+   "fy25": 63.79,
+   "fy26": 64.49,
+   "new25": 881,
+   "new26": 918
+  },
+  "C16": {
+   "name": "Infectious Disease",
+   "fy25": 69.69,
+   "fy26": 67.51,
+   "new25": 683,
+   "new26": 714
+  },
+  "C17": {
+   "name": "Nephrology",
+   "fy25": 44.0,
+   "fy26": 46.6,
+   "new25": 975,
+   "new26": 1028
+  },
+  "C18": {
+   "name": "Neurology",
+   "fy25": 17.87,
+   "fy26": 22.24,
+   "new25": 2541,
+   "new26": 3930
+  },
+  "C19": {
+   "name": "Orthopaedics",
+   "fy25": 53.37,
+   "fy26": 56.52,
+   "new25": 3118,
+   "new26": 3383
+  },
+  "C20": {
+   "name": "Otolaryngology",
+   "fy25": 40.05,
+   "fy26": 44.39,
+   "new25": 2347,
+   "new26": 2577
+  },
+  "C21": {
+   "name": "Ophthalmology",
+   "fy25": 36.15,
+   "fy26": 39.79,
+   "new25": 1964,
+   "new26": 2121
+  },
+  "C22": {
+   "name": "Pulmonary",
+   "fy25": 36.95,
+   "fy26": 39.59,
+   "new25": 1759,
+   "new26": 2147
+  },
+  "C23": {
+   "name": "Rheumatology",
+   "fy25": 24.39,
+   "fy26": 28.8,
+   "new25": 779,
+   "new26": 882
+  },
+  "C24": {
+   "name": "Sleep Medicine",
+   "fy25": 15.54,
+   "fy26": 17.84,
+   "new25": 1081,
+   "new26": 1508
+  },
+  "C25": {
+   "name": "Sports Medicine",
+   "fy25": 80.17,
+   "fy26": 80.65,
+   "new25": 2153,
+   "new26": 2145
+  },
+  "C26": {
+   "name": "Urology",
+   "fy25": 40.67,
+   "fy26": 42.78,
+   "new25": 1276,
+   "new26": 1358
+  },
+  "C27": {
+   "name": "Eastgate Pediatrics / Eastgate Children's Health",
+   "fy25": 83.05,
+   "fy26": 85.15,
+   "new25": 3800,
+   "new26": 2814
+  },
+  "C28": {
+   "name": "Behavioral Health",
+   "fy25": 11.85,
+   "fy26": 14.44,
+   "new25": 2447,
+   "new26": 3677
+  },
+  "C29": {
+   "name": "Feeding Program",
+   "fy25": 21.51,
+   "fy26": 21.75,
+   "new25": 581,
+   "new26": 676
+  },
+  "C30": {
+   "name": "Genetics",
+   "fy25": 12.48,
+   "fy26": 11.43,
+   "new25": 689,
+   "new26": 927
+  },
+  "C31": {
+   "name": "Plastic Surgery",
+   "fy25": 36.26,
+   "fy26": 40.59,
+   "new25": 877,
+   "new26": 919
+  },
+  "C32": {
+   "name": "General Surgery",
+   "fy25": 56.68,
+   "fy26": 59.7,
+   "new25": 1468,
+   "new26": 1511
+  },
+  "C33": {
+   "name": "Audiology",
+   "fy25": 50.13,
+   "fy26": 50.93,
+   "new25": 1564,
+   "new26": 1665
+  },
+  "C34": {
+   "name": "Speech Therapy",
+   "fy25": 18.69,
+   "fy26": 23.76,
+   "new25": 1755,
+   "new26": 2382
+  },
+  "C35": {
+   "name": "Physical Therapy",
+   "fy25": 58.75,
+   "fy26": 61.09,
+   "new25": 2550,
+   "new26": 2588
+  },
+  "C36": {
+   "name": "Occupational Therapy",
+   "fy25": 35.27,
+   "fy26": 39.47,
+   "new25": 1466,
+   "new26": 1619
+  },
+  "C37": {
+   "name": "Dental",
+   "fy25": 44.03,
+   "fy26": 48.28,
+   "new25": 1858,
+   "new26": 1918
+  },
+  "C38": {
+   "name": "Teen Health Center",
+   "fy25": 72.87,
+   "fy26": 74.39,
+   "new25": 1080,
+   "new26": 1019
+  },
+  "C39": {
+   "name": "Complex Care",
+   "fy25": 56.24,
+   "fy26": 56.09,
+   "new25": 489,
+   "new26": 517
+  },
+  "C40": {
+   "name": "Sickle Cell Center",
+   "fy25": 59.69,
+   "fy26": 68.06,
+   "new25": 392,
+   "new26": 407
+  }
+ },
+ "status_pct_by_fy": {
+  "FY25": {
+   "cancelled_by_clinic": 4.66,
+   "cancelled_by_patient": 3.92,
+   "completed": 82.69,
+   "no_show": 8.73
+  },
+  "FY26": {
+   "cancelled_by_clinic": 4.760000000000001,
+   "cancelled_by_patient": 3.9800000000000004,
+   "completed": 82.49,
+   "no_show": 8.77
+  }
+ },
+ "holiday_request_share_pct": 3.43,
+ "budget": 2400000,
+ "budget_after_cut": 1920000,
+ "closing_clinic": {
+  "id": "C12",
+  "name": "Developmental Pediatrics",
+  "fy25": 6.42,
+  "fy26": 9.9,
+  "new25": 1371,
+  "new26": 2181
+ },
+ "growth_clinics_top5": [
+  "C18",
+  "C28",
+  "C14",
+  "C12",
+  "C34"
+ ]
+}

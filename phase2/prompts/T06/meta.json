@@ -1,0 +1,16 @@
+{
+ "id": "T06",
+ "level": 3,
+ "title": "Mini systematic review",
+ "category": "Research",
+ "limit_min": 90,
+ "deliverables": [
+  "screening_log.csv",
+  "results_table.csv",
+  "forest_plot.png",
+  "pooled_result.*",
+  "brief.md|docx",
+  "rct-only rerun"
+ ],
+ "web": true
+}

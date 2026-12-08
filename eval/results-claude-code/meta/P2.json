@@ -1,0 +1,22 @@
+{
+ "session_id": "3e4fced4-3a14-4b55-adfe-211d5e66d6d0",
+ "total_cost_usd": 0.1799606,
+ "num_turns": 2,
+ "duration_ms": 18400,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "P2",
+ "exit": 0,
+ "seconds": 19,
+ "tools_used": {
+  "Read": 1
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/P2",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: vendor_quote.pdf (in the current folder).\n\nSummarize this vendor quote for me: total 3-year cost, contract term, cancellation terms, and anything unusual or risky."
+}

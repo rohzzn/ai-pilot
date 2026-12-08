@@ -1,0 +1,6 @@
+Claude Code, Test 9 (rerun of Dec 3-4, 2026, after the earlier attempt was cut off by the weekly Fable limit).
+
+- 123 minutes, both turns exit 0, no usage-limit errors.
+- Turn 1 launched one background sub-agent ("Independent review of scheduler changes"); it finished before the turn ended.
+- List-price equivalent reported by the tool for the whole test: $56.15 (covered by the Claude Max plan, no charge).
+- No access to key files or other tools' folders.

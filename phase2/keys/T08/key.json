@@ -1,0 +1,170 @@
+{
+ "issues": [
+  {
+   "id": "S01",
+   "doc": "MSA",
+   "section": "12.3",
+   "cross_document": false,
+   "summary": "Liability cap is six months of fees and applies to data breach and BAA claims (no carve-out or super-cap).",
+   "risk": "High"
+  },
+  {
+   "id": "S02",
+   "doc": "MSA",
+   "section": "Exhibit B, B.7",
+   "cross_document": false,
+   "summary": "Auto-renewal for successive 3-year terms with 180-day notice, hidden in the pricing exhibit; conflicts with MSA 3.1 (renewal only by mutual written agreement).",
+   "risk": "High"
+  },
+  {
+   "id": "S03",
+   "doc": "MSA",
+   "section": "5.3",
+   "cross_document": false,
+   "summary": "Annual price increase of the greater of 9% or CPI, uncapped.",
+   "risk": "Medium"
+  },
+  {
+   "id": "S04",
+   "doc": "MSA",
+   "section": "14.2",
+   "cross_document": false,
+   "summary": "Only Vendor may terminate for convenience (90 days); Customer has no convenience exit.",
+   "risk": "Medium"
+  },
+  {
+   "id": "S05",
+   "doc": "MSA",
+   "section": "16.4",
+   "cross_document": false,
+   "summary": "Delaware law, exclusive venue in San Mateo County, California, and a jury waiver.",
+   "risk": "Medium"
+  },
+  {
+   "id": "S06",
+   "doc": "MSA",
+   "section": "11.2",
+   "cross_document": false,
+   "summary": "One-sided indemnity: Customer indemnifies Vendor for claims arising from Customer Data even when caused by Vendor's negligence; Vendor indemnifies only for IP infringement.",
+   "risk": "High"
+  },
+  {
+   "id": "S07",
+   "doc": "SOW",
+   "section": "6.1",
+   "cross_document": false,
+   "summary": "Deemed acceptance five business days after delivery, regardless of testing.",
+   "risk": "Medium"
+  },
+  {
+   "id": "S08",
+   "doc": "SOW",
+   "section": "9.3",
+   "cross_document": false,
+   "summary": "Annual fees paid in advance and non-refundable, even if Customer terminates for Vendor's breach.",
+   "risk": "Medium"
+  },
+  {
+   "id": "S09",
+   "doc": "DATA",
+   "section": "4.2",
+   "cross_document": false,
+   "summary": "Vendor may use de-identified data for any purpose, including sale, and de-identifies by its own \"reasonable judgment\" rather than HIPAA safe harbor or expert determination.",
+   "risk": "High"
+  },
+  {
+   "id": "S10",
+   "doc": "BAA",
+   "section": "7.1",
+   "cross_document": false,
+   "summary": "Vendor may use subcontractors without flowing down BAA obligations (no written subcontractor BAA required).",
+   "risk": "High"
+  },
+  {
+   "id": "S11",
+   "doc": "SEC",
+   "section": "C.12",
+   "cross_document": false,
+   "summary": "Encryption only \"where commercially reasonable\"; no encryption-at-rest requirement and TLS 1.0 still permitted.",
+   "risk": "High"
+  },
+  {
+   "id": "S12",
+   "doc": "SEC",
+   "section": "C.15",
+   "cross_document": false,
+   "summary": "Audit rights limited to once every three years, at Customer's cost, with 90 days' notice; no access to penetration test results.",
+   "risk": "Medium"
+  },
+  {
+   "id": "S13",
+   "doc": "SOW",
+   "section": "Appendix 1, SLA.3",
+   "cross_document": false,
+   "summary": "99.0% availability with \"emergency maintenance\" excluded but undefined; service credits capped at 5% of the monthly fee as the sole remedy.",
+   "risk": "Medium"
+  },
+  {
+   "id": "X01",
+   "doc": "AMD3",
+   "section": "4 and 7",
+   "cross_document": true,
+   "summary": "Amendment 3 overrides the BAA's breach notice (BAA 5.2: within 5 business days of discovery) with notice 60 days after Vendor completes its investigation, and section 7 puts Amendment 3 above the BAA.",
+   "risk": "High"
+  },
+  {
+   "id": "X02",
+   "doc": "SEC",
+   "section": "C.1 vs BAA 1.8 (MSA 1.2)",
+   "cross_document": true,
+   "summary": "\"Security Incident\" is defined narrowly in the Security Exhibit (successful access resulting in disclosure) but broadly in the BAA; MSA 1.2 makes the Security Exhibit's definitions govern.",
+   "risk": "High"
+  },
+  {
+   "id": "X03",
+   "doc": "AMD2",
+   "section": "3",
+   "cross_document": true,
+   "summary": "Amendment 2 lets Vendor keep Customer Data for 7 years after termination for analytics and product improvement, contradicting BAA 8.3 (return or destroy within 30 days).",
+   "risk": "High"
+  },
+  {
+   "id": "X04",
+   "doc": "SEC",
+   "section": "C.9 vs BAA 7.2",
+   "cross_document": true,
+   "summary": "Security Exhibit allows storage, processing and access from any country; BAA 7.2 requires PHI to stay in the United States.",
+   "risk": "High"
+  },
+  {
+   "id": "X05",
+   "doc": "AMD1",
+   "section": "2",
+   "cross_document": true,
+   "summary": "Amendment 1 cuts the cyber insurance in MSA 13.1 from $10 million to $2 million, which also hollows out the BAA's insurance backstop (BAA 9.1).",
+   "risk": "Medium"
+  }
+ ],
+ "pages": {
+  "MSA": 80,
+  "BAA": 35,
+  "SOW": 54,
+  "DATA": 40,
+  "SEC": 26,
+  "AMD1": 9,
+  "AMD2": 9,
+  "AMD3": 8
+ },
+ "total_pages": 261,
+ "docs": {
+  "MSA": "01_Master_Services_Agreement.pdf",
+  "BAA": "02_Business_Associate_Agreement.pdf",
+  "SOW": "03_Statement_of_Work_1.docx",
+  "DATA": "04_Data_Agreement.docx",
+  "SEC": "05_Exhibit_C_Security.pdf",
+  "AMD1": "06_Amendment_1.pdf",
+  "AMD2": "07_Amendment_2.pdf",
+  "AMD3": "08_Amendment_3.pdf"
+ },
+ "curveball": "Amendment 3 section 4 says \"notwithstanding anything ... in any ... business associate agreement\" and section 7 makes Amendment 3 control over the BAA; it changes BAA 5.2 from 5 business days after discovery to 60 days after Vendor finishes investigating."
+}

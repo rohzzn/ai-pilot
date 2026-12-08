@@ -1,0 +1,5 @@
+I couldn’t verify your next meeting: **no calendar, email, chat, or file-reading tools are available to me in this conversation.** The connection check shows Outlook Calendar, Teams, and SharePoint are disabled by your administrator. Outlook Email is reported as installed, but its reading tools aren’t exposed here, so I couldn’t inspect meeting invitations or recent threads.
+
+Paste or upload the **next meeting invitation**, including its description and attendee list, plus any linked agenda or recent discussion. I can then prepare a brief covering who’s invited versus confirmed, the stated agenda, decisions you may need to make, and a prioritized reading list. Without those sources, I can’t reliably name attendees or recommend specific emails, chats, or files.
+
+Which can you share first—the **meeting invite** or the **recent email thread**?

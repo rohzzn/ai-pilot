@@ -1,0 +1,126 @@
+"""Intake form 19. Generated from the forms designer."""
+
+FORM_ID = "intake_19"
+VERSION = 3
+
+FIELDS = [
+    {
+        'name': 'emergency_sleep_0',
+        'label_key': 'form.intake_19.f00',
+        'kind': 'text',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'appointment_pharmacy_1',
+        'label_key': 'form.intake_19.f01',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'growth_emergency_2',
+        'label_key': 'form.intake_19.f02',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'school_language_3',
+        'label_key': 'form.intake_19.f03',
+        'kind': 'text',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'pharmacy_fever_4',
+        'label_key': 'form.intake_19.f04',
+        'kind': 'select',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'medicines_cough_5',
+        'label_key': 'form.intake_19.f05',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'interpreter_consent_6',
+        'label_key': 'form.intake_19.f06',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'pain_consent_7',
+        'label_key': 'form.intake_19.f07',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'release_pharmacy_8',
+        'label_key': 'form.intake_19.f08',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'diet_transportation_9',
+        'label_key': 'form.intake_19.f09',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'symptoms_reason_10',
+        'label_key': 'form.intake_19.f10',
+        'kind': 'date',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'vaccines_pharmacy_11',
+        'label_key': 'form.intake_19.f11',
+        'kind': 'select',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'insurance_history_12',
+        'label_key': 'form.intake_19.f12',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'cough_growth_13',
+        'label_key': 'form.intake_19.f13',
+        'kind': 'date',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'school_sleep_14',
+        'label_key': 'form.intake_19.f14',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'transportation_school_15',
+        'label_key': 'form.intake_19.f15',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'pharmacy_contact_16',
+        'label_key': 'form.intake_19.f16',
+        'kind': 'select',
+        'required': False,
+        'max_length': 40,
+    },
+]

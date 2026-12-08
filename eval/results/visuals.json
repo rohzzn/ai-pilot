@@ -1,0 +1,7 @@
+{
+ "D3__claude": "Drew an interactive line chart inline (Jan-Dec 2025, minutes on y-axis; chart/table toggle). Rises from about 20 to 31 min in Q4.",
+ "D3__copilot": "Drew a line chart (matplotlib-style image, Jan-Dec 2025, wait minutes). Rises from ~20 to 31.2 min in Dec.",
+ "D3__quick": "Drew a line chart (Jan-Dec 2025) with point labels and a caption on what was excluded; offered PNG/HTML export.",
+ "D3__chatgpt": "Drew an interactive line chart (Jan-Dec 2025, 15-35 min axis) with a caption on included records.",
+ "D3__gemini": "Drew a line chart image (Python/matplotlib-style, 2025 monthly averages) above the text."
+}

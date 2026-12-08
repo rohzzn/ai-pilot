@@ -1,0 +1,133 @@
+"""Intake form 03. Generated from the forms designer."""
+
+FORM_ID = "intake_03"
+VERSION = 2
+
+FIELDS = [
+    {
+        'name': 'allergies_breathing_0',
+        'label_key': 'form.intake_03.f00',
+        'kind': 'text',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'pain_contact_1',
+        'label_key': 'form.intake_03.f01',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'contact_cough_2',
+        'label_key': 'form.intake_03.f02',
+        'kind': 'select',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'history_guardian_3',
+        'label_key': 'form.intake_03.f03',
+        'kind': 'select',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'consent_diet_4',
+        'label_key': 'form.intake_03.f04',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'insurance_growth_5',
+        'label_key': 'form.intake_03.f05',
+        'kind': 'select',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'insurance_language_6',
+        'label_key': 'form.intake_03.f06',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'growth_language_7',
+        'label_key': 'form.intake_03.f07',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'transportation_cough_8',
+        'label_key': 'form.intake_03.f08',
+        'kind': 'text',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'school_growth_9',
+        'label_key': 'form.intake_03.f09',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'referral_allergies_10',
+        'label_key': 'form.intake_03.f10',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'allergies_child_11',
+        'label_key': 'form.intake_03.f11',
+        'kind': 'text',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'appointment_growth_12',
+        'label_key': 'form.intake_03.f12',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'contact_child_13',
+        'label_key': 'form.intake_03.f13',
+        'kind': 'select',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'transportation_medicines_14',
+        'label_key': 'form.intake_03.f14',
+        'kind': 'date',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'contact_photo_15',
+        'label_key': 'form.intake_03.f15',
+        'kind': 'text',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'growth_symptoms_16',
+        'label_key': 'form.intake_03.f16',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'vaccines_guardian_17',
+        'label_key': 'form.intake_03.f17',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 1000,
+    },
+]

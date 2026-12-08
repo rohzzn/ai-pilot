@@ -1,0 +1,126 @@
+"""Intake form 17. Generated from the forms designer."""
+
+FORM_ID = "intake_17"
+VERSION = 3
+
+FIELDS = [
+    {
+        'name': 'pharmacy_reason_0',
+        'label_key': 'form.intake_17.f00',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'insurance_medicines_1',
+        'label_key': 'form.intake_17.f01',
+        'kind': 'select',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'cough_school_2',
+        'label_key': 'form.intake_17.f02',
+        'kind': 'text',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'appointment_consent_3',
+        'label_key': 'form.intake_17.f03',
+        'kind': 'select',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'allergies_growth_4',
+        'label_key': 'form.intake_17.f04',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'pharmacy_consent_5',
+        'label_key': 'form.intake_17.f05',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'cough_pharmacy_6',
+        'label_key': 'form.intake_17.f06',
+        'kind': 'select',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'interpreter_child_7',
+        'label_key': 'form.intake_17.f07',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'interpreter_vaccines_8',
+        'label_key': 'form.intake_17.f08',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'symptoms_sleep_9',
+        'label_key': 'form.intake_17.f09',
+        'kind': 'text',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'medicines_referral_10',
+        'label_key': 'form.intake_17.f10',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'allergies_medicines_11',
+        'label_key': 'form.intake_17.f11',
+        'kind': 'text',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'consent_history_12',
+        'label_key': 'form.intake_17.f12',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'pharmacy_school_13',
+        'label_key': 'form.intake_17.f13',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'referral_pharmacy_14',
+        'label_key': 'form.intake_17.f14',
+        'kind': 'date',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'reason_allergies_15',
+        'label_key': 'form.intake_17.f15',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'symptoms_photo_16',
+        'label_key': 'form.intake_17.f16',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 200,
+    },
+]

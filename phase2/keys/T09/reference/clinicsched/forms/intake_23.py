@@ -1,0 +1,126 @@
+"""Intake form 23. Generated from the forms designer."""
+
+FORM_ID = "intake_23"
+VERSION = 2
+
+FIELDS = [
+    {
+        'name': 'contact_symptoms_0',
+        'label_key': 'form.intake_23.f00',
+        'kind': 'select',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'history_guardian_1',
+        'label_key': 'form.intake_23.f01',
+        'kind': 'select',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'transportation_fever_2',
+        'label_key': 'form.intake_23.f02',
+        'kind': 'select',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'transportation_release_3',
+        'label_key': 'form.intake_23.f03',
+        'kind': 'date',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'interpreter_diet_4',
+        'label_key': 'form.intake_23.f04',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'language_guardian_5',
+        'label_key': 'form.intake_23.f05',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'emergency_school_6',
+        'label_key': 'form.intake_23.f06',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'cough_guardian_7',
+        'label_key': 'form.intake_23.f07',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'pharmacy_transportation_8',
+        'label_key': 'form.intake_23.f08',
+        'kind': 'select',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'cough_child_9',
+        'label_key': 'form.intake_23.f09',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'interpreter_breathing_10',
+        'label_key': 'form.intake_23.f10',
+        'kind': 'text',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'interpreter_cough_11',
+        'label_key': 'form.intake_23.f11',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'medicines_guardian_12',
+        'label_key': 'form.intake_23.f12',
+        'kind': 'text',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'breathing_allergies_13',
+        'label_key': 'form.intake_23.f13',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'pain_growth_14',
+        'label_key': 'form.intake_23.f14',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'photo_medicines_15',
+        'label_key': 'form.intake_23.f15',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'referral_insurance_16',
+        'label_key': 'form.intake_23.f16',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 1000,
+    },
+]

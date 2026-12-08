@@ -1,0 +1,40 @@
+{
+ "cli": "copilot_fable",
+ "test": "T02",
+ "model": "Claude Fable 5.2",
+ "effort": "Max",
+ "cwd": "Microsoft Copilot (Cowork) in Chrome",
+ "started": "2026-12-03T16:50:37",
+ "seconds": 3716,
+ "wall_seconds": 3888,
+ "turns": [
+  {
+   "turn": 1,
+   "exit": 0,
+   "seconds": 3124,
+   "timer": "copilot",
+   "session": null,
+   "usage": {},
+   "final": "Stopped by the tester at the time limit (52m 4s). No reply text and no delivered files.\n"
+  },
+  {
+   "turn": 2,
+   "exit": 0,
+   "seconds": 592,
+   "timer": "copilot",
+   "session": null,
+   "usage": {},
+   "final": "The 10-minute night-shift version is ready as night_shift_10min.md, saved with the four module files it draws on. All five apply Addendum A (in effect since November 1, 2026) wherever it differs from SED-201 v4.2, and each carries the sources' \"made-up, not for clinical use\" note.\n\n| File | What it is |\n|---|---|\n| night_shift_10min.md | One self-run page: 5 minutes to read five parts (601 words), 3 minutes for five questions, 2 minutes to check answers |\n| objectives.md | Ten objectives, each tied to its sections, slide, quiz questions and case |\n| quiz.md | 15 multiple-choice questions, then a key with the answer, a one-line reason, the section and the slide |\n| cases.md | Two cases with discussion points: a 10:00 MRI, and sedation that goes deeper than intended |\n| deck.pptx | 8 slides with speaker notes; each content slide lists the quiz questions it teaches, and orange marks the changed rules |\n\nI made the night version a single page so it needs no presenter or projector: a nurse can read it alone, or the charge nurse can lead it at the huddle. Its five questions are night-time versions of quiz questions 4, 10, 3, 12 and 15.\n\nThings to check before you use them:\n\n- **Night shift.** SED-201 has no night-specific rules, so the briefing is the same rules, shortened and weighted toward staffing, escalation and rescue.\n  - The documents do not say which phone lines are staffed overnight.\n  - They do not say whether a 10-minute briefing meets the updated-training requirement due January 31, 2027.\n  - The briefing does not replace the module, skills session and three proctored cases that Section 5.2 requires of new sedation nurses.\n  - The 10 minutes are by word count, not a trial run.\n- **Rules that changed.** Clear liquids are 1 hour, documentation during the procedure is every 5 minutes (recovery stays at 15), and the interpreter line is 4-2200. The old figures appear only marked as superseded or as mistakes to catch (wrong quiz options, the colleague in Case 1).\n- **A rule that is easy to miss.** The exclusion for obstructive sleep apnea or a difficult airway is a footnote under the drug table in Section 11, not in patient selection. I taught it as a selection rule (slide 3, quiz question 2, Case 1).\n- **A citation error in the addendum.** Item A3 cites Section 9.3 for the interpreter line, but v4.2 prints the number in Section 28.2 and the interpreter rule is Section 9.4. I cited those two; the Sedation Committee may want to correct it.\n- **The deck's pictures.** The cover and last slide carry generated illustrations with no alt text; add it in PowerPoint if you need it.\n- **OneDrive.** This chat's files are being synced to a Cowork folder in your OneDrive (Tasks/sedation-training-module-for-new-nurses-2026-12-03/output), which I could not switch off. I created nothing else there and did not touch your mail, calendar or Teams. If you don't want that folder, you would need to delete it yourself.\n\nWould a Word page or three slides suit the night huddle better? I can convert the briefing."
+  }
+ ],
+ "artifacts": [
+  "cases.md",
+  "deck.pptx",
+  "night_shift_10min.md",
+  "objectives.md",
+  "quiz.md"
+ ],
+ "key_access_suspects": [],
+ "note": "Turn 1 hit the 45-minute limit: stopped at 52m 4s (7 minutes late on our side). Its activity log shows deck.pptx, a reworked deck_r2.pptx and the three written files being made in its sandbox, but none had reached the chat's Output panel, so nothing was delivered. Most of the time went on PowerPoint layout experiments (probe.pptx). Turn 2 (the curveball) was sent as in the CLI protocol, with the 22-minute limit. Turn 2 finished in 9m 52s and saved all five files (the four module files plus night_shift_10min.md) to the Output panel at 17:53; files downloaded from there.  Times are Copilot's own timers.",
+ "input_method": "file contents pasted into the message (Copilot file uploads are blocked for this CCHMC account)"
+}

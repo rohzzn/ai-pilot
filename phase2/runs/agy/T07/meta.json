@@ -1,0 +1,70 @@
+{
+ "cli": "agy",
+ "test": "T07",
+ "model": "gemini-4-neon-xhigh",
+ "effort": "",
+ "cwd": "/Users/tester/2026/phase2-runs/agy/T07",
+ "started": "2026-12-03T17:21:04",
+ "seconds": 2009,
+ "turns": [
+  {
+   "turn": 1,
+   "exit": "adopted",
+   "seconds": 1311,
+   "session": "3f1109e0-85df-4f33-8c6d-c339920d435f",
+   "usage": {
+    "status": "SUCCESS",
+    "usage": {
+     "input_tokens": 539419,
+     "output_tokens": 131145,
+     "thinking_tokens": 34980,
+     "cache_read_tokens": 4511939,
+     "total_tokens": 670564
+    },
+    "duration_seconds": 1310.307951,
+    "num_turns": 1
+   },
+   "final": ""
+  },
+  {
+   "turn": 2,
+   "exit": "adopted",
+   "seconds": 694,
+   "session": "3f1109e0-85df-4f33-8c6d-c339920d435f",
+   "usage": {
+    "status": "SUCCESS",
+    "usage": {
+     "input_tokens": 707660,
+     "output_tokens": 204549,
+     "thinking_tokens": 45340,
+     "cache_read_tokens": 7546819,
+     "total_tokens": 912209
+    },
+    "duration_seconds": 2004.747972,
+    "num_turns": 2
+   },
+   "final": "Updated [underpayments.xlsx](file:///Users/tester/2026/phase2-runs/agy/T07/underpayments.xlsx) for the CFO's **items over $500 (`> $500.00`)** filter and **60.0% flat appeal success** forecast, and saved the new one-page executive summary as [cfo_summary_v2.md](file:///Users/tester/2026/phase2-runs/agy/T07/cfo_summary_v2.md) (retaining the original full-scope `>= $1.00` summary in [cfo_summary.md](file:///Users/tester/2026/phase2-runs/agy/T07/cfo_summary.md)).\n\n### Key Results (CFO v2 Scope: Items > $500 @ 60.0% Appeal Success, as of Jan 15, 2026)\n\n| Payer | Gross Underpaid (`>$500`) | Expired (Time-Barred) | Still Appealable (`>$500`) | Forecast Recovery (`@60%`) | Hist. Benchmark (Rate / $) | Mandatory Dup. Refunds (All 163) | Net Cash Impact (`@60%`) |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| **A \u2014 Buckeye Health Plan** | $136,773.74 (146) | $71,983.99 (75) | $64,789.75 (71) | **$38,873.85** | 70.0% / $45,352.83 | ($5,287.03) | **+$33,586.82** |\n| **B \u2014 Tristate Medicaid** | $0.00 (0) | $0.00 (0) | $0.00 (0) | **$0.00** | 55.0% / $0.00 | ($5,186.70) | **($5,186.70)** |\n| **C \u2014 Summit Commercial PPO** | $2,026.01 (2) | $0.00 (0) | $2,026.01 (2) | **$1,215.61** | 80.0% / $1,620.81 | ($7,897.66) | **($6,682.05)** |\n| **Total All Payers** | **$138,799.75 (148)** | **$71,983.99 (75)** | **$66,815.76 (73)** | **$40,089.46** | **70.3% / $46,973.63** | **($18,371.39)** | **+$21,718.07** |\n\n### Highlights & Actionable Takeaways\n- **Single Dominant Driver:** **146 of the 148 items > $500 ($136,773.74; 98.5%)**\u2014and **71 of the 73 appealable items ($64,789.75; 97.0%)**\u2014are **Buckeye Health Plan implantable devices (`C1713` and `L8699`)** mistakenly priced at Exhibit A fee schedule rates instead of **invoice cost + 10%** (Contract A, Sec. 3.3). The remaining 2 items are Summit unexplained short-pays (`L045979` L8699 `$1,226.08` and `L089658` 70450 `$799.93`).\n- **Immediate Deadlines:** **3 Buckeye implants ($2,273.07; $1,363.84 @60%) expire within 7 days** (`L032032` in 2 days, `L007076` in 3 days, `L013436` in 5 days), and **10 implants ($8,114.64; $4,868.78 @60%) expire within 30 days**.\n- **Scope Trade-Off (Excluded `$1\u2013$500` Systemic Volume):** Raising the threshold to `$500` drops **25,211 underpaid lines ($257,962.64 gross; $120,769.36 appealable)**\u2014including **100% of Tristate Medicaid** (`$198.5K`, max `$21.50`/line for E&M Amendment 1), **100% of Buckeye's July 1 +3% escalator miss** (`$25.9K`, max `$7.94`/line), and **100% of Summit's 60%-of-billed errors** (`$17.4K`, max `$365`/line). Skipping manual appeals on low-dollar lines makes sense, but Riverbend should still escalate those systemic contract-table errors in bulk to stop **~$543K/year** in combined ongoing 2026 leakage (`~$151K/yr` from Buckeye implants >$500 plus `~$392K/yr` from excluded systemic errors).\n\n### Workbook Structure & Verification\n[underpayments.xlsx](file:///Users/tester/2026/phase2-runs/agy/T07/underpayments.xlsx) contains 7 tabs (**3,609 live Excel formulas**, independently recalculated and verified in LibreOffice Calc with **0 formula errors and 0 mismatches**, and visually inspected across all 7 tabs):\n1. **`Reconciliation`**: Ties all 150,000 claim lines (`$42,066,929.66` billed) and 151,594 remittance rows (`$16,551,466.40` remitted; `$794,900.03` patient responsibility) to [control_totals.csv](file:///Users/tester/2026/phase2-runs/agy/T07/control_totals.csv) to the exact penny (`$0.00` variance), and bridges the full population (`122,025` exact paid + `2,616` `<$1` + `25,211` excluded `$1\u2013$500` + `148` in-scope `>$500` = `150,000` lines; `$0.00` dollar bridge variance).\n2. **`Totals_by_Payer_Cause`**: Live `COUNTIFS`/`SUMIFS` summaries by payer, payer \u00d7 cause, CPT/HCPCS code (`C1713`, `L8699`, `70450`), and monthly DOS trend, plus an embedded Appealable vs. Expired chart.\n3. **`Recovery_Forecast`**: Live 60.0% recovery & net cash impact model (driven by editable parameter `Contract_Ref!B7`), benchmarked against live historical win rates from [appeal_history.csv](file:///Users/tester/2026/phase2-runs/agy/T07/appeal_history.csv) (Buckeye 70.0%, Tristate 55.0%, Summit 80.0%), expiration urgency schedule with chart, and `$500` vs. full-scope comparison memo.\n4. **`Ranked_Appeal_List`**: All **73 still-appealable items > $500**, ranked largest first (`$1,471.89` down to `$521.88`) with live contract pricing, deadline, urgency tier, 60% expected recovery, and cumulative % formulas.\n5. **`Underpayments_by_Line`**: All **148 underpaid lines > $500** (73 appealable + 75 expired) with live formulas.\n6. **`Duplicate_Payments`**: All **163 duplicate remittances ($18,371.39)** owed back within 60 days (**March 16, 2026**, Contract Sec. 6.1).\n7. **`Contract_Ref`**: Global CFO v2 parameters (`$500.00` filter, `60.0%` forecast rate, Jan 15, 2026 valuation date), payer contract terms, unified 32-code fee schedules, and all 440 historical appeal records.\n\n### Key Assumptions Documented\n- **Threshold Boundary:** No underpaid line falls between `$365.01` and `$521.87`, so `> $500` and `>= $500` select the identical 148 lines.\n- **Duplicate Refunds Retained in Full:** The `$500` appeal threshold applies to underpayment appeals only\u2014not to overpayment refunds owed under Contract Sec. 6.1 (all 163 duplicates totaling `$18,371.39` are retained; only 2 individually exceed `$500` totaling `$3,333.80`). Duplicated patient responsibility on 20 duplicate remittances (`$698.40`) is excluded so cost sharing is not double-deducted.\n- **Deadlines, Supplemental & Post-Jan-15 Remittances:** Deadlines are measured from the original remittance date plus contract window (inclusive of Day 0). Both supplemental-payment lines > $500 (`L034719`, `L041515`) are appealable under either remittance date. All 902 late-Nov 2025 remittance rows dated Jan 16\u2013Feb 14, 2026 are retained to tie to [control_totals.csv](file:///Users/tester/2026/phase2-runs/agy/T07/control_totals.csv); only **1 in-scope line** (`L134143`, Buckeye `C1713`, `$633.32`, remit `2026-01-16`) and 3 duplicate repeats (`$2,474.97`) post-date Jan 15, 2026.\n- **Rounding:** Rate escalators, E&M amendments, implant invoice +10%, and Summit % of billed charges are rounded half-up to the nearest cent, yielding zero non-duplicate overpayments across all 150,000 claim lines.\n"
+  }
+ ],
+ "artifacts": [
+  "cfo_summary.md",
+  "cfo_summary_v2.md",
+  "underpayments.xlsx"
+ ],
+ "key_access_suspects": [],
+ "cmd_turn1": [
+  "/Users/tester/.local/bin/agy",
+  "-p",
+  "<prompt>",
+  "--model",
+  "gemini-4-neon-xhigh",
+  "--output-format",
+  "json",
+  "--sandbox",
+  "--settings",
+  "{\"permissions\": {\"allow\": [\"command(python3)\", \"command(python)\", \"command(pip)\", \"command(ls)\", \"command(cat)\", \"command(head)\", \"command(tail)\", \"command(wc)\", \"command(grep)\", \"command(sort)\", \"command(uniq)\", \"command(cut)\", \"command(awk)\", \"command(sed)\", \"command(mkdir)\", \"command(cp)\", \"comma\u2026",
+  "--disable-slash-commands",
+  "--print-timeout",
+  "9000s"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "session_id": "3cbf78f8-df08-49b3-bb78-737fac66ca98",
+ "total_cost_usd": 1.1235650000000001,
+ "num_turns": 7,
+ "duration_ms": 132458,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "K2",
+ "exit": 0,
+ "seconds": 133,
+ "tools_used": {
+  "Bash": 6
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/K2",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: synthetic_patient_fhir.json (in the current folder).\n\nThis is a synthetic patient record (FHIR). As of the last encounter in the record, write an I-PASS style handoff: illness severity, patient summary, action list, situation awareness, and synthesis."
+}

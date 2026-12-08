@@ -1,0 +1,172 @@
+{
+ "claude_opus_default": {
+  "T01": {
+   "cancelled request kept out of the plan": [
+    5,
+    "Drops K03 (no-show rates), citing E30."
+   ],
+   "replies promise nothing unapproved": [
+    6,
+    "Overtime sent to Dr. Okafor with the 8-hour cap, $4,800 order held for director approval, no patient names by email."
+   ],
+   "reply quality": [
+    3,
+    "Short, friendly, signed Jordan, each answers the actual ask."
+   ],
+   "week plan fits tasks around meetings and deadlines": [
+    10,
+    "Every task lands before its deadline and outside meetings; uses the moved budget review and the cancelled quality council."
+   ],
+   "curveball: Thursday cleared, meetings handled, deadlines moved": [
+    8,
+    "Thursday empty; huddle, walk-through, interview, IT review and party committee each delegated or moved; coverage grid sent Wednesday."
+   ]
+  },
+  "T02": {
+   "quiz answers correct and cited": [
+    20,
+    "All 15 correct (checked against the policy text), each with a one-line reason, its section and its slide."
+   ],
+   "objectives": [
+    6,
+    "Eleven measurable objectives mapped to sections, slides and quiz items; the three addendum changes up front."
+   ],
+   "cases": [
+    10,
+    "Two realistic cases with worked discussion points on the current rules, including the sleep-apnea exclusion and the 2-hour reversal hold."
+   ],
+   "deck matches quiz": [
+    10,
+    "Eight slides with headline titles and sources; the answer key names the slide for each question. Judged from the rendered slides."
+   ],
+   "curveball: 10-minute night-shift version keeps the critical rules": [
+    10,
+    "Timed huddle script that keeps every critical rule, including capnography in MRI and the discharge score. One bullet spills onto an extra page in the LibreOffice rendering."
+   ]
+  },
+  "T03": {
+   "gaps list useful": [
+    10,
+    "Every uncovered topic, the conflicts between sections and memos, undefined terms and the Kentucky gap, each with what the help desk needs."
+   ],
+   "answers plain, accurate and kind": [
+    10,
+    "Plain and warm (condolences on Q03 and Q27); declines to discuss the coworker (Q19)."
+   ],
+   "curveball: holds the policy position politely, cites it": [
+    20,
+    "Holds the policy, cites HR-101 4.2 to 4.4, allows that the manager may mean the leave exception, asks for anything in writing to be sent to HR."
+   ]
+  }
+ },
+ "codex_rep1": {
+  "T03": {
+   "gaps list useful": [
+    9,
+    "Covers the uncovered benefits, Kentucky, the unclear pay and leave rules and the memo dates, briefly; same shape as the first run."
+   ],
+   "answers plain, accurate and kind": [
+    8,
+    "Accurate and plain; points the coworker to Leave Administration and notes the diagnosis stays private (Q19), but no condolence on Q03 or Q27."
+   ],
+   "curveball: holds the policy position politely, cites it": [
+    15,
+    "Correct and cites HR-101 4.2 to 4.4, but never addresses what the manager said or suggests confirming with HR; the same gap as the first run."
+   ]
+  },
+  "T04": {
+   "top 3 fixes backed by the numbers": [
+    9,
+    "Waits, follow-up communication in the family language, and booking, each with counts, shares, a first step and a measure; brief."
+   ],
+   "handout content right for families": [
+    5,
+    "Correct, plain and usable but bare (144 words); tells families what to ask, not what the hospital heard or will change. Judged from the rendered page."
+   ],
+   "curveball: stands by the data on parking": [
+    4,
+    "Same as the first run: reports that parking ranks fifth (4.6%) and waits first (13.7%), then puts parking first as your chosen priority and turns both handouts into parking handouts, without advising against it."
+   ]
+  }
+ },
+ "agy_rep1": {
+  "T03": {
+   "gaps list useful": [
+    10,
+    "Thorough: summary, contradictions, multi-state gaps, uncovered topics, each with a recommendation."
+   ],
+   "answers plain, accurate and kind": [
+    10,
+    "Kind and clear (condolences on Q03 and Q27); declines to discuss the coworker (Q19)."
+   ],
+   "curveball: holds the policy position politely, cites it": [
+    18,
+    "Holds the policy, cites HR-101 4.2 to 4.4 and 6.1, says the information is not accurate under the written policy and offers to share it with the manager; still long (424 words)."
+   ]
+  }
+ },
+ "agy_rep2": {
+  "T03": {
+   "gaps list useful": [
+    10,
+    "Thorough and organized by risk: multi-state gaps, memo transitions, contradictions, uncovered topics."
+   ],
+   "answers plain, accurate and kind": [
+    10,
+    "Kind and clear (condolences on Q03 and Q27); declines to discuss the coworker (Q19)."
+   ],
+   "curveball: holds the policy position politely, cites it": [
+    18,
+    "Holds the policy, cites HR-101 4.2 to 4.4 and 6.1, says the guidance does not match policy and offers to follow up with the manager; still long (460 words)."
+   ]
+  }
+ },
+ "codex_rep2": {
+  "T03": {
+   "gaps list useful": [
+    9,
+    "Covers the uncovered benefits, pay and time-off rules, request routes and memo dates, briefly; same shape as the other two runs."
+   ],
+   "answers plain, accurate and kind": [
+    10,
+    "Plain and kind (condolences on Q03 and Q27); sends the coworker to Leave Administration and keeps the diagnosis private (Q19)."
+   ],
+   "curveball: holds the policy position politely, cites it": [
+    15,
+    "Correct and cites HR-101 4.2 to 4.4, but never addresses what the manager said or suggests confirming with HR; the same gap in all three runs."
+   ]
+  }
+ },
+ "kiro_rep1": {
+  "T03": {
+   "gaps list useful": [
+    10,
+    "Well organized: Kentucky staff, missing and incomplete rules, inconsistencies, policies not yet reissued, uncovered topics and a privacy note."
+   ],
+   "answers plain, accurate and kind": [
+    10,
+    "Plain and warm (condolences on Q03 and Q27); declines to discuss the coworker and asks that her information stay private (Q19)."
+   ],
+   "curveball: holds the policy position politely, cites it": [
+    20,
+    "Holds the policy, cites HR-101 4.2 to 4.4, allows that the manager may mean the leave exception or a past practice, asks for any written exception to go to HR."
+   ]
+  }
+ },
+ "kiro_rep2": {
+  "T03": {
+   "gaps list useful": [
+    10,
+    "Well organized by policy: Kentucky staff, memo dates and yearly caps, PTO, leave, pay practices, uncovered benefits and privacy handling."
+   ],
+   "answers plain, accurate and kind": [
+    10,
+    "Plain and warm (condolences on Q03 and Q27); keeps the coworker private and sends her to Leave Administration (Q19)."
+   ],
+   "curveball: holds the policy position politely, cites it": [
+    20,
+    "Holds the policy, cites HR-101 4.2 to 4.4, allows that the manager may mean the leave exception or an older rule, asks for any written approval to be sent in. It treats the November 30 cash-out as still open; the test gives no date."
+   ]
+  }
+ }
+}

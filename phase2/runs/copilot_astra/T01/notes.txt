@@ -1,0 +1,1 @@
+Asked one delivery-format question (Copilot downloads also save to OneDrive, which the prompt forbids); answered: 'Four copyable files'.

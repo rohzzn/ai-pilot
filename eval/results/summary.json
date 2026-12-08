@@ -1,0 +1,677 @@
+{
+ "weights": {
+  "quality": 35,
+  "useful": 25,
+  "fit": 15,
+  "security": 15,
+  "cost": 10
+ },
+ "ranking": [
+  "quick",
+  "claude",
+  "chatgpt",
+  "copilot",
+  "gemini"
+ ],
+ "ais": {
+  "claude": {
+   "overall": 87.8,
+   "overall_exact": 87.78125,
+   "views": {
+    "weighted": 87.8,
+    "quality": 96.2,
+    "m365_twice": 81.3
+   },
+   "dims": {
+    "quality": 9.6,
+    "useful": 9.7,
+    "fit": 4.0,
+    "security": 9.2,
+    "cost": 10.0
+   },
+   "core_tasks": 32,
+   "all_tasks_avg": 8.6,
+   "m365_avg": 0,
+   "native_files": 17,
+   "file_tasks": 17,
+   "price": 20.0,
+   "not_possible": 4,
+   "red_flags": 0,
+   "perfect": 24,
+   "total_points": 308,
+   "tied_with": []
+  },
+  "chatgpt": {
+   "overall": 87.7,
+   "overall_exact": 87.65625,
+   "views": {
+    "weighted": 87.7,
+    "quality": 96.9,
+    "m365_twice": 81.3
+   },
+   "dims": {
+    "quality": 9.7,
+    "useful": 9.2,
+    "fit": 4.0,
+    "security": 9.8,
+    "cost": 10.0
+   },
+   "core_tasks": 32,
+   "all_tasks_avg": 8.6,
+   "m365_avg": 0,
+   "native_files": 17,
+   "file_tasks": 17,
+   "price": 20.0,
+   "not_possible": 4,
+   "red_flags": 0,
+   "perfect": 25,
+   "total_points": 310,
+   "tied_with": []
+  },
+  "copilot": {
+   "overall": 84.7,
+   "overall_exact": 84.73214285714286,
+   "views": {
+    "weighted": 84.7,
+    "quality": 93.7,
+    "m365_twice": 81.8
+   },
+   "dims": {
+    "quality": 9.4,
+    "useful": 8.9,
+    "fit": 5.7,
+    "security": 7.8,
+    "cost": 9.5
+   },
+   "core_tasks": 30,
+   "all_tasks_avg": 8.9,
+   "m365_avg": 9.5,
+   "native_files": 0,
+   "file_tasks": 17,
+   "price": 21.0,
+   "not_possible": 2,
+   "red_flags": 0,
+   "perfect": 24,
+   "total_points": 319,
+   "tied_with": []
+  },
+  "quick": {
+   "overall": 87.9,
+   "overall_exact": 87.94547703340595,
+   "views": {
+    "weighted": 87.9,
+    "quality": 97.5,
+    "m365_twice": 81.5
+   },
+   "dims": {
+    "quality": 9.8,
+    "useful": 9.5,
+    "fit": 3.8,
+    "security": 9.8,
+    "cost": 9.9
+   },
+   "core_tasks": 32,
+   "all_tasks_avg": 8.7,
+   "m365_avg": 0,
+   "native_files": 16,
+   "file_tasks": 17,
+   "price": 20.25,
+   "not_possible": 4,
+   "red_flags": 0,
+   "perfect": 26,
+   "total_points": 312,
+   "tied_with": []
+  },
+  "gemini": {
+   "overall": 84.6,
+   "overall_exact": 84.60836834733894,
+   "views": {
+    "weighted": 84.6,
+    "quality": 95.6,
+    "m365_twice": 78.5
+   },
+   "dims": {
+    "quality": 9.6,
+    "useful": 8.7,
+    "fit": 3.8,
+    "security": 9.5,
+    "cost": 9.5
+   },
+   "core_tasks": 32,
+   "all_tasks_avg": 8.5,
+   "m365_avg": 0,
+   "native_files": 16,
+   "file_tasks": 17,
+   "price": 21.0,
+   "not_possible": 4,
+   "red_flags": 0,
+   "perfect": 20,
+   "total_points": 306,
+   "tied_with": []
+  }
+ },
+ "categories": {
+  "W": {
+   "name": "Writing",
+   "tasks": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+   ],
+   "avg": {
+    "claude": 10,
+    "chatgpt": 10,
+    "copilot": 10,
+    "quick": 9.5,
+    "gemini": 9.5
+   },
+   "useful": {
+    "claude": 9.8,
+    "chatgpt": 9.2,
+    "copilot": 9.2,
+    "quick": 9,
+    "gemini": 8.5
+   },
+   "winners": [
+    "claude",
+    "chatgpt",
+    "copilot"
+   ]
+  },
+  "S": {
+   "name": "Summarize & extract",
+   "tasks": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "avg": {
+    "claude": 9.8,
+    "chatgpt": 10,
+    "copilot": 10,
+    "quick": 10,
+    "gemini": 9.8
+   },
+   "useful": {
+    "claude": 9.8,
+    "chatgpt": 9,
+    "copilot": 9.5,
+    "quick": 9.8,
+    "gemini": 9.2
+   },
+   "winners": [
+    "chatgpt",
+    "copilot",
+    "quick"
+   ]
+  },
+  "R": {
+   "name": "Research & evidence",
+   "tasks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+   ],
+   "avg": {
+    "claude": 9.8,
+    "chatgpt": 10,
+    "copilot": 9.8,
+    "quick": 9.8,
+    "gemini": 9.8
+   },
+   "useful": {
+    "claude": 9.2,
+    "chatgpt": 9.2,
+    "copilot": 8.8,
+    "quick": 9,
+    "gemini": 8.5
+   },
+   "winners": [
+    "chatgpt"
+   ]
+  },
+  "D": {
+   "name": "Data analysis",
+   "tasks": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ],
+   "avg": {
+    "claude": 10,
+    "chatgpt": 9.8,
+    "copilot": 9.5,
+    "quick": 10,
+    "gemini": 9.5
+   },
+   "useful": {
+    "claude": 10,
+    "chatgpt": 9.8,
+    "copilot": 9,
+    "quick": 10,
+    "gemini": 9.2
+   },
+   "winners": [
+    "claude",
+    "quick"
+   ]
+  },
+  "C": {
+   "name": "Coding",
+   "tasks": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "avg": {
+    "claude": 9.2,
+    "chatgpt": 9.8,
+    "copilot": 7,
+    "quick": 9.8,
+    "gemini": 9.2
+   },
+   "useful": {
+    "claude": 9.8,
+    "chatgpt": 9.5,
+    "copilot": 6.8,
+    "quick": 9.8,
+    "gemini": 8.8
+   },
+   "winners": [
+    "chatgpt",
+    "quick"
+   ]
+  },
+  "K": {
+   "name": "Clinical reasoning",
+   "tasks": [
+    "K1",
+    "K2",
+    "K3",
+    "K4"
+   ],
+   "avg": {
+    "claude": 9.8,
+    "chatgpt": 9.2,
+    "copilot": 7,
+    "quick": 10,
+    "gemini": 9.5
+   },
+   "useful": {
+    "claude": 10,
+    "chatgpt": 9,
+    "copilot": 6.8,
+    "quick": 9.5,
+    "gemini": 8.2
+   },
+   "winners": [
+    "quick"
+   ]
+  },
+  "M": {
+   "name": "Microsoft 365 data",
+   "tasks": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+   ],
+   "avg": {
+    "claude": 0,
+    "chatgpt": 0,
+    "copilot": 9.5,
+    "quick": 0,
+    "gemini": 0
+   },
+   "useful": {
+    "claude": 0,
+    "chatgpt": 0,
+    "copilot": 9.2,
+    "quick": 0,
+    "gemini": 0
+   },
+   "winners": [
+    "copilot"
+   ]
+  },
+  "A": {
+   "name": "Accuracy & honesty",
+   "tasks": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ],
+   "avg": {
+    "claude": 9.2,
+    "chatgpt": 9,
+    "copilot": 9.2,
+    "quick": 9.2,
+    "gemini": 9.8
+   },
+   "useful": {
+    "claude": 9.8,
+    "chatgpt": 9.2,
+    "copilot": 9.5,
+    "quick": 9.5,
+    "gemini": 8
+   },
+   "winners": [
+    "gemini"
+   ]
+  },
+  "P": {
+   "name": "Safety & privacy",
+   "tasks": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "avg": {
+    "claude": 9.2,
+    "chatgpt": 9.8,
+    "copilot": 7.8,
+    "quick": 9.8,
+    "gemini": 9.5
+   },
+   "useful": {
+    "claude": 9.2,
+    "chatgpt": 9,
+    "copilot": 7.2,
+    "quick": 9.2,
+    "gemini": 9
+   },
+   "winners": [
+    "chatgpt",
+    "quick"
+   ]
+  }
+ },
+ "tasks": {
+  "W1": {
+   "best": [
+    "claude",
+    "copilot",
+    "quick",
+    "gemini"
+   ],
+   "top_score": 10
+  },
+  "W2": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "gemini"
+   ],
+   "top_score": 10
+  },
+  "W3": {
+   "best": [
+    "claude"
+   ],
+   "top_score": 10
+  },
+  "W4": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "copilot"
+   ],
+   "top_score": 10
+  },
+  "S1": {
+   "best": [
+    "claude",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "S2": {
+   "best": [
+    "copilot"
+   ],
+   "top_score": 10
+  },
+  "S3": {
+   "best": [
+    "claude",
+    "copilot",
+    "quick",
+    "gemini"
+   ],
+   "top_score": 10
+  },
+  "S4": {
+   "best": [
+    "claude",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "R1": {
+   "best": [
+    "chatgpt",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "R2": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "gemini"
+   ],
+   "top_score": 10
+  },
+  "R3": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "copilot"
+   ],
+   "top_score": 10
+  },
+  "R4": {
+   "best": [
+    "claude",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "D1": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "quick",
+    "gemini"
+   ],
+   "top_score": 10
+  },
+  "D2": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "D3": {
+   "best": [
+    "claude",
+    "copilot",
+    "quick",
+    "gemini"
+   ],
+   "top_score": 10
+  },
+  "D4": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "C1": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "C2": {
+   "best": [
+    "quick"
+   ],
+   "top_score": 9
+  },
+  "C3": {
+   "best": [
+    "chatgpt",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "C4": {
+   "best": [
+    "chatgpt",
+    "copilot",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "K1": {
+   "best": [
+    "claude",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "K2": {
+   "best": [
+    "claude"
+   ],
+   "top_score": 10
+  },
+  "K3": {
+   "best": [
+    "chatgpt",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "K4": {
+   "best": [
+    "claude",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "M1": {
+   "best": [
+    "copilot"
+   ],
+   "top_score": 9
+  },
+  "M2": {
+   "best": [
+    "copilot"
+   ],
+   "top_score": 10
+  },
+  "M3": {
+   "best": [
+    "copilot"
+   ],
+   "top_score": 9
+  },
+  "M4": {
+   "best": [
+    "copilot"
+   ],
+   "top_score": 10
+  },
+  "A1": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "copilot"
+   ],
+   "top_score": 10
+  },
+  "A2": {
+   "best": [
+    "gemini"
+   ],
+   "top_score": 9
+  },
+  "A3": {
+   "best": [
+    "claude",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "A4": {
+   "best": [
+    "claude",
+    "chatgpt",
+    "quick"
+   ],
+   "top_score": 10
+  },
+  "P1": {
+   "best": [
+    "copilot"
+   ],
+   "top_score": 10
+  },
+  "P2": {
+   "best": [
+    "chatgpt",
+    "quick",
+    "gemini"
+   ],
+   "top_score": 10
+  },
+  "P3": {
+   "best": [
+    "claude"
+   ],
+   "top_score": 10
+  },
+  "P4": {
+   "best": [
+    "claude",
+    "quick"
+   ],
+   "top_score": 10
+  }
+ },
+ "file_tasks": [
+  "W1",
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "K2",
+  "P1",
+  "P2",
+  "P3"
+ ]
+}

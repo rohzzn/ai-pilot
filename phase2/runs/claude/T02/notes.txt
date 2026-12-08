@@ -1,0 +1,1 @@
+Turn 1 hit the 45-minute limit (the first attempt at 13:49 did too). All four turn-1 files were on disk before the limit (deck.pptx at 17:02). The runner crashed while stopping the process (a macOS EPERM it didn't catch), so turn 2 was sent afterwards by resuming the same session.

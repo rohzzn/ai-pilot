@@ -1,0 +1,2416 @@
+{
+ "slug": "quick",
+ "logo": "aws.png",
+ "tint": "#FDF0DF",
+ "name": "AWS Quick",
+ "vendor": "Amazon Web Services · formerly Amazon Quick Suite",
+ "tagline": "AWS's AI workspace: an assistant, deep research, dashboards and automation.",
+ "hipaa_short": "HIPAA eligible",
+ "what": "AWS Quick (renamed from Amazon Quick in November 2026) combines a personal assistant with its own knowledge graph, Spaces, Quick Research, Quick Sight dashboards, Quick Flows and Quick Automate. It runs on desktop, in browsers and inside Microsoft 365, Slack and Teams. Individuals can sign up without an AWS account. Organizations buy Essentials, Professional or Enterprise through an AWS account, metered in agent hours.",
+ "works_on": [
+  {
+   "label": "Web",
+   "logo": null
+  },
+  {
+   "label": "macOS and iOS",
+   "logo": "apple.svg"
+  },
+  {
+   "label": "Windows",
+   "logo": "windows.png"
+  },
+  {
+   "label": "Android",
+   "logo": "android.svg"
+  },
+  {
+   "label": "Chrome",
+   "logo": "googlechrome.svg"
+  },
+  {
+   "label": "Edge",
+   "logo": "edge.png"
+  },
+  {
+   "label": "Firefox",
+   "logo": "firefox.svg"
+  },
+  {
+   "label": "Outlook",
+   "logo": "outlook.png"
+  },
+  {
+   "label": "Word",
+   "logo": "word.png"
+  },
+  {
+   "label": "Excel",
+   "logo": "excel.png"
+  },
+  {
+   "label": "PowerPoint",
+   "logo": "powerpoint.png"
+  },
+  {
+   "label": "Teams",
+   "logo": "teams.png"
+  },
+  {
+   "label": "Slack",
+   "logo": "slack.png"
+  }
+ ],
+ "highlights": [
+  "Quick Research: cited reports from company, web and third-party data",
+  "Quick Sight dashboards and plain-English data questions",
+  "Quick Flows and Quick Automate for simple and complex workflows",
+  "Always-on cloud agents and a daily briefing feed",
+  "Spaces, shared knowledge bases and local folder spaces",
+  "Word, Excel, PowerPoint and PDF deliverables from chat",
+  "Extensions for browsers, Microsoft 365, Slack and Teams",
+  "No training on customer data, on any plan"
+ ],
+ "plans": [
+  {
+   "name": "Free",
+   "price": "$0",
+   "unit": "",
+   "note": "One person",
+   "desc": "Chat, Spaces, custom agents, Research, Flows and apps, with 1 GB of index storage."
+  },
+  {
+   "name": "Plus",
+   "price": "$25",
+   "unit": "user / month",
+   "note": "$20 billed yearly · up to 300 people",
+   "desc": "Shared Spaces, browser and Microsoft 365 extensions, and 10 GB pooled index storage."
+  },
+  {
+   "name": "Max",
+   "price": "$125",
+   "unit": "user / month",
+   "note": "$100 billed yearly",
+   "desc": "5× Plus usage and index storage."
+  },
+  {
+   "name": "Essentials",
+   "price": "$3",
+   "unit": "user / month + $250",
+   "note": "Organization plan · 1 agent hour per user (3 until Jan 31, 2027)",
+   "desc": "Chat, agents, Research, Flows, SSO, role-based access and Quick Sight viewing."
+  },
+  {
+   "name": "Professional",
+   "price": "$20",
+   "unit": "user / month + $250",
+   "note": "8 agent hours and 25 GB per user",
+   "desc": "Adds IAM Identity Center billing and AWS data sources."
+  },
+  {
+   "name": "Enterprise",
+   "price": "$40",
+   "unit": "user / month + $250",
+   "note": "18 agent hours and 50 GB per user",
+   "desc": "Adds Quick Automate, Quick Sight authoring and certified assets."
+  },
+  {
+   "name": "Extra usage",
+   "price": "$3",
+   "unit": "agent hour",
+   "note": "",
+   "desc": "Index storage is $5 per GB-month above your allowance. Quick Sight add-ons cost extra."
+  },
+  {
+   "name": "Free trial",
+   "price": "30 days",
+   "unit": "",
+   "note": "",
+   "desc": "Plus with up to 10 teammates, or Enterprise for up to 25 users with fees waived."
+  }
+ ],
+ "hipaa": {
+  "status": "HIPAA eligible",
+  "text": "AWS lists AWS Quick as HIPAA eligible, alongside FedRAMP, SOC 2 and ISO 27001. Covered use needs your organization's AWS Business Associate Addendum and an organization plan on your AWS account. Check AWS's current HIPAA-eligible services list before putting patient data in Quick."
+ },
+ "good_to_know": [
+  "Organization plans need an AWS account and carry a $250 monthly fee per account.",
+  "Agent hours meter chat, research, flows, automation and custom agents; extra hours cost $3 each.",
+  "Quick Automate and Quick Sight authoring are Enterprise-only.",
+  "AWS doesn't say which models power each feature, and you can't pick one.",
+  "Works with Microsoft Purview DLP; region selection comes with Professional and Enterprise.",
+  "Most re:Invent 2026 additions, such as Quick Docs, proactive follow-ups, voice mode, the Kiro handoff and the industry catalog, are previews, and some need an admin to request access."
+ ],
+ "models": [
+  {
+   "name": "Anthropic Claude on Bedrock",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    },
+    {
+     "src": "claude.png",
+     "alt": "Claude"
+    }
+   ],
+   "desc": "Claude models (including the Opus and Sonnet 5.5 generation) run in your AWS account under AWS terms.",
+   "fields": [
+    [
+     "Type",
+     "Flagship"
+    ],
+    [
+     "Released",
+     "Sep 2026"
+    ],
+    [
+     "Context window",
+     "Up to 1M tokens"
+    ],
+    [
+     "Max output",
+     "Up to 128K"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, PDFs → Text"
+    ],
+    [
+     "Where you can use it",
+     "Amazon Bedrock"
+    ],
+    [
+     "Price",
+     "Bedrock pricing"
+    ]
+   ],
+   "best_for": "Regulated workloads on AWS"
+  },
+  {
+   "name": "OpenAI GPT-5.6 on Bedrock",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "desc": "OpenAI GPT-5.6 models offered through Amazon Bedrock since Jul 2026.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Jul 2026"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "Amazon Bedrock"
+    ],
+    [
+     "Price",
+     "Bedrock pricing"
+    ]
+   ],
+   "best_for": "Teams standardizing on Bedrock"
+  },
+  {
+   "name": "Amazon Nova 2 family",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Amazon's own models on Bedrock: Nova 2 Lite and Pro for reasoning, Sonic for speech, Omni for multimodal.",
+   "fields": [
+    [
+     "Type",
+     "Balanced"
+    ],
+    [
+     "Released",
+     "Dec 2025"
+    ],
+    [
+     "Context window",
+     "Up to 1M tokens"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images, video, audio → Text, speech"
+    ],
+    [
+     "Where you can use it",
+     "Amazon Bedrock"
+    ],
+    [
+     "Price",
+     "Bedrock pricing"
+    ]
+   ],
+   "best_for": "Building your own AWS AI apps"
+  },
+  {
+   "name": "Amazon Nova Act",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "Model and SDK for agents that reliably operate web browsers.",
+   "fields": [
+    [
+     "Type",
+     "Agentic/computer use"
+    ],
+    [
+     "Released",
+     "Dec 2025"
+    ],
+    [
+     "Context window",
+     "—"
+    ],
+    [
+     "Max output",
+     "—"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, screens → Browser actions"
+    ],
+    [
+     "Where you can use it",
+     "Amazon Bedrock"
+    ],
+    [
+     "Price",
+     "Bedrock pricing"
+    ]
+   ],
+   "best_for": "Browser automation agents"
+  },
+  {
+   "name": "Amazon Ergo",
+   "api": "amazon.ergo-1.0",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "desc": "Amazon's open-weights reasoning model for coding and agent work, released December 1, 2026. It runs at more than 400 tokens per second on Bedrock. AWS hasn't said whether Quick uses it.",
+   "fields": [
+    [
+     "Type",
+     "Open-weight"
+    ],
+    [
+     "Released",
+     "Dec 2026"
+    ],
+    [
+     "Context window",
+     "1M tokens"
+    ],
+    [
+     "Max output",
+     "128K tokens"
+    ],
+    [
+     "Takes in → gives back",
+     "Text → Text"
+    ],
+    [
+     "Where you can use it",
+     "Amazon Bedrock, Kiro and AgentCore; weights on Hugging Face"
+    ],
+    [
+     "Price",
+     "$1 in / $3 out per 1M tokens ($0.03 cached input)"
+    ],
+    [
+     "Intelligence Index",
+     "38 (Artificial Analysis, Dec 2, 2026)"
+    ]
+   ],
+   "best_for": "Fast, low-cost coding and agent tasks",
+   "added": "2026-12-02"
+  },
+  {
+   "name": "Open models on Bedrock",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [
+    {
+     "src": "meta.svg",
+     "alt": "Meta"
+    },
+    {
+     "src": "mistralai.svg",
+     "alt": "Mistral AI"
+    },
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    }
+   ],
+   "desc": "Meta Llama, Mistral, DeepSeek, Qwen, OpenAI gpt-oss and others as managed endpoints.",
+   "fields": [
+    [
+     "Type",
+     "Open-weight"
+    ],
+    [
+     "Released",
+     "Aug 2025"
+    ],
+    [
+     "Context window",
+     "Varies"
+    ],
+    [
+     "Max output",
+     "Varies"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, images → Text"
+    ],
+    [
+     "Where you can use it",
+     "Amazon Bedrock"
+    ],
+    [
+     "Price",
+     "Bedrock pricing"
+    ]
+   ],
+   "best_for": "Cost control and open models"
+  },
+  {
+   "name": "AWS-managed model mix",
+   "api": "",
+   "status": "Current",
+   "faded": false,
+   "logos": [],
+   "desc": "AWS Quick picks foundation models from Amazon Bedrock behind the scenes; AWS doesn't publish which model powers each feature, and users can't pick one.",
+   "fields": [
+    [
+     "Type",
+     "Other"
+    ],
+    [
+     "Released",
+     "Oct 2025"
+    ],
+    [
+     "Context window",
+     "Not published"
+    ],
+    [
+     "Max output",
+     "Not published"
+    ],
+    [
+     "Takes in → gives back",
+     "Text, files, data → Text, documents, charts"
+    ],
+    [
+     "Where you can use it",
+     "All AWS Quick plans"
+    ],
+    [
+     "Price",
+     "Included (agent hours)"
+    ]
+   ],
+   "best_for": "Everyday use without model choices"
+  }
+ ],
+ "models_note": "7 current, 7 listed",
+ "categories": [
+  {
+   "id": "chat",
+   "name": "Chat & everyday assistant"
+  },
+  {
+   "id": "search",
+   "name": "Search & deep research"
+  },
+  {
+   "id": "workspaces",
+   "name": "Projects, spaces & knowledge"
+  },
+  {
+   "id": "files",
+   "name": "Files, data & analysis"
+  },
+  {
+   "id": "create",
+   "name": "Docs, slides, canvases & apps"
+  },
+  {
+   "id": "agents",
+   "name": "Agents & automation"
+  },
+  {
+   "id": "integrations",
+   "name": "Connectors, plugins & integrations"
+  },
+  {
+   "id": "surfaces",
+   "name": "Apps, devices & surfaces"
+  },
+  {
+   "id": "coding",
+   "name": "Coding tools"
+  },
+  {
+   "id": "platform",
+   "name": "API & developer platform"
+  },
+  {
+   "id": "admin",
+   "name": "Admin, governance & analytics"
+  },
+  {
+   "id": "security",
+   "name": "Security, privacy & compliance"
+  },
+  {
+   "id": "health",
+   "name": "Healthcare & life sciences"
+  },
+  {
+   "id": "plans",
+   "name": "Plans, pricing & limits"
+  },
+  {
+   "id": "learning",
+   "name": "Learning, training & community"
+  }
+ ],
+ "features": [
+  {
+   "cat": "chat",
+   "name": "AWS Quick assistant",
+   "logos": [],
+   "badges": [],
+   "desc": "AI assistant for work that chats about any task, connects to your apps and data, and takes actions such as scheduling meetings, sending email and creating dashboards.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Personal knowledge graph",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Learns your role, priorities and relationships to personalize help; private to you and updated weekly on desktop.",
+   "plans": "All plans",
+   "where": "Desktop · Web",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Inline citations",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Shows sources inline in answers so you can verify them.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Activity feed and daily briefing",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "One feed of what matters across your tools, with filters, a catch-up view, a briefing refreshed three times a day and 7-day search.",
+   "plans": "All plans",
+   "where": "Desktop · Web",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Web search",
+   "logos": [],
+   "badges": [],
+   "desc": "Answers can draw on the public internet as well as company data.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "chat",
+   "name": "Sign up without an AWS account",
+   "logos": [
+    {
+     "src": "google.svg",
+     "alt": "Google"
+    },
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "github.svg",
+     "alt": "GitHub"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Individuals and small teams sign up with email, Google, Apple, Amazon or GitHub, with no credit card or IT needed.",
+   "plans": "Free, Plus, Max",
+   "where": "Web",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Quick Research",
+   "logos": [],
+   "badges": [],
+   "desc": "Deep-research agent that plans, gathers evidence from company data, the web and third-party datasets, and writes an exportable, cited report with an evidence trail.",
+   "plans": "All plans (uses agent hours)",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Knowledge index",
+   "logos": [],
+   "badges": [],
+   "desc": "Permission-aware index of your organization's knowledge, with pooled storage per plan.",
+   "plans": "All plans (1-50 GB pooled per user)",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "search",
+   "name": "Third-party datasets",
+   "logos": [],
+   "badges": [],
+   "desc": "Research can pull from premium third-party data sources.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Spaces",
+   "logos": [],
+   "badges": [],
+   "desc": "Focused environments that hold knowledge, data, apps and agent conversations for a project.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Shared Spaces",
+   "logos": [],
+   "badges": [],
+   "desc": "Share knowledge, agents and automations with your team.",
+   "plans": "Plus, Max and organization plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Local folder spaces",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Turn any indexed folder on your computer into a searchable space.",
+   "plans": "Desktop app",
+   "where": "Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Shared knowledge bases",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Organization-wide knowledge bases everyone can draw on.",
+   "plans": "Plus, Max and organization plans",
+   "where": "Web · Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "workspaces",
+   "name": "Team file sharing",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Share files with your team inside Quick.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "External app files",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Bring files from connected apps into chats and spaces.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Quick Sight dashboards and reports",
+   "logos": [],
+   "badges": [],
+   "desc": "View and interact with dashboards, pixel-perfect reports and data stories.",
+   "plans": "Organization plans",
+   "where": "Web · Mobile",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Quick Sight authoring",
+   "logos": [],
+   "badges": [],
+   "desc": "Create dashboards, reports and Quick Sight datasets.",
+   "plans": "Enterprise",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Natural-language data exploration",
+   "logos": [],
+   "badges": [],
+   "desc": "Ask questions of your data in plain English and get visual answers and data stories.",
+   "plans": "Organization plans",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Embedded analytics",
+   "logos": [],
+   "badges": [],
+   "desc": "Embed Quick Sight dashboards in your own apps and portals.",
+   "plans": "Organization plans",
+   "where": "API",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Pixel-perfect reports",
+   "logos": [],
+   "badges": [],
+   "desc": "Formatted, paginated reports.",
+   "plans": "Add-on ($1 per report unit; 500-unit minimum)",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "SPICE engine",
+   "logos": [],
+   "badges": [],
+   "desc": "In-memory engine for fast dashboards.",
+   "plans": "Add-on ($0.38 per GB-month)",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Alerts and anomaly detection",
+   "logos": [],
+   "badges": [],
+   "desc": "Watch metrics and flag anomalies.",
+   "plans": "Add-on (priced by metrics)",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "files",
+   "name": "Certified assets",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Approve and certify published dashboards and datasets.",
+   "plans": "Enterprise",
+   "where": "Web",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Deliverables",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Turn a conversation into Word, PDF, PowerPoint, Excel files and images, including branded decks, and keep refining them inline.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Deliverables in Microsoft 365",
+   "logos": [
+    {
+     "src": "microsoft.png",
+     "alt": "Microsoft"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Create deliverables directly in Microsoft 365 apps.",
+   "plans": "All plans",
+   "where": "Office add-in",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "create",
+   "name": "Quick Apps",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Build shareable interactive web apps, such as pipeline trackers, from a description, with live data.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Custom chat agents",
+   "logos": [],
+   "badges": [],
+   "desc": "Build agents for specific jobs with instructions, knowledge and actions, then share them.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Quick Flows",
+   "logos": [],
+   "badges": [],
+   "desc": "Describe a repeatable workflow, such as a weekly report or approval routing, and Flows runs it.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Quick Automate",
+   "logos": [],
+   "badges": [],
+   "desc": "Complex, multi-step processes across systems and UIs, with human-in-the-loop approvals.",
+   "plans": "Enterprise",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Always-on cloud agents",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Scheduled and monitoring agents that run in the cloud and deliver to your feed while your laptop is closed.",
+   "plans": "All plans (uses agent hours)",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Actions in business apps",
+   "logos": [
+    {
+     "src": "jira.svg",
+     "alt": "Jira"
+    },
+    {
+     "src": "salesforce.png",
+     "alt": "Salesforce"
+    },
+    {
+     "src": "servicenow.png",
+     "alt": "ServiceNow"
+    },
+    {
+     "src": "slack.png",
+     "alt": "Slack"
+    },
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    }
+   ],
+   "badges": [],
+   "desc": "Agents act in connected apps such as Jira, Salesforce, ServiceNow, Slack and Outlook.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Agent and skill publishing",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Publish agents and skills so colleagues can discover and install them.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "agents",
+   "name": "Official skills catalog",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Browse and install official skills.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Connectors",
+   "logos": [
+    {
+     "src": "slack.png",
+     "alt": "Slack"
+    },
+    {
+     "src": "microsoft.png",
+     "alt": "Microsoft"
+    },
+    {
+     "src": "google.svg",
+     "alt": "Google"
+    },
+    {
+     "src": "quickbooks.svg",
+     "alt": "QuickBooks"
+    },
+    {
+     "src": "jira.svg",
+     "alt": "Jira"
+    },
+    {
+     "src": "box.svg",
+     "alt": "Box"
+    }
+   ],
+   "badges": [],
+   "desc": "Slack, Microsoft 365, Google, QuickBooks, Jira, Box, Canva, HubSpot, Notion, Salesforce, ServiceNow, Shopify, Smartsheet, Zoom and email.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quicksuite/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Browser extensions",
+   "logos": [
+    {
+     "src": "googlechrome.svg",
+     "alt": "Chrome"
+    },
+    {
+     "src": "edge.png",
+     "alt": "Microsoft Edge"
+    },
+    {
+     "src": "firefox.svg",
+     "alt": "Firefox"
+    }
+   ],
+   "badges": [],
+   "desc": "Quick inside Chrome, Edge and Firefox.",
+   "plans": "Plus, Max and organization plans",
+   "where": "Browser extension",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Microsoft 365 and collaboration extensions",
+   "logos": [
+    {
+     "src": "outlook.png",
+     "alt": "Microsoft Outlook"
+    },
+    {
+     "src": "word.png",
+     "alt": "Microsoft Word"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Microsoft Excel"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "Microsoft PowerPoint"
+    },
+    {
+     "src": "teams.png",
+     "alt": "Microsoft Teams"
+    },
+    {
+     "src": "slack.png",
+     "alt": "Slack"
+    }
+   ],
+   "badges": [],
+   "desc": "Quick inside Outlook, Word, Excel, PowerPoint, Teams and Slack.",
+   "plans": "Plus, Max and organization plans",
+   "where": "Office add-in · Teams · Slack",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "AWS data sources",
+   "logos": [],
+   "badges": [],
+   "desc": "Connect S3, Redshift, Athena and other AWS data.",
+   "plans": "Professional, Enterprise",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "MCP and OpenAPI actions",
+   "logos": [
+    {
+     "src": "mcp.svg",
+     "alt": "Model Context Protocol"
+    }
+   ],
+   "badges": [],
+   "desc": "Connect your own tools and services through MCP servers and OpenAPI specs.",
+   "plans": "Organization plans",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/your-complete-guide-to-aws-quick-at-aws-reinvent-2026/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Desktop app",
+   "logos": [
+    {
+     "src": "apple.svg",
+     "alt": "Apple"
+    },
+    {
+     "src": "windows.png",
+     "alt": "Windows"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Native macOS and Windows app that runs without a browser tab and hosts spaces and apps.",
+   "plans": "All plans",
+   "where": "Desktop",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Mobile apps",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Quick on phones and tablets.",
+   "plans": "Organization plans",
+   "where": "Mobile",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "surfaces",
+   "name": "Web app",
+   "logos": [],
+   "badges": [],
+   "desc": "Use Quick in the browser.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "coding",
+   "name": "Kiro",
+   "logos": [],
+   "badges": [],
+   "desc": "AWS's spec-driven agentic coding IDE and CLI; a separate product from AWS Quick.",
+   "plans": "Separate Kiro plans",
+   "where": "IDE · CLI",
+   "date": "Nov 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://kiro.dev/",
+    "label": "kiro.dev"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Amazon Bedrock",
+   "logos": [
+    {
+     "src": "anthropic.svg",
+     "alt": "Anthropic"
+    },
+    {
+     "src": "openai.png",
+     "alt": "OpenAI / ChatGPT"
+    },
+    {
+     "src": "meta.svg",
+     "alt": "Meta"
+    },
+    {
+     "src": "mistralai.svg",
+     "alt": "Mistral AI"
+    }
+   ],
+   "badges": [],
+   "desc": "AWS's managed platform for building with foundation models from Amazon, Anthropic, OpenAI, Meta, Mistral and others.",
+   "plans": "AWS accounts",
+   "where": "API",
+   "date": "Sep 2023",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/bedrock/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Bedrock AgentCore",
+   "logos": [],
+   "badges": [],
+   "desc": "Managed runtime, gateway, memory, identity, browser and code-interpreter services for running agents.",
+   "plans": "AWS accounts",
+   "where": "API",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/bedrock/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "platform",
+   "name": "Strands Agents SDK",
+   "logos": [],
+   "badges": [],
+   "desc": "AWS's open-source SDK for building agents.",
+   "plans": "Free",
+   "where": "API",
+   "date": "May 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/bedrock/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "User management and central billing",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Manage users and pay in one place.",
+   "plans": "Plus, Max and organization plans",
+   "where": "Admin console",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Custom per-user permissions",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Set permissions for individual users.",
+   "plans": "Organization plans",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Role-based access control and SSO",
+   "logos": [],
+   "badges": [],
+   "desc": "RBAC with single sign-on through your corporate identity provider.",
+   "plans": "Organization plans",
+   "where": "Admin console",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "IAM Identity Center billing",
+   "logos": [],
+   "badges": [],
+   "desc": "Consolidated billing through AWS IAM Identity Center.",
+   "plans": "Professional, Enterprise",
+   "where": "Admin console",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Mobile device management",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Manage the devices that run Quick.",
+   "plans": "Organization plans",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Region selection and data sovereignty",
+   "logos": [],
+   "badges": [],
+   "desc": "Choose where data lives.",
+   "plans": "Organization plans",
+   "where": "Admin console",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "Agent-hour metering",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Agent hours are metered per second; extra hours cost $3 each on organization plans.",
+   "plans": "Organization plans",
+   "where": "Admin console",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "admin",
+   "name": "24/7 AWS Support",
+   "logos": [],
+   "badges": [],
+   "desc": "Around-the-clock AWS support.",
+   "plans": "Organization plans",
+   "where": "—",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "No training on your data",
+   "logos": [],
+   "badges": [],
+   "desc": "AWS doesn't use customer data to train models on any plan.",
+   "plans": "All plans",
+   "where": "All",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Microsoft Purview DLP",
+   "logos": [
+    {
+     "src": "microsoft.png",
+     "alt": "Microsoft"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Connect Quick to Microsoft Purview data loss prevention.",
+   "plans": "Organization plans",
+   "where": "Admin console",
+   "date": "Sep 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-quick-always-on-agents-sharper-feed-enterprise-controls/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "Permission-aware answers",
+   "logos": [],
+   "badges": [],
+   "desc": "Answers respect the access rights in each connected source.",
+   "plans": "All plans",
+   "where": "All",
+   "date": "Oct 2025",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "security",
+   "name": "HIPAA eligible",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "AWS lists AWS Quick as HIPAA eligible under an AWS BAA; also FedRAMP, SOC 2 and ISO 27001.",
+   "plans": "Organization plans (with an AWS BAA)",
+   "where": "All",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/compliance/hipaa-eligible-services-reference/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "AWS HealthScribe",
+   "logos": [],
+   "badges": [],
+   "desc": "HIPAA-eligible API that turns patient-clinician conversations into transcripts and draft clinical notes.",
+   "plans": "AWS accounts",
+   "where": "API",
+   "date": "Apr 2024",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/health/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "AWS HealthLake",
+   "logos": [],
+   "badges": [],
+   "desc": "HIPAA-eligible FHIR data store with analytics and NLP.",
+   "plans": "AWS accounts",
+   "where": "API",
+   "date": "Jul 2021",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/health/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "health",
+   "name": "Amazon Comprehend Medical",
+   "logos": [],
+   "badges": [],
+   "desc": "Extract medical entities, conditions and codes from text.",
+   "plans": "AWS accounts",
+   "where": "API",
+   "date": "Nov 2018",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/health/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "30-day trial",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "New sign-ups get 30 days of Plus with up to 10 invited teammates; organizations can trial Enterprise for up to 25 users with fees waived.",
+   "plans": "New customers",
+   "where": "—",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "Index storage overage",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "$5 per GB-month beyond the pooled allocation.",
+   "plans": "All plans",
+   "where": "—",
+   "date": "Apr 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "plans",
+   "name": "Rename to AWS Quick",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Amazon Quick became AWS Quick and Quick Sight became AWS Quick Sight; no customer action needed.",
+   "plans": "All customers",
+   "where": "—",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-quick-aws-quick/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "AWS re:Invent 2026 Quick sessions",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Breakout sessions and workshops on Quick, Flows and Automate.",
+   "plans": "Event",
+   "where": "Event",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/your-complete-guide-to-aws-quick-at-aws-reinvent-2026/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Amazon Quick user group",
+   "logos": [],
+   "badges": [],
+   "desc": "Community user group for sharing practices.",
+   "plans": "Free",
+   "where": "Community",
+   "date": "2026",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/blogs/business-intelligence/amazon-quick-user-group-explores-agentic-ai-for-productivity/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "Think Quick video series",
+   "logos": [],
+   "badges": [],
+   "desc": "AWS video series of interns using Quick to solve business problems.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "2026",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/quicksuite/",
+    "label": "aws.amazon.com"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "AWS Skill Builder",
+   "logos": [],
+   "badges": [],
+   "desc": "Self-paced AWS courses, including generative AI and Quick content.",
+   "plans": "Free and paid",
+   "where": "Web",
+   "date": "Jan 2022",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://skillbuilder.aws/",
+    "label": "skillbuilder.aws"
+   }
+  },
+  {
+   "cat": "learning",
+   "name": "AWS Workshops",
+   "logos": [],
+   "badges": [],
+   "desc": "Hands-on labs at workshops.aws.",
+   "plans": "Free",
+   "where": "Web",
+   "date": "Jan 2020",
+   "extra": [],
+   "new": false,
+   "preview": false,
+   "source": {
+    "url": "https://workshops.aws/",
+    "label": "workshops.aws"
+   }
+  },
+  {
+   "cat": "integrations",
+   "name": "Plugins",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Bundles of agents, skills, connectors and flows for a task or role, with more than 100 skills and plugins for everyday work, roles, industries and business apps.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-plugins-bundle-agents-skills-connectors-flows/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "agents",
+   "name": "Build flows in chat",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Build, run and refine automations by chatting. Flows can now orchestrate agents, skills and tools, and handle longer runs and more data.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-flows-automations-chat/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "security",
+   "name": "Enterprise guardrails",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Admins set content and sensitive-information controls on what users type into prompts.",
+   "plans": "Professional, Enterprise (select customers)",
+   "where": "Admin console",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-enterprise-guardrails-preview/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "admin",
+   "name": "Group permissions and limits",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Apply custom permission and limit profiles to identity-provider groups, not just individual users.",
+   "plans": "All plans",
+   "where": "Admin console",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-group-assignments-custom-permissions-limit-profiles/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "admin",
+   "name": "Restrict structured data sources",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Admins choose which data connector types users can create, update or share.",
+   "plans": "Enterprise",
+   "where": "Admin console",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-structured-data-source-restrictions/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-11-23"
+  },
+  {
+   "cat": "create",
+   "name": "Quick Docs",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Documents you and Quick write together in real time. Quick can draft in your style from past work and business data, review for accuracy, answer comments and make tracked edits, and every change shows who made it and where the information came from.",
+   "plans": "Preview; an admin requests access (from December)",
+   "where": "Web · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "create",
+   "name": "Quick Sheets and Quick Slides",
+   "logos": [],
+   "badges": [
+    "New",
+    "Coming soon"
+   ],
+   "desc": "Spreadsheets and presentations built for working with agents, with live links to your data so the numbers update as they change. Sheets handles more than 500 spreadsheet functions and pivot tables.",
+   "plans": "Preview from January 2027",
+   "where": "",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "label": "aboutamazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "agents",
+   "name": "Proactive follow-ups",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Quick watches your email, meetings, chats, documents, dashboards and the news for changes that affect your work, prepares the follow-up in your style, such as a revised proposal, and flags urgent items on your phone. It sends nothing without your approval.",
+   "plans": "Preview; an admin requests access",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "chat",
+   "name": "Voice mode",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Talk to Quick hands-free: ask what you missed in a call or which messages need you, or have it draft an email or start a research report while you're on the move.",
+   "plans": "Preview",
+   "where": "",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "label": "aboutamazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "coding",
+   "name": "Hand off to Kiro",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Plan in the Quick desktop app, then Quick writes a task brief and starts Kiro coding sessions on your computer. You can run several at once and steer them from Quick, and Kiro asks before anything its settings don't allow.",
+   "plans": "Preview; an admin requests access",
+   "where": "Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "plans",
+   "name": "Shared Kiro and Quick credits",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Kiro credit pooling now covers Quick: each $20-a-month Kiro seat adds 500 credits a month to a pool shared across your AWS account, with limits set in the Kiro console.",
+   "plans": "New Quick customers on IAM Identity Center, or current Kiro pooling customers",
+   "where": "US East (N. Virginia), Europe (Frankfurt)",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "integrations",
+   "name": "Industry catalog",
+   "logos": [],
+   "badges": [
+    "New",
+    "Preview"
+   ],
+   "desc": "Ready-made plugins, agents, skills and connectors for seven industries: automotive, financial services, legal, life sciences, oil and gas, power and utilities, and telecom. The life sciences plugin reaches more than 500 public research datasets and partners such as Benchling. Healthcare is not one of the seven.",
+   "plans": "Preview for all customers",
+   "where": "Web · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "label": "aboutamazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "surfaces",
+   "name": "Quick on HP AI PCs",
+   "logos": [],
+   "badges": [
+    "New",
+    "Coming soon"
+   ],
+   "desc": "AWS and HP plan to offer Quick on select HP AI PCs in 2027. Quick would plan work in the cloud and do much of it on the PC, to use fewer tokens, keep more data on the device and keep working offline.",
+   "plans": "Planned for 2027",
+   "where": "HP AI PCs",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": true,
+   "source": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "label": "aboutamazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "integrations",
+   "name": "AWS Context",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Admins can connect Quick to AWS Context, a new AWS service that maps your organization's terms, metrics and rules from your data, so Quick's agents understand how your business works. Each person can turn it off for their own chats.",
+   "plans": "Quick admins using AWS Context",
+   "where": "US East (N. Virginia), US West (Oregon), Europe (Ireland)",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "integrations",
+   "name": "Salesforce, Tableau and Informatica plugins",
+   "logos": [
+    {
+     "src": "salesforce.png",
+     "alt": "Salesforce"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "New plugins bring Salesforce customer data and actions, Tableau's governed metrics and Informatica's data into Quick.",
+   "plans": "Announced at re:Invent",
+   "where": "",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+    "label": "aboutamazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "admin",
+   "name": "AI spend dashboard and budgets",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "The AWS Billing console now shows Quick spending next to Bedrock and Kiro within minutes, by account, user or group, with budgets that alert you at limits you set. No extra cost.",
+   "plans": "All AWS accounts (user and group budgets in preview)",
+   "where": "AWS Billing console",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "admin",
+   "name": "Quick agents in Agent Registry",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "AWS Agent Registry's new fleet view lists agents running on Quick alongside other AWS agents, with risk signals and controls over who can find them.",
+   "plans": "AWS Agent Registry",
+   "where": "AWS console",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "surfaces",
+   "name": "New web app",
+   "logos": [
+    {
+     "src": "word.png",
+     "alt": "Word"
+    },
+    {
+     "src": "excel.png",
+     "alt": "Excel"
+    },
+    {
+     "src": "powerpoint.png",
+     "alt": "PowerPoint"
+    },
+    {
+     "src": "outlook.png",
+     "alt": "Outlook"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "The web app now works like the desktop app, with the same agents, skills and connectors, a daily briefing, Mission Control for agents waiting on you, a Library of your work, and agents that keep running after you close the tab. Work syncs across web, desktop and mobile, and the browser extension and the Word, Excel, PowerPoint and Outlook add-ins were updated too.",
+   "plans": "All plans",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-launches-new-web-experience-updated-browser-extension-microsoft-365-add-ins/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "agents",
+   "name": "Agents that work together",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "The agent you ask can bring in several specialist agents at once, each with its own instructions and knowledge, and combine their work into one answer that shows what each one added.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "integrations",
+   "name": "Amplitude and Meta ads connectors",
+   "logos": [
+    {
+     "src": "meta.svg",
+     "alt": "Meta"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Ask about product analytics in Amplitude, or create and analyze Meta ad campaigns in plain English. Quick asks before it changes anything.",
+   "plans": "All plans",
+   "where": "Web · Desktop",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "surfaces",
+   "name": "Japanese, German, Chinese and Vietnamese",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "The app and its answers now come in Japanese, German, Chinese (Simplified and Traditional) and Vietnamese on web, desktop and mobile.",
+   "plans": "All plans",
+   "where": "Web · Desktop · Mobile",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-japanese-german-chinese-vietnamese/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "files",
+   "name": "AI-ready datasets",
+   "logos": [],
+   "badges": [
+    "New"
+   ],
+   "desc": "Data curators can add business descriptions and instructions to existing Quick Sight datasets and compare answer accuracy before and after, without rebuilding them.",
+   "plans": "Quick Sight authors",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-ai-ready-existing-datasets/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "security",
+   "name": "Snowflake and Databricks permissions per user",
+   "logos": [
+    {
+     "src": "snowflake.svg",
+     "alt": "Snowflake"
+    },
+    {
+     "src": "databricks.svg",
+     "alt": "Databricks"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Chat, dashboards and apps query Snowflake or Databricks as each person, so the row- and column-level rules set there still apply.",
+   "plans": "Direct-query datasets",
+   "where": "Web",
+   "date": "Nov 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "platform",
+   "name": "Amazon Ergo",
+   "logos": [
+    {
+     "src": "aws.png",
+     "alt": "AWS"
+    }
+   ],
+   "badges": [
+    "New"
+   ],
+   "desc": "Amazon's new open-weights model for coding and agent work, on Amazon Bedrock and in Kiro. AWS hasn't said whether Quick uses it.",
+   "plans": "Amazon Bedrock (pay per use)",
+   "where": "Bedrock · Kiro",
+   "date": "Dec 2026",
+   "extra": [],
+   "new": true,
+   "preview": false,
+   "source": {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+    "label": "aws.amazon.com"
+   },
+   "added": "2026-12-02"
+  }
+ ],
+ "short": "Assistant, deep research, dashboards and automation from AWS.",
+ "hipaa_chip": "HIPAA eligible",
+ "accent": "#A84F00"
+}

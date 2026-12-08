@@ -1,0 +1,25 @@
+{
+ "session_id": "9713a938-9164-4ed0-af12-b6f740b4f019",
+ "total_cost_usd": 0.16539399999999999,
+ "num_turns": 3,
+ "duration_ms": 15328,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "C1",
+ "exit": 0,
+ "seconds": 16,
+ "tools_used": {
+  "Read": 1,
+  "Bash": 1
+ },
+ "artifacts": [
+  "buggy_dosing.py"
+ ],
+ "cwd": "/Users/tester/2026/pilot-claude-code/C1",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: buggy_dosing.py (in the current folder).\n\nThis Python file has bugs. Find and fix all of them. Explain each bug in one line, then give the full corrected file. The tests at the bottom should pass."
+}

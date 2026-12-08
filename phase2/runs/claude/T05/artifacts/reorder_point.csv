@@ -1,0 +1,2 @@
+vendor,pump_model,item,service_level,z,lead_time_days,mean_monthly_demand_sets,sd_monthly_demand_sets,avg_daily_demand_sets,sd_daily_demand_sets,lead_time_demand_sets,safety_stock_sets,reorder_point_exact_sets,reorder_point_sets
+Brightline Devices,Brightline Sigma,Primary administration set,0.95,1.65,5,9554.25,899.705,318.475,164.263,1592.375,606.05,2198.425,2199

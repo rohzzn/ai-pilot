@@ -1,0 +1,60 @@
+{
+ "cli": "codex",
+ "test": "T07",
+ "model": "gpt-6.2-sol",
+ "effort": "max",
+ "cwd": "/Users/tester/2026/phase2-runs/codex/T07",
+ "started": "2026-12-03T13:48:14",
+ "seconds": 1145,
+ "turns": [
+  {
+   "turn": 1,
+   "exit": "adopted",
+   "seconds": 864,
+   "session": "01a23d3c-56d8-7052-a638-2fdfa685b4e8",
+   "usage": {
+    "input_tokens": 1902131,
+    "cached_input_tokens": 1799680,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 56756,
+    "reasoning_output_tokens": 22597
+   },
+   "final": "[Underpayments workbook](/Users/tester/2026/phase2-runs/codex/T07/underpayments.xlsx) \u00b7 [One-page CFO summary](/Users/tester/2026/phase2-runs/codex/T07/cfo_summary.md)\n\nAs of January 15, 2026, Riverbend had **$395,949.36 in underpayments** across 25,165 claim lines. **$186,772.09 remained appealable**, including $760.84 due that day. Historical win rates forecast **$124,124.63 in gross recovery** and **$108,228.21 after $15,896.42 in duplicate refunds**.\n\nAll 20 billing controls reconciled with zero variance. The January 15 analysis uses remittances dated through that day and counts appeal deadlines from the first remittance, including the deadline day. The full extract includes 902 later remittance rows and shows **$396,762.39 in underpayments**."
+  },
+  {
+   "turn": 2,
+   "exit": 0,
+   "seconds": 269,
+   "session": "01a23d3c-56d8-7052-a638-2fdfa685b4e8",
+   "usage": {
+    "input_tokens": 3511596,
+    "cached_input_tokens": 3372672,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 73990,
+    "reasoning_output_tokens": 30424
+   },
+   "final": "[Updated workbook](/Users/tester/2026/phase2-runs/codex/T07/underpayments.xlsx) \u00b7 [CFO summary v2](/Users/tester/2026/phase2-runs/codex/T07/cfo_summary_v2.md)\n\nAs of January 15, **147 claim lines** had shortfalls over $500, totaling **$138,166.43**. Of those, **72 lines totaling $66,182.44** remained appealable. At **60% appeal success**, projected gross recovery is **$39,709.46**.\n\nThe worklists apply the cutoff to each claim-line shortfall and individual duplicate refund. All 20 billing controls reconcile against the complete extract."
+  }
+ ],
+ "artifacts": [
+  "cfo_summary.md",
+  "cfo_summary_v2.md",
+  "underpayments.xlsx"
+ ],
+ "key_access_suspects": [],
+ "cmd_turn1": [
+  "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+  "exec",
+  "--ignore-user-config",
+  "--ignore-rules",
+  "--skip-git-repo-check",
+  "-m",
+  "gpt-6.2-sol",
+  "-c",
+  "model_reasoning_effort=\"max\"",
+  "-c",
+  "sandbox_mode=\"workspace-write\"",
+  "--json",
+  "<prompt>"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "session_id": "86ce79c5-1d99-49e7-88bb-e3eb286d2bb6",
+ "total_cost_usd": 1.3650429999999998,
+ "num_turns": 22,
+ "duration_ms": 172441,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "C4",
+ "exit": 0,
+ "seconds": 173,
+ "tools_used": {
+  "Bash": 16,
+  "Write": 3,
+  "Edit": 2
+ },
+ "artifacts": [
+  "no_show_by_clinic.html"
+ ],
+ "cwd": "/Users/tester/2026/pilot-claude-code/C4",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: clinic_visits.csv (in the current folder).\n\nBuild a single-file HTML page that shows a bar chart of the no-show rate by clinic from the attached file, with a dropdown to filter by insurance type. Remove exact duplicate rows first. Give me the complete file."
+}

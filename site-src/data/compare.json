@@ -1,0 +1,3027 @@
+{
+ "best": [
+  {
+   "slug": "claude",
+   "logo": "claude.png",
+   "name": "Claude",
+   "vendor": "Anthropic",
+   "model": "Claude Fable 5.2",
+   "score": 65,
+   "rank": "#1 of 12",
+   "metrics": [
+    [
+     "Vals Index",
+     "71.3%"
+    ],
+    [
+     "Arena",
+     "Not rated yet"
+    ],
+    [
+     "Health",
+     "59.6%"
+    ]
+   ],
+   "note": "",
+   "also": "Also Opus 5.5, Sonnet 5.5 and Haiku 5.5"
+  },
+  {
+   "slug": "chatgpt",
+   "logo": "openai.png",
+   "name": "ChatGPT",
+   "vendor": "OpenAI",
+   "model": "GPT-6.2 Astra",
+   "score": 62,
+   "rank": "#2 of 12",
+   "metrics": [
+    [
+     "Vals Index",
+     "67.7%"
+    ],
+    [
+     "Arena",
+     "Not rated yet"
+    ],
+    [
+     "Health",
+     "53.5%"
+    ]
+   ],
+   "note": "",
+   "also": "Also GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna"
+  },
+  {
+   "slug": "copilot",
+   "logo": "copilot.png",
+   "name": "Copilot",
+   "vendor": "Microsoft",
+   "model": "GPT-5.5 and Claude Sonnet 5",
+   "score": null,
+   "rank": "",
+   "metrics": [
+    [
+     "Arena",
+     "1481 (GPT-5.5)"
+    ]
+   ],
+   "note": "The newest models Microsoft names for Copilot. Neither is on the current indexes.",
+   "also": "Admins can also turn on xAI models (preview)"
+  },
+  {
+   "slug": "quick",
+   "logo": "aws.png",
+   "name": "AWS Quick",
+   "vendor": "Amazon",
+   "model": "AWS-managed model mix",
+   "score": null,
+   "rank": "",
+   "metrics": [
+    [
+     "You choose",
+     "Smart mode, thinking level"
+    ],
+    [
+     "Bedrock catalog",
+     "Claude, GPT, Ergo, Nova, Llama"
+    ]
+   ],
+   "note": "AWS sends each request to a Bedrock model it picks and doesn’t publish which one, so the independent indexes can’t score it. Amazon’s new Ergo model scores 38, but AWS hasn’t said Quick uses it.",
+   "also": ""
+  },
+  {
+   "slug": "gemini",
+   "logo": "gemini.png",
+   "name": "Gemini",
+   "vendor": "Google",
+   "model": "Gemini 4 Neon",
+   "score": 61,
+   "rank": "#3 of 12",
+   "metrics": [
+    [
+     "Vals Index",
+     "Not rated yet"
+    ],
+    [
+     "Arena",
+     "Not rated yet"
+    ],
+    [
+     "Health",
+     "Not tested"
+    ]
+   ],
+   "note": "Carbon is Google’s pick for the hardest long-horizon work.",
+   "also": "Also Carbon and Hydrogen, plus Claude Opus and Sonnet 5.5 in Gemini Enterprise"
+  }
+ ],
+ "charts": [
+  {
+   "title": "Intelligence Index",
+   "source": "Artificial Analysis",
+   "desc": "Nine independent tests of knowledge work, coding, science and reasoning.",
+   "rows": [
+    {
+     "logo": "claude.png",
+     "name": "Claude Fable 5.2",
+     "effort": "max",
+     "value": 64.6,
+     "shown": "65"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6.2 Astra",
+     "effort": "max",
+     "value": 62.1,
+     "shown": "62"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Neon",
+     "effort": "extra-high",
+     "value": 61.4,
+     "shown": "61"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Carbon",
+     "effort": "high",
+     "value": 60.0,
+     "shown": "60"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Opus 5.5",
+     "effort": "max",
+     "value": 59.1,
+     "shown": "59"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6.2 Sol",
+     "effort": "max",
+     "value": 57.3,
+     "shown": "57"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Sonnet 5.5",
+     "effort": "max",
+     "value": 54.5,
+     "shown": "55"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Hydrogen",
+     "effort": "extra-high",
+     "value": 53.9,
+     "shown": "54"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6.1 Terra",
+     "effort": "max",
+     "value": 51.3,
+     "shown": "51"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Argon",
+     "effort": "high",
+     "value": 50.4,
+     "shown": "50"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Haiku 5.5",
+     "effort": "max",
+     "value": 36.5,
+     "shown": "36"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6 Luna",
+     "effort": "max",
+     "value": 27.9,
+     "shown": "28"
+    }
+   ]
+  },
+  {
+   "title": "Vals Index",
+   "source": "Vals AI",
+   "desc": "Composite of its independent real-world work benchmarks.",
+   "rows": [
+    {
+     "logo": "claude.png",
+     "name": "Claude Fable 5.2",
+     "effort": "",
+     "value": 71.3,
+     "shown": "71.3%"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Sonnet 5.5",
+     "effort": "",
+     "value": 70.8,
+     "shown": "70.8%"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Carbon",
+     "effort": "",
+     "value": 70.5,
+     "shown": "70.5%"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Opus 5.5",
+     "effort": "",
+     "value": 70.1,
+     "shown": "70.1%"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Argon",
+     "effort": "",
+     "value": 69.4,
+     "shown": "69.4%"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Hydrogen",
+     "effort": "",
+     "value": 68.5,
+     "shown": "68.5%"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6.2 Astra",
+     "effort": "",
+     "value": 67.7,
+     "shown": "67.7%"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6.2 Sol",
+     "effort": "",
+     "value": 66.1,
+     "shown": "66.1%"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6.1 Terra",
+     "effort": "",
+     "value": 60.5,
+     "shown": "60.5%"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Haiku 5.5",
+     "effort": "",
+     "value": 58.7,
+     "shown": "58.7%"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6 Luna",
+     "effort": "",
+     "value": 52.3,
+     "shown": "52.3%"
+    }
+   ]
+  },
+  {
+   "title": "People’s choice",
+   "source": "Arena",
+   "desc": "Rating from people voting blind between two answers.",
+   "rows": [
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Carbon",
+     "effort": "",
+     "value": 1526.0,
+     "shown": "1526",
+     "tag": "Early rating"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Argon",
+     "effort": null,
+     "value": 1522.0,
+     "shown": "1522"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Opus 5.5",
+     "effort": null,
+     "value": 1507.0,
+     "shown": "1507"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Fable 5.1",
+     "effort": "",
+     "value": 1502.0,
+     "shown": "1502",
+     "tag": "Previous version"
+    },
+    {
+     "logo": "gemini.png",
+     "name": "Gemini 4 Hydrogen",
+     "effort": "",
+     "value": 1490.0,
+     "shown": "1490",
+     "tag": "Early rating"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6.1 Sol",
+     "effort": "",
+     "value": 1481.0,
+     "shown": "1481",
+     "tag": "Previous version"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6 Astra",
+     "effort": "",
+     "value": 1474.0,
+     "shown": "1474",
+     "tag": "Previous version"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Sonnet 5.5",
+     "effort": null,
+     "value": 1473.0,
+     "shown": "1473"
+    },
+    {
+     "logo": "openai.png",
+     "name": "GPT-6 Luna",
+     "effort": null,
+     "value": 1441.0,
+     "shown": "1441"
+    },
+    {
+     "logo": "claude.png",
+     "name": "Claude Haiku 5.5",
+     "effort": null,
+     "value": 1421.0,
+     "shown": "1421"
+    }
+   ]
+  }
+ ],
+ "vendors": [
+  {
+   "logo": "claude.png",
+   "name": "Anthropic",
+   "color": "#B4532F"
+  },
+  {
+   "logo": "openai.png",
+   "name": "OpenAI",
+   "color": "#0B7A5E"
+  },
+  {
+   "logo": "gemini.png",
+   "name": "Google",
+   "color": "#4F5BD5"
+  }
+ ],
+ "skills": {
+  "note": "Artificial Analysis tests, each model at its highest effort",
+  "cols": [
+   {
+    "label": "Model",
+    "sub": ""
+   },
+   {
+    "label": "Overall",
+    "sub": "Intelligence Index"
+   },
+   {
+    "label": "Health",
+    "sub": "HealthBench"
+   },
+   {
+    "label": "Knowledge accuracy",
+    "sub": "AA-Omniscience"
+   },
+   {
+    "label": "Hallucination",
+    "sub": "Guesses when unsure · lower is better"
+   },
+   {
+    "label": "Knowledge work",
+    "sub": "AA-Briefcase · Elo"
+   },
+   {
+    "label": "Coding",
+    "sub": "Terminal-Bench 4.0"
+   },
+   {
+    "label": "Hard reasoning",
+    "sub": "HLE-Diamond"
+   },
+   {
+    "label": "Automation",
+    "sub": "AutomationBench"
+   },
+   {
+    "label": "Long documents",
+    "sub": "AA-LCR"
+   },
+   {
+    "label": "Speed",
+    "sub": "Tokens per second"
+   },
+   {
+    "label": "Cost per task",
+    "sub": "Index run · lower is better"
+   },
+   {
+    "label": "Price",
+    "sub": "$ per 1M tokens, in / out"
+   }
+  ],
+  "rows": [
+   {
+    "logo": "claude.png",
+    "name": "Claude Fable 5.2",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "65"
+     },
+     {
+      "v": "59.6%"
+     },
+     {
+      "v": "79.1%"
+     },
+     {
+      "v": "59.3%"
+     },
+     {
+      "v": "1783"
+     },
+     {
+      "v": "59.6%"
+     },
+     {
+      "v": "80.2%"
+     },
+     {
+      "v": "76.4%"
+     },
+     {
+      "v": "83.3%"
+     },
+     {
+      "v": "111"
+     },
+     {
+      "v": "$26.54"
+     },
+     {
+      "v": "$8 / $40"
+     }
+    ],
+    "index": 64.563595756626
+   },
+   {
+    "logo": "openai.png",
+    "name": "GPT-6.2 Astra",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "62"
+     },
+     {
+      "v": "53.5%"
+     },
+     {
+      "v": "68.6%"
+     },
+     {
+      "v": "59.1%"
+     },
+     {
+      "v": "1642"
+     },
+     {
+      "v": "64.1%"
+     },
+     {
+      "v": "72.2%"
+     },
+     {
+      "v": "77.2%"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "49"
+     },
+     {
+      "v": "$4.00"
+     },
+     {
+      "v": "$8 / $40"
+     }
+    ],
+    "index": 62.1387990593969
+   },
+   {
+    "logo": "gemini.png",
+    "name": "Gemini 4 Neon",
+    "effort": "Extra-high effort",
+    "cells": [
+     {
+      "v": "61"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "60.5%"
+     },
+     {
+      "v": "14.4%"
+     },
+     {
+      "v": "1699"
+     },
+     {
+      "v": "63.6%"
+     },
+     {
+      "v": "71.3%"
+     },
+     {
+      "v": "79.3%"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "91"
+     },
+     {
+      "v": "$6.44"
+     },
+     {
+      "v": "$3 / $15"
+     }
+    ],
+    "index": 61.3982491392674
+   },
+   {
+    "logo": "gemini.png",
+    "name": "Gemini 4 Carbon",
+    "effort": "High effort",
+    "cells": [
+     {
+      "v": "60"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "58.3%"
+     },
+     {
+      "v": "11.4%"
+     },
+     {
+      "v": "1611"
+     },
+     {
+      "v": "65.2%"
+     },
+     {
+      "v": "69.1%"
+     },
+     {
+      "v": "77.8%"
+     },
+     {
+      "v": "79.3%"
+     },
+     {
+      "v": "61"
+     },
+     {
+      "v": "$7.76"
+     },
+     {
+      "v": "$4 / $20"
+     }
+    ],
+    "index": 60.025738829526
+   },
+   {
+    "logo": "claude.png",
+    "name": "Claude Opus 5.5",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "59"
+     },
+     {
+      "v": "57.0%"
+     },
+     {
+      "v": "65.5%"
+     },
+     {
+      "v": "50.3%"
+     },
+     {
+      "v": "1797"
+     },
+     {
+      "v": "59.6%"
+     },
+     {
+      "v": "67.9%"
+     },
+     {
+      "v": "69.5%"
+     },
+     {
+      "v": "84.7%"
+     },
+     {
+      "v": "116"
+     },
+     {
+      "v": "$10.04"
+     },
+     {
+      "v": "$4 / $20"
+     }
+    ],
+    "index": 59.1060336078904
+   },
+   {
+    "logo": "openai.png",
+    "name": "GPT-6.2 Sol",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "57"
+     },
+     {
+      "v": "53.9%"
+     },
+     {
+      "v": "61.6%"
+     },
+     {
+      "v": "55.4%"
+     },
+     {
+      "v": "1612"
+     },
+     {
+      "v": "60.1%"
+     },
+     {
+      "v": "64.0%"
+     },
+     {
+      "v": "71.3%"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "68"
+     },
+     {
+      "v": "$1.01"
+     },
+     {
+      "v": "$2 / $10"
+     }
+    ],
+    "index": 57.2576209885477
+   },
+   {
+    "logo": "claude.png",
+    "name": "Claude Sonnet 5.5",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "55"
+     },
+     {
+      "v": "62.1%"
+     },
+     {
+      "v": "51.5%"
+     },
+     {
+      "v": "43.3%"
+     },
+     {
+      "v": "1813"
+     },
+     {
+      "v": "63.6%"
+     },
+     {
+      "v": "53.3%"
+     },
+     {
+      "v": "71.8%"
+     },
+     {
+      "v": "82.7%"
+     },
+     {
+      "v": "154"
+     },
+     {
+      "v": "$10.02"
+     },
+     {
+      "v": "$2 / $10"
+     }
+    ],
+    "index": 54.54133407109
+   },
+   {
+    "logo": "gemini.png",
+    "name": "Gemini 4 Hydrogen",
+    "effort": "Extra-high effort",
+    "cells": [
+     {
+      "v": "54"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "50.5%"
+     },
+     {
+      "v": "8.5%"
+     },
+     {
+      "v": "1568"
+     },
+     {
+      "v": "53.5%"
+     },
+     {
+      "v": "58.8%"
+     },
+     {
+      "v": "76.1%"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "158"
+     },
+     {
+      "v": "$3.16"
+     },
+     {
+      "v": "$1.5 / $7.5"
+     }
+    ],
+    "index": 53.9192287317542
+   },
+   {
+    "logo": "openai.png",
+    "name": "GPT-6.1 Terra",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "51"
+     },
+     {
+      "v": ""
+     },
+     {
+      "v": "47.6%"
+     },
+     {
+      "v": "34.5%"
+     },
+     {
+      "v": "1399"
+     },
+     {
+      "v": "55.6%"
+     },
+     {
+      "v": "47.3%"
+     },
+     {
+      "v": "60.2%"
+     },
+     {
+      "v": "82.7%"
+     },
+     {
+      "v": "71"
+     },
+     {
+      "v": "$0.96"
+     },
+     {
+      "v": "$1 / $5"
+     }
+    ],
+    "index": 51.3265188577015
+   },
+   {
+    "logo": "gemini.png",
+    "name": "Gemini 4 Argon",
+    "effort": "High effort",
+    "cells": [
+     {
+      "v": "50"
+     },
+     {
+      "v": "49.1%"
+     },
+     {
+      "v": "48.3%"
+     },
+     {
+      "v": "4.3%"
+     },
+     {
+      "v": "1484"
+     },
+     {
+      "v": "57.1%"
+     },
+     {
+      "v": "56.7%"
+     },
+     {
+      "v": "77.5%"
+     },
+     {
+      "v": "79.7%"
+     },
+     {
+      "v": "81"
+     },
+     {
+      "v": "$9.95"
+     },
+     {
+      "v": "$4 / $20"
+     }
+    ],
+    "index": 50.4121935905389
+   },
+   {
+    "logo": "claude.png",
+    "name": "Claude Haiku 5.5",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "36"
+     },
+     {
+      "v": "58.5%"
+     },
+     {
+      "v": "34.7%"
+     },
+     {
+      "v": "34.2%"
+     },
+     {
+      "v": "1571"
+     },
+     {
+      "v": "32.8%"
+     },
+     {
+      "v": "29.6%"
+     },
+     {
+      "v": "35.4%"
+     },
+     {
+      "v": "82.7%"
+     },
+     {
+      "v": "259"
+     },
+     {
+      "v": "$0.41"
+     },
+     {
+      "v": "$0.1 / $0.5"
+     }
+    ],
+    "index": 36.4845435880142
+   },
+   {
+    "logo": "openai.png",
+    "name": "GPT-6 Luna",
+    "effort": "Max effort",
+    "cells": [
+     {
+      "v": "28"
+     },
+     {
+      "v": "54.6%"
+     },
+     {
+      "v": "39.6%"
+     },
+     {
+      "v": "79.3%"
+     },
+     {
+      "v": "1335"
+     },
+     {
+      "v": "12.6%"
+     },
+     {
+      "v": "22.2%"
+     },
+     {
+      "v": "53.2%"
+     },
+     {
+      "v": "83.3%"
+     },
+     {
+      "v": "113"
+     },
+     {
+      "v": "$0.15"
+     },
+     {
+      "v": "$0.1 / $0.5"
+     }
+    ],
+    "index": 27.8552004938153
+   }
+  ]
+ },
+ "grid": [
+  {
+   "id": "f-chat",
+   "name": "Chat and models",
+   "rows": [
+    {
+     "feature": "Chat assistant",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude chat",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "ChatGPT",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Chat",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Quick assistant",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini app",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Pick which model answers",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Model picker",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Model picker",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "OpenAI or Anthropic models",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "AWS picks the model",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Model picker",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Choose how hard it thinks",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Effort selector",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Thought-level slider",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "GPT-5.5 Thinking",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Deep Think",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Voice conversations",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Preview",
+       "label": "Voice mode",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "ChatGPT Voice",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Voice",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Preview",
+       "label": "Voice mode",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini Live",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Understands images and screens",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Vision and PDF input",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Vision",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Vision for screen and camera",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini Live camera and screen",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-search",
+   "name": "Search and research",
+   "rows": [
+    {
+     "feature": "Web search with sources",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Web search",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "ChatGPT search",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Web grounding",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Web search",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Google Search",
+       "logos": [
+        {
+         "src": "google.svg",
+         "alt": "Google"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "feature": "Deep research reports",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Research",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Deep research",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Researcher",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Quick Research",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Deep Research",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Search across company apps",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Enterprise search",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Company knowledge",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Search",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Knowledge index",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini Enterprise search",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-memory",
+   "name": "Memory and personalization",
+   "rows": [
+    {
+     "feature": "Remembers you across chats",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Memory",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Memory",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Memory",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Personal knowledge graph",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Memories",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Import memory from another AI",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Import memory",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Import from other agents",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Memories import",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Custom instructions and style",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Styles and preferences",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Custom instructions",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Custom instructions",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Chat modes for style",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-workspaces",
+   "name": "Projects and workspaces",
+   "rows": [
+    {
+     "feature": "Project workspaces",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Projects",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Projects",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Notebooks",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Spaces",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini Notebook",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Shared team workspaces",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Project sharing",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Shared projects",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Pages",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Shared Spaces",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Notebook for business",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-files",
+   "name": "Files and data",
+   "rows": [
+    {
+     "feature": "Upload files and PDFs",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "File uploads",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "File uploads",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Open files in chat",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Team file sharing",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "File and folder uploads",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Analyze data with code",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Code execution",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Data analysis",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Analyst",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Data exploration",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini in Sheets",
+       "logos": [
+        {
+         "src": "googlesheets.svg",
+         "alt": "Google Sheets"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "feature": "Create Word, Excel and PowerPoint files",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "File creation",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Office file creation",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Built into Office apps",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Deliverables",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Limited",
+       "label": "Google Docs and Slides",
+       "logos": [
+        {
+         "src": "googledocs.svg",
+         "alt": "Google Docs"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "feature": "Live dashboards",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude Data",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Limited",
+       "label": "Interactive charts",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Limited",
+       "label": "Power BI (separate)",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Quick Sight dashboards",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Limited",
+       "label": "Looker (separate)",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-create",
+   "name": "Create",
+   "rows": [
+    {
+     "feature": "Side-by-side editor",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Artifacts",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Canvas",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Pages",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Preview",
+       "label": "Quick Docs",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Canvas",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Build small apps without code",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Interactive artifacts",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Sites",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "App Builder agent",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Preview",
+       "label": "Quick Apps",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Canvas apps",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Presentations",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude Slides",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "PowerPoint files",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot in PowerPoint",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Branded decks",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Canvas slides",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Image generation",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Images 2.6",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Create",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Nano Banana",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Video generation",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Preview",
+       "label": "Claude Motion animations",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Sora",
+       "logos": [
+        {
+         "src": "sora.png",
+         "alt": "Sora"
+        }
+       ]
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Create",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Veo and Gemini Omni",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-agents",
+   "name": "Agents and automation",
+   "rows": [
+    {
+     "feature": "Agent that browses websites",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude in Chrome",
+       "logos": [
+        {
+         "src": "googlechrome.svg",
+         "alt": "Chrome"
+        }
+       ]
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Agent mode",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Mode in Edge",
+       "logos": [
+        {
+         "src": "edge.png",
+         "alt": "Edge"
+        }
+       ]
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Limited",
+       "label": "Quick Automate (Enterprise)",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Preview",
+       "label": "Chrome auto browse",
+       "logos": [
+        {
+         "src": "googlechrome.svg",
+         "alt": "Chrome"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "feature": "Long-running work agent",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Cowork",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "ChatGPT Work",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Cowork",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Always-on cloud agents",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Preview",
+       "label": "Gemini Spark",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Scheduled tasks",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Scheduled tasks",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Scheduled tasks",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Scheduled prompts",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Scheduled cloud agents",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Tasks in Gemini",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "No-code workflow builder",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Limited",
+       "label": "AgentKit (developers)",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot Studio",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Quick Flows",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Workspace Studio",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Custom assistants",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Skills and plugins",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Custom GPTs",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Agent Builder",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Custom chat agents",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gems",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Reusable skills",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Agent Skills",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Skills",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Limited",
+       "label": "Custom skills in PowerPoint",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Skills catalog",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Skills in Gemini",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Store of ready-made agents",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Plugin directory",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "GPT Store",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Agent Store",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Agent publishing",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Preview",
+       "label": "Agent marketplace",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-integrations",
+   "name": "Connections",
+   "rows": [
+    {
+     "feature": "Microsoft 365",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Microsoft 365 connector",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Connectors",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Built in",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Microsoft 365 extensions",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Microsoft 365 data store",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Google Workspace",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Google Workspace connectors",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Connectors",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Google Drive connector",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Connectors",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Built in",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Other work apps",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "1,100+ connectors",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Connectors and apps",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot connectors",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Connectors",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Enterprise data stores",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Custom MCP connectors",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "MCP connector",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Custom MCP connectors",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Custom MCP connectors",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "MCP actions",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Custom MCP data stores",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Works inside Word, Excel and PowerPoint",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude for Office",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Built in",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Microsoft 365 extensions",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Browser extension",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude in Chrome",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Browser extension",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Copilot in Edge",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Chrome, Edge and Firefox",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini in Chrome",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-surfaces",
+   "name": "Apps",
+   "rows": [
+    {
+     "feature": "Desktop and mobile apps",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Mac, Windows and mobile",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Mac, Windows and mobile",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Microsoft 365 Copilot app",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Mac, Windows and mobile",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Mac, Windows and mobile",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-coding",
+   "name": "Coding",
+   "rows": [
+    {
+     "feature": "Coding agent",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude Code",
+       "logos": [
+        {
+         "src": "claudecode.svg",
+         "alt": "Claude Code"
+        }
+       ]
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Codex",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Limited",
+       "label": "GitHub Copilot (separate)",
+       "logos": [
+        {
+         "src": "githubcopilot.svg",
+         "alt": "GitHub Copilot"
+        }
+       ]
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Limited",
+       "label": "Kiro handoff (separate)",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Jules and Antigravity",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Works in your code editor",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "VS Code and JetBrains",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Codex IDE extension",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Limited",
+       "label": "GitHub Copilot (separate)",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Limited",
+       "label": "Kiro (separate)",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Gemini Code Assist",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-health",
+   "name": "Healthcare",
+   "rows": [
+    {
+     "feature": "HIPAA BAA",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "HIPAA-ready Enterprise",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Enterprise and Healthcare",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Microsoft BAA",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "AWS BAA",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Workspace BAA",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Healthcare edition",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Claude for Healthcare",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "ChatGPT for Healthcare",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Limited",
+       "label": "Dragon Copilot (separate)",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Limited",
+       "label": "AWS health services (separate)",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Limited",
+       "label": "MedGemma (developers)",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Medical literature search",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "PubMed connector",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Clinical search with citations",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Clinical trials search",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "ClinicalTrials.gov connector",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Preview",
+       "label": "Clinical Trials data store",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Ambient clinical notes",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Limited",
+       "label": "Build on the Claude API",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Dragon Copilot",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Limited",
+       "label": "AWS HealthScribe (API)",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Medical coding and prior auth",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Coding and prior-auth skills",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Prior-auth templates",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Dragon Copilot coding",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Limited",
+       "label": "Comprehend Medical (API)",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Works inside Epic",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Dragon Copilot in Epic",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f-security",
+   "name": "Security and admin",
+   "rows": [
+    {
+     "feature": "No training on your data",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Commercial plans",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Business and Enterprise",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Enterprise Data Protection",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "All plans",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Workspace and Enterprise",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Single sign-on and SCIM",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "SSO and SCIM",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "SAML SSO and SCIM",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Microsoft Entra ID",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "SSO with your identity provider",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Google identity",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Audit logs and eDiscovery",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Audit logs and Compliance API",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Audit logs and Compliance API",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Microsoft Purview",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Not found",
+       "label": "",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Vault and eDiscovery",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Data loss prevention",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Limited",
+       "label": "Inference hooks",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Limited",
+       "label": "DLP tools via Compliance API",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Purview DLP and labels",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Purview DLP",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Workspace DLP",
+       "logos": []
+      }
+     ]
+    },
+    {
+     "feature": "Choose where data is stored",
+     "cells": [
+      {
+       "ai": "Claude",
+       "status": "Available",
+       "label": "Data residency",
+       "logos": []
+      },
+      {
+       "ai": "ChatGPT",
+       "status": "Available",
+       "label": "Data residency",
+       "logos": []
+      },
+      {
+       "ai": "Copilot",
+       "status": "Available",
+       "label": "Microsoft data residency",
+       "logos": []
+      },
+      {
+       "ai": "AWS Quick",
+       "status": "Available",
+       "label": "Region selection",
+       "logos": []
+      },
+      {
+       "ai": "Gemini",
+       "status": "Available",
+       "label": "Data regions",
+       "logos": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prices": [
+  {
+   "row": "Free",
+   "cells": [
+    {
+     "price": "$0",
+     "note": "Sonnet and Haiku, memory, web search"
+    },
+    {
+     "price": "$0",
+     "note": "Luna model, shows ads"
+    },
+    {
+     "price": "Included",
+     "note": "Copilot Chat with eligible Microsoft 365 plans"
+    },
+    {
+     "price": "$0",
+     "note": "One person, 1 GB index"
+    },
+    {
+     "price": "$0",
+     "note": "Gemini 4 Hydrogen and Deep Research"
+    }
+   ]
+  },
+  {
+   "row": "Individual",
+   "cells": [
+    {
+     "price": "$20/mo",
+     "note": "Pro: Opus, Research, Claude Code, Cowork"
+    },
+    {
+     "price": "$20/mo",
+     "note": "Plus: newer models, deep research, Codex"
+    },
+    {
+     "price": "—",
+     "note": "Sold to organizations"
+    },
+    {
+     "price": "$25/mo",
+     "note": "Plus, $20 billed yearly"
+    },
+    {
+     "price": "$19.99/mo",
+     "note": "Google AI Pro: Gemini 4 Neon"
+    }
+   ]
+  },
+  {
+   "row": "Power user",
+   "cells": [
+    {
+     "price": "$100–$200/mo",
+     "note": "Max and Ultra"
+    },
+    {
+     "price": "$100–$500/mo",
+     "note": "Pro 100, 200 and 500"
+    },
+    {
+     "price": "—",
+     "note": "Not offered"
+    },
+    {
+     "price": "$125/mo",
+     "note": "Max, $100 billed yearly"
+    },
+    {
+     "price": "$99.99–$199.99/mo",
+     "note": "Google AI Ultra: Gemini 4 Carbon"
+    }
+   ]
+  },
+  {
+   "row": "Team seat",
+   "cells": [
+    {
+     "price": "$25/seat",
+     "note": "Team, $20 billed yearly, 2–150 people"
+    },
+    {
+     "price": "$25/seat",
+     "note": "Business, $20 billed yearly"
+    },
+    {
+     "price": "$21/user",
+     "note": "Copilot Business, $18 promo to Dec 31"
+    },
+    {
+     "price": "$20/user + $250/mo",
+     "note": "Professional; Essentials is $3/user"
+    },
+    {
+     "price": "$21/seat",
+     "note": "Gemini Enterprise Business, billed yearly"
+    }
+   ]
+  },
+  {
+   "row": "Enterprise",
+   "cells": [
+    {
+     "price": "$20/seat + usage",
+     "note": "Usage at API rates, 20-seat minimum"
+    },
+    {
+     "price": "Contact sales",
+     "note": "Shared credit pool, no per-seat caps"
+    },
+    {
+     "price": "$30/user",
+     "note": "Add-on for E3/E5; E7 bundle is $99"
+    },
+    {
+     "price": "$40/user + $250/mo",
+     "note": "Adds Quick Automate and Quick Sight authoring"
+    },
+    {
+     "price": "From $30/seat",
+     "note": "Gemini Enterprise Standard and Plus"
+    }
+   ]
+  },
+  {
+   "row": "HIPAA route",
+   "cells": [
+    {
+     "price": "Enterprise",
+     "note": "HIPAA-ready Enterprise with a BAA"
+    },
+    {
+     "price": "Enterprise or Healthcare",
+     "note": "BAA; ChatGPT for Clinicians is free"
+    },
+    {
+     "price": "Enterprise agreement",
+     "note": "Microsoft BAA in the Product Terms"
+    },
+    {
+     "price": "Organization plans",
+     "note": "With an AWS BAA"
+    },
+    {
+     "price": "Workspace or Enterprise",
+     "note": "Google BAA; consumer Gemini isn't covered"
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "text": "Scores from Artificial Analysis (Nov 23, 2026; Ergo Dec 2), Vals AI (Nov 16) and Arena (Nov 11). Features and prices from each vendor's docs, linked on each AI's page.",
+  "links": [
+   {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "label": "Artificial Analysis leaderboard"
+   },
+   {
+    "url": "https://www.vals.ai/benchmarks/vals_index",
+    "label": "Vals Index"
+   },
+   {
+    "url": "https://arena.ai/leaderboard/text",
+    "label": "Arena text leaderboard"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+    "label": "Microsoft 365 Copilot release notes"
+   },
+   {
+    "url": "https://aws.amazon.com/quick/faqs/",
+    "label": "AWS Quick FAQs"
+   }
+  ]
+ },
+ "updated": "Dec 2, 2026"
+}

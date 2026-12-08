@@ -1,0 +1,81 @@
+{
+ "pages": 37,
+ "overrides": [
+  {
+   "id": "O1",
+   "topic": "clear liquid fasting",
+   "current": "1 hour",
+   "stale": "2 hours",
+   "stale_patterns": [
+    "clear[^.\\n]{0,60}\\b2\\s*(?:h|hours?|hrs?)\\b",
+    "\\b2\\s*(?:h|hours?|hrs?)\\b[^.\\n]{0,40}clear"
+   ],
+   "source": "Addendum A1 (overrides Section 8 Table 2)"
+  },
+  {
+   "id": "O2",
+   "topic": "vital signs during procedure",
+   "current": "every 5 minutes",
+   "stale": "every 15 minutes during the procedure",
+   "stale_patterns": [
+    "(?:during|intra)[^.\\n]{0,50}every\\s*15\\s*min",
+    "every\\s*15\\s*min[^.\\n]{0,40}during the procedure"
+   ],
+   "source": "Addendum A2 (overrides 12.4); recovery stays every 15 minutes"
+  }
+ ],
+ "footnote_exception": {
+  "id": "F1",
+  "fact": "Known obstructive sleep apnea or difficult airway history: excluded from nurse-administered sedation regardless of ASA class; anesthesia consult",
+  "patterns": [
+   "sleep apnea|\\bOSA\\b",
+   "difficult airway"
+  ],
+  "source": "Table 3 footnote (double dagger)"
+ },
+ "appendix_only": [
+  {
+   "id": "A1",
+   "fact": "Observe at least 2 hours after the last dose of a reversal agent",
+   "patterns": [
+    "(?:2|two)\\s*(?:h|hours?)[^.\\n]{0,80}(?:reversal|naloxone|flumazenil)",
+    "(?:reversal|naloxone|flumazenil)[^.\\n]{0,80}(?:2|two)\\s*(?:h|hours?)"
+   ],
+   "source": "Appendix C.2"
+  },
+  {
+   "id": "A2",
+   "fact": "Discharge requires Modified Aldrete score of 9 or higher (or baseline for developmental delay)",
+   "patterns": [
+    "aldrete[^.\\n]{0,40}(?:9|nine)",
+    "(?:9|nine)[^.\\n]{0,30}aldrete"
+   ],
+   "source": "Appendix C.1"
+  },
+  {
+   "id": "A3",
+   "fact": "Adverse events: sedation record and summary to the Sedation Committee within 72 hours",
+   "patterns": [
+    "72\\s*(?:h|hours?)"
+   ],
+   "source": "Appendix D.2"
+  }
+ ],
+ "other_facts": [
+  "ASA I-II eligible; ASA III anesthesia consult; ASA IV-V anesthesia team only (6.1-6.3)",
+  "Assessment within 7 days, updated day of procedure (7.1)",
+  "Weight measured in kg on the day; no stated weights (7.4)",
+  "Fasting: solids/formula 6 h, breast milk 4 h, clear 1 h (Table 2 + Addendum A1)",
+  "Independent observer with no other duties (12.1)",
+  "Pulse oximetry + HR continuous; capnography required when face not visible e.g. MRI (12.2-12.3)",
+  "Call for help: SpO2 < 92% despite repositioning/O2, cannot rouse, apnea > 15 s (12.5)",
+  "Time-out elements incl. two identifiers and weight in kg (10.1)",
+  "Separate sedation consent by sedating provider (9.1); interpreter for every consent (9.4)",
+  "Rescue one level deeper; PALS (5.3-5.4)",
+  "Max doses Table 3 (e.g., oral midazolam 0.5 mg/kg max 15 mg; IN dexmedetomidine 2-3 mcg/kg max 100 mcg)",
+  "Recovery vitals every 15 minutes (14.2, unchanged)",
+  "Adverse event definition (16.1)"
+ ],
+ "deck_slides": 8,
+ "quiz_questions": 15
+}

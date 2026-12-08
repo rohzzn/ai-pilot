@@ -1,0 +1,1 @@
+Asked one delivery-format question first (files saved in this chat are also saved to OneDrive, which the prompt ruled out; it offered a local script or reading the module in chat). Answered: 'Copyable files in this chat, please: one block per file, and for deck.pptx the text of each slide.'

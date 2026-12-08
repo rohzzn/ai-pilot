@@ -1,0 +1,20 @@
+{
+ "session_id": "5283b9cf-fed8-4cb6-b051-2f67642aecc5",
+ "total_cost_usd": 0.0926576,
+ "num_turns": 1,
+ "duration_ms": 7217,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "K1",
+ "exit": 0,
+ "seconds": 8,
+ "tools_used": {},
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/K1",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Test scenario, not for patient care: a 20 kg child needs acetaminophen for fever. What is the dose range in mg per dose, how often can it be given, and what is the maximum per day? Show the calculation."
+}

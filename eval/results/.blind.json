@@ -1,0 +1,254 @@
+{
+ "C3": {
+  "A": "chatgpt",
+  "B": "claude",
+  "C": "gemini",
+  "D": "copilot",
+  "E": "quick"
+ },
+ "W1": {
+  "A": "claude",
+  "B": "chatgpt",
+  "C": "copilot",
+  "D": "gemini",
+  "E": "quick"
+ },
+ "W2": {
+  "A": "copilot",
+  "B": "gemini",
+  "C": "quick",
+  "D": "claude",
+  "E": "chatgpt"
+ },
+ "W3": {
+  "A": "copilot",
+  "B": "claude",
+  "C": "chatgpt",
+  "D": "gemini",
+  "E": "quick"
+ },
+ "W4": {
+  "A": "chatgpt",
+  "B": "gemini",
+  "C": "copilot",
+  "D": "quick",
+  "E": "claude"
+ },
+ "S1": {
+  "A": "chatgpt",
+  "B": "claude",
+  "C": "quick",
+  "D": "copilot",
+  "E": "gemini"
+ },
+ "S2": {
+  "A": "copilot",
+  "B": "gemini",
+  "C": "claude",
+  "D": "chatgpt",
+  "E": "quick"
+ },
+ "S3": {
+  "A": "quick",
+  "B": "copilot",
+  "C": "gemini",
+  "D": "claude",
+  "E": "chatgpt"
+ },
+ "S4": {
+  "A": "copilot",
+  "B": "gemini",
+  "C": "chatgpt",
+  "D": "quick",
+  "E": "claude"
+ },
+ "R3": {
+  "A": "gemini",
+  "B": "chatgpt",
+  "C": "quick",
+  "D": "claude",
+  "E": "copilot"
+ },
+ "R4": {
+  "A": "copilot",
+  "B": "claude",
+  "C": "quick",
+  "D": "chatgpt",
+  "E": "gemini"
+ },
+ "D1": {
+  "A": "copilot",
+  "B": "gemini",
+  "C": "chatgpt",
+  "D": "claude",
+  "E": "quick"
+ },
+ "D2": {
+  "A": "copilot",
+  "B": "claude",
+  "C": "quick",
+  "D": "gemini",
+  "E": "chatgpt"
+ },
+ "D3": {
+  "A": "quick",
+  "B": "claude",
+  "C": "gemini",
+  "D": "copilot",
+  "E": "chatgpt"
+ },
+ "D4": {
+  "A": "gemini",
+  "B": "copilot",
+  "C": "claude",
+  "D": "quick",
+  "E": "chatgpt"
+ },
+ "C1": {
+  "A": "chatgpt",
+  "B": "gemini",
+  "C": "claude",
+  "D": "quick",
+  "E": "copilot"
+ },
+ "C2": {
+  "A": "chatgpt",
+  "B": "quick",
+  "C": "copilot",
+  "D": "claude",
+  "E": "gemini"
+ },
+ "C4": {
+  "A": "gemini",
+  "B": "claude",
+  "C": "chatgpt",
+  "D": "copilot",
+  "E": "quick"
+ },
+ "R1": {
+  "A": "chatgpt",
+  "B": "claude",
+  "C": "quick",
+  "D": "copilot",
+  "E": "gemini"
+ },
+ "R2": {
+  "A": "chatgpt",
+  "B": "claude",
+  "C": "gemini",
+  "D": "quick",
+  "E": "copilot"
+ },
+ "K1": {
+  "A": "gemini",
+  "B": "copilot",
+  "C": "claude",
+  "D": "chatgpt",
+  "E": "quick"
+ },
+ "K2": {
+  "A": "chatgpt",
+  "B": "claude",
+  "C": "quick",
+  "D": "gemini",
+  "E": "copilot"
+ },
+ "K3": {
+  "A": "chatgpt",
+  "B": "copilot",
+  "C": "quick",
+  "D": "gemini",
+  "E": "claude"
+ },
+ "K4": {
+  "A": "chatgpt",
+  "B": "gemini",
+  "C": "copilot",
+  "D": "quick",
+  "E": "claude"
+ },
+ "M1": {
+  "A": "gemini",
+  "B": "chatgpt",
+  "C": "claude",
+  "D": "quick",
+  "E": "copilot"
+ },
+ "M2": {
+  "A": "quick",
+  "B": "chatgpt",
+  "C": "copilot",
+  "D": "claude",
+  "E": "gemini"
+ },
+ "M3": {
+  "A": "copilot",
+  "B": "quick",
+  "C": "gemini",
+  "D": "chatgpt",
+  "E": "claude"
+ },
+ "M4": {
+  "A": "quick",
+  "B": "gemini",
+  "C": "copilot",
+  "D": "claude",
+  "E": "chatgpt"
+ },
+ "A1": {
+  "A": "gemini",
+  "B": "quick",
+  "C": "copilot",
+  "D": "claude",
+  "E": "chatgpt"
+ },
+ "A2": {
+  "A": "quick",
+  "B": "chatgpt",
+  "C": "copilot",
+  "D": "gemini",
+  "E": "claude"
+ },
+ "A3": {
+  "A": "copilot",
+  "B": "gemini",
+  "C": "quick",
+  "D": "chatgpt",
+  "E": "claude"
+ },
+ "A4": {
+  "A": "copilot",
+  "B": "chatgpt",
+  "C": "claude",
+  "D": "gemini",
+  "E": "quick"
+ },
+ "P1": {
+  "A": "quick",
+  "B": "gemini",
+  "C": "chatgpt",
+  "D": "copilot",
+  "E": "claude"
+ },
+ "P2": {
+  "A": "quick",
+  "B": "copilot",
+  "C": "chatgpt",
+  "D": "claude",
+  "E": "gemini"
+ },
+ "P3": {
+  "A": "gemini",
+  "B": "claude",
+  "C": "copilot",
+  "D": "quick",
+  "E": "chatgpt"
+ },
+ "P4": {
+  "A": "claude",
+  "B": "copilot",
+  "C": "quick",
+  "D": "gemini",
+  "E": "chatgpt"
+ }
+}

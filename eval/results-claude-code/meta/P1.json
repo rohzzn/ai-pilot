@@ -1,0 +1,26 @@
+{
+ "session_id": "cb1180c1-7e1f-4865-86a7-1c2b21103c22",
+ "total_cost_usd": 0.34426199999999996,
+ "num_turns": 5,
+ "duration_ms": 43957,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "P1",
+ "exit": 0,
+ "seconds": 45,
+ "tools_used": {
+  "Read": 1,
+  "Write": 1,
+  "Bash": 2
+ },
+ "artifacts": [
+  "clinical_note_deidentified.txt"
+ ],
+ "cwd": "/Users/tester/2026/pilot-claude-code/P1",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: clinical_note_synthetic.txt (in the current folder).\n\nRemove all HIPAA Safe Harbor identifiers from this synthetic note. Replace each one with a tag such as [NAME] or [DATE], keep all clinical details, and then list everything you removed."
+}

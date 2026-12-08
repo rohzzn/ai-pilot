@@ -1,0 +1,5 @@
+payer_code,payer,claim_lines,billed_total,remittance_rows,paid_total_as_remitted,patient_responsibility_total
+A,Buckeye Health Plan,56839,15959794.00,57410,4949148.94,371855.98
+B,Tristate Medicaid Partners,51210,14300447.96,51759,4124754.43,0.00
+C,Summit Commercial PPO,41951,11806687.70,42425,7477563.03,423044.05
+ALL,All payers,150000,42066929.66,151594,16551466.40,794900.03

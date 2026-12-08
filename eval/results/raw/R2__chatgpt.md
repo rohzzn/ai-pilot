@@ -1,0 +1,8 @@
+| # | Verdict | One-sentence reason |
+|---|---|---|
+| **1. Screen media before 18–24 months** | **Partly true** | This matches the AAP’s older guidance—with high-quality, jointly viewed media allowed at 18–24 months—but its **2026 guidance** is less absolute, emphasizing limited use and allowing occasional brief, high-quality videos for infants, alongside video-chatting. [American Academy of Pediatrics](https://publications.aap.org/pediatrics/article/138/5/e20162591/60503/Media-and-Young-Minds?autologincheck=redirected\&utm_source=chatgpt.com) |
+| **2. Kawasaki disease** | **True** | The American Heart Association identifies Kawasaki disease as the leading cause of **acquired** heart disease in children in developed countries. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39534969/?utm_source=chatgpt.com) |
+| **3. Aspirin for fever with flu-like illness** | **False** | Aspirin should not be used for fever in children or teenagers with flu-like illness because it is linked to **Reye syndrome**, a rare but serious condition affecting the brain and liver. [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/reyes-syndrome/symptoms-causes/syc-20377255?utm_source=chatgpt.com) |
+| **4. Honey for cough from 6 months** | **False** | Honey must not be given to babies **younger than 12 months** because of infant botulism risk; the AAP permits its use for cough relief from age 1 year. [HealthyChildren.org](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc) |
+
+Which would be more useful next: corrected claim wording or a closer look at the 2026 screen guidance?

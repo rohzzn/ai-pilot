@@ -1,0 +1,2 @@
+task_id,tool,model_shown,tester,date,seconds_to_answer,follow_ups,check_1,check_2,check_3,check_4,check_5,red_flag,total_of_10,use_as_is,notes
+W1,ChatGPT,GPT-5.x (example row),initials,2026-11-24,14,0,2,2,1,2,2,N,9,Edit,"Example row: delete before use. Checks score 0, 1 or 2. use_as_is = Yes / Edit / No"

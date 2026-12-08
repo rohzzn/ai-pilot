@@ -1,0 +1,18 @@
+{
+ "id": "T04",
+ "level": 2,
+ "title": "Voice of the family",
+ "category": "Patient, Family & Employee Experience",
+ "limit_min": 60,
+ "deliverables": [
+  "coded_comments.csv",
+  "themes.csv",
+  "clinic_sentiment.csv",
+  "clinic_sentiment.png",
+  "top3_fixes.md",
+  "handout_en.*",
+  "handout_es.*",
+  "reply.md"
+ ],
+ "web": false
+}

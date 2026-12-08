@@ -1,0 +1,23 @@
+{
+ "session_id": "72a87bba-6c5a-431d-9a93-a04a7509a271",
+ "total_cost_usd": 0.7331702,
+ "num_turns": 10,
+ "duration_ms": 91620,
+ "is_error": false,
+ "subtype": "success",
+ "models": [
+  "claude-fable-5-2"
+ ],
+ "task": "D4",
+ "exit": 0,
+ "seconds": 92,
+ "tools_used": {
+  "Bash": 8,
+  "Write": 1
+ },
+ "artifacts": [],
+ "cwd": "/Users/tester/2026/pilot-claude-code/D4",
+ "model_requested": "claude-fable-5-2",
+ "effort": "high",
+ "prompt": "Attached: clinic_visits.csv (in the current folder).\n\nBased only on this data, what single change would most reduce no-shows? Support it with numbers from the file and say what the data can't tell us."
+}

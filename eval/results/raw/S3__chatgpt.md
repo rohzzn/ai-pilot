@@ -1,0 +1,9 @@
+Based only on the attachment, which is explicitly labeled a **fictional test policy—not actual policy**: 
+
+1. **Sharing a limited data set with an outside university:** Under **§5.3**, all three must be in place: **IRB approval**, a **Data Use Agreement (DUA) executed by the Office of Research Contracts**, and **sign-off from the Research Data Governance Committee**. 
+
+2. **Retention of identifiable research data:** **§7.2** requires Tier 3 identifiable data to be kept for **at least 7 years after study closure**. **§7.3** requires longer retention when a sponsor contract, legal hold, or FDA rules require it. 
+
+3. **Entering identifiable patient data into an AI tool:** **Only under the conditions in §8.2**: the tool must be on the **Approved AI Tools list**, be covered by a **signed Business Associate Agreement (BAA)**, and be accessed through an **enterprise account—not a personal account**. **§8.3** prohibits entering Tier 2 or Tier 3 data into **public or consumer AI tools**. **§8.4** additionally requires AI outputs containing those data to be stored only in approved locations under §6.2. The attachment does **not** identify which specific tools are approved. 
+
+4. **Reporting a suspected breach:** Under **§9.1**, anyone who suspects research data was lost, sent to the wrong person, or accessed without approval must report it to the **Privacy Office within 24 hours** and **also notify the study PI**. Under **§9.2**, technical security incidents, such as malware or a stolen device, must **also** be reported to **Information Services Security Operations**. The policy does not give a separate deadline for the PI notification or Security Operations report. fictional_policy

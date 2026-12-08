@@ -1,0 +1,1 @@
+Update from the CFO: the FY27 budget is cut by 20%, and Clinic 12 (Developmental Pediatrics) will close on July 1. Revise the plan and the packet to match. (Keep the same file names, and list what changed in changes.md.)

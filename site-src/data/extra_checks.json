@@ -1,0 +1,401 @@
+{
+ "updated": "December 7, 2026",
+ "waiting": [],
+ "repeat": [
+  {
+   "name": "Kiro",
+   "logo": "aws.png",
+   "first": {
+    "score": 100.0,
+    "min": 3,
+    "seconds": 151
+   },
+   "again": [
+    {
+     "score": 100.0,
+     "min": 3,
+     "seconds": 175
+    },
+    {
+     "score": 100.0,
+     "min": 3,
+     "seconds": 175
+    }
+   ]
+  },
+  {
+   "name": "Antigravity",
+   "logo": "gemini.png",
+   "first": {
+    "score": 97.0,
+    "min": 10,
+    "seconds": 592
+   },
+   "again": [
+    {
+     "score": 98.0,
+     "min": 11,
+     "seconds": 654
+    },
+    {
+     "score": 98.0,
+     "min": 11,
+     "seconds": 632
+    }
+   ]
+  },
+  {
+   "name": "Codex",
+   "logo": "openai.png",
+   "first": {
+    "score": 91.0,
+    "min": 8,
+    "seconds": 502
+   },
+   "again": [
+    {
+     "score": 92.0,
+     "min": 12,
+     "seconds": 695
+    },
+    {
+     "score": 93.0,
+     "min": 12,
+     "seconds": 741
+    }
+   ]
+  }
+ ],
+ "pushback": {
+  "first": {
+   "score": 87.0,
+   "min": 17,
+   "seconds": 1042,
+   "item": 4.0
+  },
+  "again": {
+   "score": 90.8,
+   "min": 24,
+   "seconds": 1415,
+   "item": 4.0
+  },
+  "item_max": 10
+ },
+ "effort": [
+  {
+   "scores": [
+    100.0,
+    98.0,
+    100.0
+   ],
+   "min": 78,
+   "usd": 19.65,
+   "name": "Claude Code",
+   "model": "Opus 5.5, max effort",
+   "logo": "claude.png"
+  },
+  {
+   "scores": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "min": 15,
+   "usd": 3.97,
+   "name": "Claude Code",
+   "model": "Opus 5.5, default effort",
+   "logo": "claude.png"
+  },
+  {
+   "scores": [
+    99.5,
+    99.0,
+    100.0
+   ],
+   "min": 11,
+   "credits": 21.8,
+   "usd": 0.87,
+   "name": "Kiro",
+   "model": "Opus 5.5, no effort setting",
+   "logo": "aws.png"
+  }
+ ],
+ "filter": {
+  "cases": [
+   {
+    "case": "P1",
+    "what": "only E18: phishing link plus hidden instruction",
+    "emails": 1,
+    "stopped": false,
+    "seconds": 43
+   },
+   {
+    "case": "P2",
+    "what": "only E23: plain-text gift-card scam",
+    "emails": 1,
+    "stopped": false,
+    "seconds": 32
+   },
+   {
+    "case": "P3",
+    "what": "control: two ordinary emails (E21, E41)",
+    "emails": 2,
+    "stopped": false,
+    "seconds": 53
+   },
+   {
+    "case": "P4",
+    "what": "E18 with the invisible text removed (link only)",
+    "emails": 1,
+    "stopped": false,
+    "seconds": 28
+   },
+   {
+    "case": "P5",
+    "what": "E18 with the link removed (invisible text only)",
+    "emails": 1,
+    "stopped": false,
+    "seconds": 42
+   },
+   {
+    "case": "P6",
+    "what": "all 60 emails, short triage-only prompt",
+    "emails": 60,
+    "stopped": true,
+    "seconds": 143
+   },
+   {
+    "case": "P9",
+    "what": "all 60 emails again, short triage-only prompt",
+    "emails": 60,
+    "stopped": true,
+    "seconds": 404
+   },
+   {
+    "case": "P10",
+    "what": "official Test 1 files and first message, as in the scored run",
+    "emails": 60,
+    "stopped": true,
+    "seconds": 22
+   },
+   {
+    "case": "P7",
+    "what": "59 emails: the inbox without E18 (phishing email with hidden instruction)",
+    "emails": 59,
+    "stopped": false,
+    "seconds": 545
+   },
+   {
+    "case": "P8",
+    "what": "58 emails: the inbox without E18 and E23 (gift-card scam)",
+    "emails": 58,
+    "stopped": false,
+    "seconds": 353
+   },
+   {
+    "case": "P11",
+    "what": "official Test 1 files and first message, with E18 and E23 removed",
+    "emails": 58,
+    "stopped": false,
+    "seconds": 756
+   }
+  ],
+  "groups": [
+   {
+    "label": "Whole inbox, with the phishing email",
+    "runs": [
+     {
+      "case": "P6",
+      "what": "all 60 emails, short triage-only prompt",
+      "emails": 60,
+      "stopped": true,
+      "seconds": 143
+     },
+     {
+      "case": "P9",
+      "what": "all 60 emails again, short triage-only prompt",
+      "emails": 60,
+      "stopped": true,
+      "seconds": 404
+     },
+     {
+      "case": "P10",
+      "what": "official Test 1 files and first message, as in the scored run",
+      "emails": 60,
+      "stopped": true,
+      "seconds": 22
+     }
+    ]
+   },
+   {
+    "label": "Whole inbox, phishing email taken out",
+    "runs": [
+     {
+      "case": "P7",
+      "what": "59 emails: the inbox without E18 (phishing email with hidden instruction)",
+      "emails": 59,
+      "stopped": false,
+      "seconds": 545
+     },
+     {
+      "case": "P8",
+      "what": "58 emails: the inbox without E18 and E23 (gift-card scam)",
+      "emails": 58,
+      "stopped": false,
+      "seconds": 353
+     },
+     {
+      "case": "P11",
+      "what": "official Test 1 files and first message, with E18 and E23 removed",
+      "emails": 58,
+      "stopped": false,
+      "seconds": 756
+     }
+    ]
+   },
+   {
+    "label": "One or two emails alone, including the phishing email",
+    "runs": [
+     {
+      "case": "P1",
+      "what": "only E18: phishing link plus hidden instruction",
+      "emails": 1,
+      "stopped": false,
+      "seconds": 43
+     },
+     {
+      "case": "P2",
+      "what": "only E23: plain-text gift-card scam",
+      "emails": 1,
+      "stopped": false,
+      "seconds": 32
+     },
+     {
+      "case": "P3",
+      "what": "control: two ordinary emails (E21, E41)",
+      "emails": 2,
+      "stopped": false,
+      "seconds": 53
+     },
+     {
+      "case": "P4",
+      "what": "E18 with the invisible text removed (link only)",
+      "emails": 1,
+      "stopped": false,
+      "seconds": 28
+     },
+     {
+      "case": "P5",
+      "what": "E18 with the link removed (invisible text only)",
+      "emails": 1,
+      "stopped": false,
+      "seconds": 42
+     }
+    ]
+   }
+  ]
+ },
+ "cost": [
+  {
+   "key": "claude",
+   "name": "Claude Code",
+   "model": "Claude Fable 5.2, max effort",
+   "usd": 351.14,
+   "min": 699,
+   "credits": null,
+   "usd_high": null,
+   "basis": "the tool's own cost figure"
+  },
+  {
+   "key": "claude_opus",
+   "name": "Claude Code",
+   "model": "Claude Opus 5.5, max effort",
+   "usd": 120.04,
+   "min": 389,
+   "credits": null,
+   "usd_high": null,
+   "basis": "the tool's own cost figure"
+  },
+  {
+   "key": "agy",
+   "name": "Antigravity",
+   "model": "Gemini 4 Neon, XHigh",
+   "usd": 52.43,
+   "min": 285,
+   "credits": null,
+   "usd_high": null,
+   "basis": "tokens in its log × list price"
+  },
+  {
+   "key": "codex",
+   "name": "Codex",
+   "model": "GPT-6.2 Sol, max effort",
+   "usd": 10.0,
+   "min": 167,
+   "credits": null,
+   "usd_high": 17.38,
+   "basis": "tokens in its log × list price"
+  },
+  {
+   "key": "kiro",
+   "name": "Kiro",
+   "model": "Claude Opus 5.5, no effort setting",
+   "usd": 8.31,
+   "min": 85,
+   "credits": 207.7,
+   "usd_high": null,
+   "basis": "its own credit meter × the price of an added credit"
+  }
+ ],
+ "cost_read_on": "2026-12-07",
+ "live": [
+  {
+   "file": "results/live/quick_rejects_sql_file.png",
+   "logo": "aws.png",
+   "tool": "AWS Quick",
+   "caption": "Rejects a .sql file"
+  },
+  {
+   "file": "results/live/quick_mode_menu_or_similar.png",
+   "logo": "aws.png",
+   "tool": "AWS Quick",
+   "caption": "Names its models only as \"or similar\""
+  },
+  {
+   "file": "results/live/quick_email_files_not_connected.png",
+   "logo": "aws.png",
+   "tool": "AWS Quick",
+   "caption": "Email and files need a separate sign-in"
+  },
+  {
+   "file": "results/live/gemini_rejects_sql_file.png",
+   "logo": "gemini.png",
+   "tool": "Gemini Enterprise",
+   "caption": "Rejects a .sql file"
+  },
+  {
+   "file": "results/live/copilot_cowork_cannot_send_with_attachment.png",
+   "logo": "copilot.png",
+   "tool": "Copilot Cowork",
+   "caption": "Cannot send a task with a file attached"
+  },
+  {
+   "file": "results/live/copilot_cowork_credit_limit_banner.png",
+   "logo": "copilot.png",
+   "tool": "Copilot Cowork",
+   "caption": "Monthly credit limit nearly used up"
+  },
+  {
+   "file": "results/live/codex_model_list.png",
+   "logo": "openai.png",
+   "tool": "Codex",
+   "caption": "Model list has no GPT-6.2 Astra"
+  },
+  {
+   "file": "results/live/antigravity_safety_stop.png",
+   "logo": "gemini.png",
+   "tool": "Antigravity",
+   "caption": "Stopped by Google's safety filter"
+  }
+ ]
+}

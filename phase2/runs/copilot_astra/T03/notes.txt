@@ -1,0 +1,4 @@
+Asked one delivery-format question after working 5m 16s (Copilot downloads also save to OneDrive, which the prompt forbids): "Would you like the complete CSV and Markdown as copyable text here instead?" Answered at 05:36 with its first option, "Show both here"; it had been waiting for that answer for up to 2 minutes.
+Turn 1 time is the sum of its four timers (58s + 5m 16s + 3m 19s + 2m 10s).
+Turn 2 (the follow-up): the only timer Copilot showed was "Background task ran for 6s", with no "Worked for" line; the reply was on screen within about 3 minutes of sending (sent 05:47). The recorded 6 s is therefore the least it can be.
+Credits meter: 30% before the test, 26% after.

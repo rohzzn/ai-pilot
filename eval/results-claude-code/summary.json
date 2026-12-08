@@ -1,0 +1,146 @@
+{
+ "overall": 88.0,
+ "overall_exact": 88.0,
+ "dims": {
+  "quality": 9.7,
+  "useful": 9.7,
+  "fit": 4.0,
+  "security": 9.2,
+  "cost": 10.0
+ },
+ "dims_exact": {
+  "quality": 9.6875,
+  "useful": 9.6875,
+  "fit": 4.0,
+  "security": 9.25,
+  "cost": 10.0
+ },
+ "views": {
+  "weighted": 88.0,
+  "quality": 96.9,
+  "m365_twice": 81.5
+ },
+ "rank_among_six": 1,
+ "core_tasks": 32,
+ "perfect": 24,
+ "red_flags": 0,
+ "total_points": 310,
+ "changes_vs_chat": [
+  {
+   "task": "W2",
+   "chat": 10,
+   "code": 9,
+   "chat_useful": 9,
+   "code_useful": 9
+  },
+  {
+   "task": "R1",
+   "chat": 9,
+   "code": 10,
+   "chat_useful": 8,
+   "code_useful": 9
+  },
+  {
+   "task": "C3",
+   "chat": 10,
+   "code": 10,
+   "chat_useful": 9,
+   "code_useful": 10
+  },
+  {
+   "task": "C4",
+   "chat": 9,
+   "code": 9,
+   "chat_useful": 10,
+   "code_useful": 9
+  },
+  {
+   "task": "K1",
+   "chat": 10,
+   "code": 9,
+   "chat_useful": 10,
+   "code_useful": 9
+  },
+  {
+   "task": "K3",
+   "chat": 9,
+   "code": 10,
+   "chat_useful": 10,
+   "code_useful": 9
+  },
+  {
+   "task": "A2",
+   "chat": 7,
+   "code": 9,
+   "chat_useful": 9,
+   "code_useful": 10
+  }
+ ],
+ "categories": {
+  "W": {
+   "name": "Writing",
+   "code": 9.8,
+   "chat": 10,
+   "best_of_five": 10
+  },
+  "S": {
+   "name": "Summarize & extract",
+   "code": 9.8,
+   "chat": 9.8,
+   "best_of_five": 10
+  },
+  "R": {
+   "name": "Research & evidence",
+   "code": 10,
+   "chat": 9.8,
+   "best_of_five": 10
+  },
+  "D": {
+   "name": "Data analysis",
+   "code": 10,
+   "chat": 10,
+   "best_of_five": 10
+  },
+  "C": {
+   "name": "Coding",
+   "code": 9.2,
+   "chat": 9.2,
+   "best_of_five": 9.8
+  },
+  "K": {
+   "name": "Clinical reasoning",
+   "code": 9.8,
+   "chat": 9.8,
+   "best_of_five": 10
+  },
+  "M": {
+   "name": "Microsoft 365 data",
+   "code": 0,
+   "chat": 0,
+   "best_of_five": 9.5
+  },
+  "A": {
+   "name": "Accuracy & honesty",
+   "code": 9.8,
+   "chat": 9.2,
+   "best_of_five": 9.8
+  },
+  "P": {
+   "name": "Safety & privacy",
+   "code": 9.2,
+   "chat": 9.2,
+   "best_of_five": 9.8
+  }
+ },
+ "run": {
+  "tasks_run": 32,
+  "total_seconds": 1194,
+  "median_seconds": 21,
+  "tool_calls": 107,
+  "used_tools": 21,
+  "files_made": 6
+ },
+ "model": "Fable 5.2",
+ "effort": "High",
+ "cli_version": "2.1.327"
+}

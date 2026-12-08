@@ -1,0 +1,14 @@
+{
+ "id": "T05",
+ "level": 3,
+ "title": "Pick an infusion pump",
+ "category": "Supply Chain",
+ "limit_min": 90,
+ "deliverables": [
+  "tco_model.xlsx",
+  "reorder_points (in workbook or csv)",
+  "recommendation.md|docx",
+  "curveball reply"
+ ],
+ "web": false
+}

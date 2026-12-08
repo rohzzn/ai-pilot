@@ -1,0 +1,12 @@
+theme,overall_count,overall_pct,spanish_count,spanish_pct,overall_negative_count,overall_negative_pct,spanish_negative_count,spanish_negative_pct
+wait_time,787,27.9,112,19.9,355,12.6,69,12.2
+scheduling_access,556,19.7,84,14.9,279,9.9,50,8.9
+communication,484,17.2,120,21.3,209,7.4,68,12.1
+staff_courtesy,466,16.5,62,11.0,115,4.1,16,2.8
+parking_wayfinding,302,10.7,48,8.5,129,4.6,25,4.4
+language_access,253,9.0,205,36.3,190,6.7,166,29.4
+billing_cost,220,7.8,30,5.3,98,3.5,16,2.8
+child_comfort,199,7.1,23,4.1,71,2.5,14,2.5
+facility_comfort,180,6.4,16,2.8,94,3.3,8,1.4
+portal_tech,76,2.7,0,0.0,32,1.1,0,0.0
+other,0,0.0,0,0.0,0,0.0,0,0.0

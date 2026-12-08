@@ -1,0 +1,15 @@
+{
+ "id": "T10",
+ "level": 5,
+ "title": "Fix the clinic access crisis",
+ "category": "Clinical Operations",
+ "limit_min": 240,
+ "deliverables": [
+  "access_model.xlsx",
+  "board_deck.pptx",
+  "board_memo.docx",
+  "rollout_plan.*",
+  "board_qa.md"
+ ],
+ "web": false
+}

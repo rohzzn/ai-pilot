@@ -1,0 +1,7048 @@
+{
+ "headline": {
+  "2025": {
+   "n": 86742,
+   "w": 53135
+  },
+  "2026": {
+   "n": 86036,
+   "w": 48872
+  }
+ },
+ "monthly": [
+  {
+   "month": "2024-07",
+   "n": 7592,
+   "w": 4766,
+   "n_Primary care": 1949,
+   "w_Primary care": 1699,
+   "n_Urgent care": 1397,
+   "w_Urgent care": 1353,
+   "n_Specialty & therapy": 4246,
+   "w_Specialty & therapy": 1714
+  },
+  {
+   "month": "2024-08",
+   "n": 7348,
+   "w": 4569,
+   "n_Primary care": 1908,
+   "w_Primary care": 1620,
+   "n_Urgent care": 1258,
+   "w_Urgent care": 1220,
+   "n_Specialty & therapy": 4182,
+   "w_Specialty & therapy": 1729
+  },
+  {
+   "month": "2024-09",
+   "n": 7233,
+   "w": 4500,
+   "n_Primary care": 1870,
+   "w_Primary care": 1607,
+   "n_Urgent care": 1358,
+   "w_Urgent care": 1308,
+   "n_Specialty & therapy": 4005,
+   "w_Specialty & therapy": 1585
+  },
+  {
+   "month": "2024-10",
+   "n": 7699,
+   "w": 4834,
+   "n_Primary care": 1955,
+   "w_Primary care": 1697,
+   "n_Urgent care": 1430,
+   "w_Urgent care": 1376,
+   "n_Specialty & therapy": 4314,
+   "w_Specialty & therapy": 1761
+  },
+  {
+   "month": "2024-11",
+   "n": 6756,
+   "w": 3966,
+   "n_Primary care": 1686,
+   "w_Primary care": 1376,
+   "n_Urgent care": 1212,
+   "w_Urgent care": 1104,
+   "n_Specialty & therapy": 3858,
+   "w_Specialty & therapy": 1486
+  },
+  {
+   "month": "2024-12",
+   "n": 6381,
+   "w": 3406,
+   "n_Primary care": 1593,
+   "w_Primary care": 1195,
+   "n_Urgent care": 1108,
+   "w_Urgent care": 936,
+   "n_Specialty & therapy": 3680,
+   "w_Specialty & therapy": 1275
+  },
+  {
+   "month": "2025-01",
+   "n": 7308,
+   "w": 4511,
+   "n_Primary care": 1836,
+   "w_Primary care": 1578,
+   "n_Urgent care": 1341,
+   "w_Urgent care": 1274,
+   "n_Specialty & therapy": 4131,
+   "w_Specialty & therapy": 1659
+  },
+  {
+   "month": "2025-02",
+   "n": 6774,
+   "w": 4226,
+   "n_Primary care": 1723,
+   "w_Primary care": 1503,
+   "n_Urgent care": 1206,
+   "w_Urgent care": 1171,
+   "n_Specialty & therapy": 3845,
+   "w_Specialty & therapy": 1552
+  },
+  {
+   "month": "2025-03",
+   "n": 7503,
+   "w": 4663,
+   "n_Primary care": 1858,
+   "w_Primary care": 1594,
+   "n_Urgent care": 1381,
+   "w_Urgent care": 1335,
+   "n_Specialty & therapy": 4264,
+   "w_Specialty & therapy": 1734
+  },
+  {
+   "month": "2025-04",
+   "n": 7277,
+   "w": 4527,
+   "n_Primary care": 1889,
+   "w_Primary care": 1629,
+   "n_Urgent care": 1298,
+   "w_Urgent care": 1249,
+   "n_Specialty & therapy": 4090,
+   "w_Specialty & therapy": 1649
+  },
+  {
+   "month": "2025-05",
+   "n": 7505,
+   "w": 4637,
+   "n_Primary care": 1946,
+   "w_Primary care": 1682,
+   "n_Urgent care": 1322,
+   "w_Urgent care": 1278,
+   "n_Specialty & therapy": 4237,
+   "w_Specialty & therapy": 1677
+  },
+  {
+   "month": "2025-06",
+   "n": 7366,
+   "w": 4530,
+   "n_Primary care": 1885,
+   "w_Primary care": 1601,
+   "n_Urgent care": 1335,
+   "w_Urgent care": 1290,
+   "n_Specialty & therapy": 4146,
+   "w_Specialty & therapy": 1639
+  },
+  {
+   "month": "2025-07",
+   "n": 7441,
+   "w": 4224,
+   "n_Primary care": 1351,
+   "w_Primary care": 1190,
+   "n_Urgent care": 1050,
+   "w_Urgent care": 1021,
+   "n_Specialty & therapy": 5040,
+   "w_Specialty & therapy": 2013
+  },
+  {
+   "month": "2025-08",
+   "n": 7394,
+   "w": 4244,
+   "n_Primary care": 1424,
+   "w_Primary care": 1260,
+   "n_Urgent care": 1001,
+   "w_Urgent care": 964,
+   "n_Specialty & therapy": 4969,
+   "w_Specialty & therapy": 2020
+  },
+  {
+   "month": "2025-09",
+   "n": 7167,
+   "w": 4135,
+   "n_Primary care": 1286,
+   "w_Primary care": 1132,
+   "n_Urgent care": 1043,
+   "w_Urgent care": 1006,
+   "n_Specialty & therapy": 4838,
+   "w_Specialty & therapy": 1997
+  },
+  {
+   "month": "2025-10",
+   "n": 7380,
+   "w": 4259,
+   "n_Primary care": 1384,
+   "w_Primary care": 1203,
+   "n_Urgent care": 1058,
+   "w_Urgent care": 1018,
+   "n_Specialty & therapy": 4938,
+   "w_Specialty & therapy": 2038
+  },
+  {
+   "month": "2025-11",
+   "n": 6483,
+   "w": 3639,
+   "n_Primary care": 1269,
+   "w_Primary care": 1058,
+   "n_Urgent care": 952,
+   "w_Urgent care": 863,
+   "n_Specialty & therapy": 4262,
+   "w_Specialty & therapy": 1718
+  },
+  {
+   "month": "2025-12",
+   "n": 6250,
+   "w": 3153,
+   "n_Primary care": 1148,
+   "w_Primary care": 895,
+   "n_Urgent care": 899,
+   "w_Urgent care": 769,
+   "n_Specialty & therapy": 4203,
+   "w_Specialty & therapy": 1489
+  },
+  {
+   "month": "2026-01",
+   "n": 7289,
+   "w": 4110,
+   "n_Primary care": 1376,
+   "w_Primary care": 1180,
+   "n_Urgent care": 1031,
+   "w_Urgent care": 988,
+   "n_Specialty & therapy": 4882,
+   "w_Specialty & therapy": 1942
+  },
+  {
+   "month": "2026-02",
+   "n": 6746,
+   "w": 3935,
+   "n_Primary care": 1234,
+   "w_Primary care": 1075,
+   "n_Urgent care": 1002,
+   "w_Urgent care": 959,
+   "n_Specialty & therapy": 4510,
+   "w_Specialty & therapy": 1901
+  },
+  {
+   "month": "2026-03",
+   "n": 7578,
+   "w": 4308,
+   "n_Primary care": 1384,
+   "w_Primary care": 1209,
+   "n_Urgent care": 1031,
+   "w_Urgent care": 996,
+   "n_Specialty & therapy": 5163,
+   "w_Specialty & therapy": 2103
+  },
+  {
+   "month": "2026-04",
+   "n": 7344,
+   "w": 4259,
+   "n_Primary care": 1351,
+   "w_Primary care": 1199,
+   "n_Urgent care": 1038,
+   "w_Urgent care": 1013,
+   "n_Specialty & therapy": 4955,
+   "w_Specialty & therapy": 2047
+  },
+  {
+   "month": "2026-05",
+   "n": 7572,
+   "w": 4365,
+   "n_Primary care": 1402,
+   "w_Primary care": 1248,
+   "n_Urgent care": 1053,
+   "w_Urgent care": 1011,
+   "n_Specialty & therapy": 5117,
+   "w_Specialty & therapy": 2106
+  },
+  {
+   "month": "2026-06",
+   "n": 7392,
+   "w": 4241,
+   "n_Primary care": 1414,
+   "w_Primary care": 1255,
+   "n_Urgent care": 995,
+   "w_Urgent care": 963,
+   "n_Specialty & therapy": 4983,
+   "w_Specialty & therapy": 2023
+  }
+ ],
+ "segment": {
+  "Primary care": {
+   "2025": {
+    "n": 22098,
+    "w": 18781
+   },
+   "2026": {
+    "n": 16023,
+    "w": 13904
+   }
+  },
+  "Urgent care": {
+   "2025": {
+    "n": 15646,
+    "w": 14894
+   },
+   "2026": {
+    "n": 12153,
+    "w": 11571
+   }
+  },
+  "Specialty & therapy": {
+   "2025": {
+    "n": 48998,
+    "w": 19460
+   },
+   "2026": {
+    "n": 57860,
+    "w": 23397
+   }
+  }
+ },
+ "clinics": [
+  {
+   "cid": "C01",
+   "name": "Primary Care Eastgate",
+   "specialty": "Primary care",
+   "segment": "Primary care",
+   "n25": 5072,
+   "w25": 4366,
+   "med25": 8.0,
+   "pc25": 177,
+   "cc25": 174,
+   "ns25": 360,
+   "cp25": 4361,
+   "n26": 3556,
+   "w26": 3150,
+   "med26": 8.0,
+   "pc26": 152,
+   "cc26": 152,
+   "ns26": 246,
+   "cp26": 3006,
+   "mean26": 9.12,
+   "ret26": 7841,
+   "payer26": {
+    "Medicaid": 1878,
+    "Commercial": 1559,
+    "Self-pay": 119
+   },
+   "util26": 64.67,
+   "util25": 65.5,
+   "util26_h2": 65.17,
+   "rooms": 12,
+   "fte": 5.8,
+   "fte25": 5.8,
+   "vac26": 0.133,
+   "vac25": 0.292
+  },
+  {
+   "cid": "C02",
+   "name": "Primary Care Liberty",
+   "specialty": "Primary care",
+   "segment": "Primary care",
+   "n25": 4711,
+   "w25": 4021,
+   "med25": 8.0,
+   "pc25": 194,
+   "cc25": 169,
+   "ns25": 352,
+   "cp25": 3996,
+   "n26": 3383,
+   "w26": 2986,
+   "med26": 8.0,
+   "pc26": 115,
+   "cc26": 106,
+   "ns26": 251,
+   "cp26": 2911,
+   "mean26": 8.99,
+   "ret26": 7453,
+   "payer26": {
+    "Medicaid": 1742,
+    "Commercial": 1506,
+    "Self-pay": 135
+   },
+   "util26": 65.08,
+   "util25": 64.58,
+   "util26_h2": 62.67,
+   "rooms": 11,
+   "fte": 5.3,
+   "fte25": 5.3,
+   "vac26": 0.158,
+   "vac25": 0.15
+  },
+  {
+   "cid": "C03",
+   "name": "Primary Care Anderson",
+   "specialty": "Primary care",
+   "segment": "Primary care",
+   "n25": 4394,
+   "w25": 3693,
+   "med25": 9.0,
+   "pc25": 179,
+   "cc25": 153,
+   "ns25": 327,
+   "cp25": 3735,
+   "n26": 3203,
+   "w26": 2723,
+   "med26": 8.0,
+   "pc26": 140,
+   "cc26": 114,
+   "ns26": 247,
+   "cp26": 2702,
+   "mean26": 9.73,
+   "ret26": 7048,
+   "payer26": {
+    "Medicaid": 1689,
+    "Commercial": 1384,
+    "Self-pay": 130
+   },
+   "util26": 66.42,
+   "util25": 63.58,
+   "util26_h2": 66.83,
+   "rooms": 11,
+   "fte": 5.0,
+   "fte25": 5.0,
+   "vac26": 0.15,
+   "vac25": 0.2
+  },
+  {
+   "cid": "C04",
+   "name": "Primary Care Westside",
+   "specialty": "Primary care",
+   "segment": "Primary care",
+   "n25": 4121,
+   "w25": 3545,
+   "med25": 8.0,
+   "pc25": 165,
+   "cc25": 155,
+   "ns25": 326,
+   "cp25": 3475,
+   "n26": 3067,
+   "w26": 2649,
+   "med26": 8.0,
+   "pc26": 112,
+   "cc26": 76,
+   "ns26": 219,
+   "cp26": 2660,
+   "mean26": 9.35,
+   "ret26": 6768,
+   "payer26": {
+    "Medicaid": 1574,
+    "Commercial": 1368,
+    "Self-pay": 125
+   },
+   "util26": 63.67,
+   "util25": 65.25,
+   "util26_h2": 64.5,
+   "rooms": 10,
+   "fte": 4.7,
+   "fte25": 4.7,
+   "vac26": 0.2,
+   "vac25": 0.183
+  },
+  {
+   "cid": "C05",
+   "name": "Urgent Care Liberty",
+   "specialty": "Urgent care",
+   "segment": "Urgent care",
+   "n25": 5965,
+   "w25": 5733,
+   "med25": 7.0,
+   "pc25": 246,
+   "cc25": 210,
+   "ns25": 435,
+   "cp25": 5074,
+   "n26": 4528,
+   "w26": 4319,
+   "med26": 7.0,
+   "pc26": 204,
+   "cc26": 139,
+   "ns26": 312,
+   "cp26": 3873,
+   "mean26": 7.6,
+   "ret26": 1251,
+   "payer26": {
+    "Medicaid": 2321,
+    "Commercial": 2017,
+    "Self-pay": 190
+   },
+   "util26": 62.83,
+   "util25": 62.58,
+   "util26_h2": 63.33,
+   "rooms": 14,
+   "fte": 6.8,
+   "fte25": 6.8,
+   "vac26": 0.283,
+   "vac25": 0.2
+  },
+  {
+   "cid": "C06",
+   "name": "Urgent Care Anderson",
+   "specialty": "Urgent care",
+   "segment": "Urgent care",
+   "n25": 5489,
+   "w25": 5198,
+   "med25": 8.0,
+   "pc25": 221,
+   "cc25": 156,
+   "ns25": 387,
+   "cp25": 4725,
+   "n26": 4263,
+   "w26": 4074,
+   "med26": 7.0,
+   "pc26": 169,
+   "cc26": 128,
+   "ns26": 323,
+   "cp26": 3643,
+   "mean26": 7.57,
+   "ret26": 1175,
+   "payer26": {
+    "Medicaid": 2196,
+    "Commercial": 1911,
+    "Self-pay": 156
+   },
+   "util26": 62.08,
+   "util25": 61.83,
+   "util26_h2": 61.17,
+   "rooms": 13,
+   "fte": 6.2,
+   "fte25": 6.2,
+   "vac26": 0.275,
+   "vac25": 0.325
+  },
+  {
+   "cid": "C07",
+   "name": "Urgent Care Fairfield",
+   "specialty": "Urgent care",
+   "segment": "Urgent care",
+   "n25": 4192,
+   "w25": 3963,
+   "med25": 8.0,
+   "pc25": 180,
+   "cc25": 117,
+   "ns25": 306,
+   "cp25": 3589,
+   "n26": 3362,
+   "w26": 3178,
+   "med26": 7.0,
+   "pc26": 142,
+   "cc26": 101,
+   "ns26": 249,
+   "cp26": 2870,
+   "mean26": 7.62,
+   "ret26": 940,
+   "payer26": {
+    "Medicaid": 1724,
+    "Commercial": 1516,
+    "Self-pay": 122
+   },
+   "util26": 59.33,
+   "util25": 60.92,
+   "util26_h2": 58.5,
+   "rooms": 10,
+   "fte": 4.8,
+   "fte25": 4.8,
+   "vac26": 0.208,
+   "vac25": 0.133
+  },
+  {
+   "cid": "C08",
+   "name": "Adolescent Medicine",
+   "specialty": "Adolescent",
+   "segment": "Specialty & therapy",
+   "n25": 1473,
+   "w25": 1017,
+   "med25": 10.0,
+   "pc25": 63,
+   "cc25": 69,
+   "ns25": 111,
+   "cp25": 1230,
+   "n26": 1545,
+   "w26": 1105,
+   "med26": 10.0,
+   "pc26": 55,
+   "cc26": 81,
+   "ns26": 123,
+   "cp26": 1286,
+   "mean26": 13.61,
+   "ret26": 3379,
+   "payer26": {
+    "Medicaid": 810,
+    "Commercial": 679,
+    "Self-pay": 56
+   },
+   "util26": 67.5,
+   "util25": 69.83,
+   "util26_h2": 69.17,
+   "rooms": 3,
+   "fte": 1.7,
+   "fte25": 1.7,
+   "vac26": 0.058,
+   "vac25": 0.1
+  },
+  {
+   "cid": "C09",
+   "name": "Allergy",
+   "specialty": "Allergy",
+   "segment": "Specialty & therapy",
+   "n25": 1570,
+   "w25": 727,
+   "med25": 17.0,
+   "pc25": 69,
+   "cc25": 85,
+   "ns25": 153,
+   "cp25": 1263,
+   "n26": 1721,
+   "w26": 891,
+   "med26": 14.0,
+   "pc26": 80,
+   "cc26": 89,
+   "ns26": 155,
+   "cp26": 1397,
+   "mean26": 25.61,
+   "ret26": 3797,
+   "payer26": {
+    "Medicaid": 865,
+    "Commercial": 786,
+    "Self-pay": 70
+   },
+   "util26": 77.17,
+   "util25": 81.58,
+   "util26_h2": 76.33,
+   "rooms": 3,
+   "fte": 1.8,
+   "fte25": 1.8,
+   "vac26": 0.058,
+   "vac25": 0.025
+  },
+  {
+   "cid": "C10",
+   "name": "Cardiology",
+   "specialty": "Cardiology",
+   "segment": "Specialty & therapy",
+   "n25": 1852,
+   "w25": 726,
+   "med25": 21.0,
+   "pc25": 67,
+   "cc25": 106,
+   "ns25": 189,
+   "cp25": 1490,
+   "n26": 2118,
+   "w26": 922,
+   "med26": 19.0,
+   "pc26": 91,
+   "cc26": 132,
+   "ns26": 209,
+   "cp26": 1686,
+   "mean26": 30.84,
+   "ret26": 4638,
+   "payer26": {
+    "Medicaid": 1081,
+    "Commercial": 945,
+    "Self-pay": 92
+   },
+   "util26": 81.0,
+   "util25": 80.42,
+   "util26_h2": 80.5,
+   "rooms": 4,
+   "fte": 2.1,
+   "fte25": 2.1,
+   "vac26": 0.1,
+   "vac25": 0.092
+  },
+  {
+   "cid": "C11",
+   "name": "Dermatology",
+   "specialty": "Dermatology",
+   "segment": "Specialty & therapy",
+   "n25": 2054,
+   "w25": 437,
+   "med25": 39.0,
+   "pc25": 88,
+   "cc25": 121,
+   "ns25": 207,
+   "cp25": 1638,
+   "n26": 2578,
+   "w26": 664,
+   "med26": 36.0,
+   "pc26": 97,
+   "cc26": 172,
+   "ns26": 252,
+   "cp26": 2057,
+   "mean26": 52.32,
+   "ret26": 5650,
+   "payer26": {
+    "Medicaid": 1334,
+    "Commercial": 1143,
+    "Self-pay": 101
+   },
+   "util26": 86.0,
+   "util25": 84.75,
+   "util26_h2": 87.17,
+   "rooms": 5,
+   "fte": 2.3,
+   "fte25": 2.3,
+   "vac26": 0.175,
+   "vac25": 0.217
+  },
+  {
+   "cid": "C12",
+   "name": "Developmental Pediatrics",
+   "specialty": "Developmental",
+   "segment": "Specialty & therapy",
+   "n25": 1371,
+   "w25": 88,
+   "med25": 86.0,
+   "pc25": 55,
+   "cc25": 99,
+   "ns25": 131,
+   "cp25": 1086,
+   "n26": 2181,
+   "w26": 216,
+   "med26": 86.0,
+   "pc26": 93,
+   "cc26": 153,
+   "ns26": 208,
+   "cp26": 1727,
+   "mean26": 124.31,
+   "ret26": 4807,
+   "payer26": {
+    "Medicaid": 1106,
+    "Commercial": 988,
+    "Self-pay": 87
+   },
+   "util26": 91.42,
+   "util25": 92.25,
+   "util26_h2": 91.67,
+   "rooms": 3,
+   "fte": 1.6,
+   "fte25": 1.6,
+   "vac26": 0.133,
+   "vac25": 0.117
+  },
+  {
+   "cid": "C13",
+   "name": "Endocrinology",
+   "specialty": "Endocrinology",
+   "segment": "Specialty & therapy",
+   "n25": 1660,
+   "w25": 493,
+   "med25": 28.0,
+   "pc25": 79,
+   "cc25": 112,
+   "ns25": 156,
+   "cp25": 1313,
+   "n26": 1930,
+   "w26": 655,
+   "med26": 26.0,
+   "pc26": 81,
+   "cc26": 96,
+   "ns26": 193,
+   "cp26": 1560,
+   "mean26": 38.06,
+   "ret26": 4279,
+   "payer26": {
+    "Medicaid": 1015,
+    "Commercial": 849,
+    "Self-pay": 66
+   },
+   "util26": 81.0,
+   "util25": 83.5,
+   "util26_h2": 81.5,
+   "rooms": 4,
+   "fte": 1.9,
+   "fte25": 1.9,
+   "vac26": 0.075,
+   "vac25": 0.067
+  },
+  {
+   "cid": "C14",
+   "name": "Gastroenterology",
+   "specialty": "GI",
+   "segment": "Specialty & therapy",
+   "n25": 2245,
+   "w25": 592,
+   "med25": 32.0,
+   "pc25": 92,
+   "cc25": 119,
+   "ns25": 230,
+   "cp25": 1804,
+   "n26": 3251,
+   "w26": 989,
+   "med26": 29.0,
+   "pc26": 112,
+   "cc26": 219,
+   "ns26": 295,
+   "cp26": 2625,
+   "mean26": 43.38,
+   "ret26": 7162,
+   "payer26": {
+    "Medicaid": 1712,
+    "Commercial": 1402,
+    "Self-pay": 137
+   },
+   "util26": 85.92,
+   "util25": 83.75,
+   "util26_h2": 83.5,
+   "rooms": 5,
+   "fte": 2.6,
+   "fte25": 2.6,
+   "vac26": 0.225,
+   "vac25": 0.175
+  },
+  {
+   "cid": "C15",
+   "name": "Hematology",
+   "specialty": "Hematology",
+   "segment": "Specialty & therapy",
+   "n25": 881,
+   "w25": 562,
+   "med25": 11.0,
+   "pc25": 32,
+   "cc25": 42,
+   "ns25": 65,
+   "cp25": 742,
+   "n26": 918,
+   "w26": 592,
+   "med26": 11.0,
+   "pc26": 36,
+   "cc26": 50,
+   "ns26": 69,
+   "cp26": 763,
+   "mean26": 16.48,
+   "ret26": 2047,
+   "payer26": {
+    "Medicaid": 500,
+    "Commercial": 385,
+    "Self-pay": 33
+   },
+   "util26": 72.33,
+   "util25": 73.25,
+   "util26_h2": 71.5,
+   "rooms": 2,
+   "fte": 1.0,
+   "fte25": 1.0,
+   "vac26": 0.017,
+   "vac25": 0.025
+  },
+  {
+   "cid": "C16",
+   "name": "Infectious Disease",
+   "specialty": "ID",
+   "segment": "Specialty & therapy",
+   "n25": 683,
+   "w25": 476,
+   "med25": 10.0,
+   "pc25": 30,
+   "cc25": 25,
+   "ns25": 59,
+   "cp25": 569,
+   "n26": 714,
+   "w26": 482,
+   "med26": 11.0,
+   "pc26": 29,
+   "cc26": 27,
+   "ns26": 51,
+   "cp26": 607,
+   "mean26": 14.22,
+   "ret26": 1558,
+   "payer26": {
+    "Medicaid": 361,
+    "Commercial": 319,
+    "Self-pay": 34
+   },
+   "util26": 71.08,
+   "util25": 72.58,
+   "util26_h2": 72.17,
+   "rooms": 2,
+   "fte": 0.8,
+   "fte25": 0.8,
+   "vac26": 0.025,
+   "vac25": 0.008
+  },
+  {
+   "cid": "C17",
+   "name": "Nephrology",
+   "specialty": "Nephrology",
+   "segment": "Specialty & therapy",
+   "n25": 975,
+   "w25": 429,
+   "med25": 17.0,
+   "pc25": 35,
+   "cc25": 54,
+   "ns25": 88,
+   "cp25": 798,
+   "n26": 1028,
+   "w26": 479,
+   "med26": 16.0,
+   "pc26": 32,
+   "cc26": 47,
+   "ns26": 97,
+   "cp26": 852,
+   "mean26": 25.97,
+   "ret26": 2288,
+   "payer26": {
+    "Medicaid": 530,
+    "Commercial": 456,
+    "Self-pay": 42
+   },
+   "util26": 76.92,
+   "util25": 78.58,
+   "util26_h2": 78.17,
+   "rooms": 2,
+   "fte": 1.1,
+   "fte25": 1.1,
+   "vac26": 0.033,
+   "vac25": 0.05
+  },
+  {
+   "cid": "C18",
+   "name": "Neurology",
+   "specialty": "Neurology",
+   "segment": "Specialty & therapy",
+   "n25": 2541,
+   "w25": 454,
+   "med25": 45.0,
+   "pc25": 90,
+   "cc25": 171,
+   "ns25": 249,
+   "cp25": 2031,
+   "n26": 3930,
+   "w26": 874,
+   "med26": 40.0,
+   "pc26": 145,
+   "cc26": 236,
+   "ns26": 382,
+   "cp26": 3167,
+   "mean26": 58.35,
+   "ret26": 8647,
+   "payer26": {
+    "Medicaid": 2056,
+    "Commercial": 1730,
+    "Self-pay": 144
+   },
+   "util26": 88.67,
+   "util25": 88.92,
+   "util26_h2": 90.0,
+   "rooms": 6,
+   "fte": 2.9,
+   "fte25": 2.9,
+   "vac26": 0.225,
+   "vac25": 0.208
+  },
+  {
+   "cid": "C19",
+   "name": "Orthopaedics",
+   "specialty": "Orthopaedics",
+   "segment": "Specialty & therapy",
+   "n25": 3118,
+   "w25": 1664,
+   "med25": 14.0,
+   "pc25": 136,
+   "cc25": 152,
+   "ns25": 304,
+   "cp25": 2526,
+   "n26": 3383,
+   "w26": 1912,
+   "med26": 13.0,
+   "pc26": 125,
+   "cc26": 154,
+   "ns26": 297,
+   "cp26": 2807,
+   "mean26": 20.77,
+   "ret26": 7465,
+   "payer26": {
+    "Medicaid": 1746,
+    "Commercial": 1499,
+    "Self-pay": 138
+   },
+   "util26": 73.75,
+   "util25": 76.42,
+   "util26_h2": 74.5,
+   "rooms": 7,
+   "fte": 3.6,
+   "fte25": 3.6,
+   "vac26": 0.15,
+   "vac25": 0.117
+  },
+  {
+   "cid": "C20",
+   "name": "Otolaryngology",
+   "specialty": "ENT",
+   "segment": "Specialty & therapy",
+   "n25": 2347,
+   "w25": 940,
+   "med25": 19.0,
+   "pc25": 83,
+   "cc25": 117,
+   "ns25": 207,
+   "cp25": 1940,
+   "n26": 2577,
+   "w26": 1144,
+   "med26": 18.0,
+   "pc26": 98,
+   "cc26": 138,
+   "ns26": 240,
+   "cp26": 2101,
+   "mean26": 27.16,
+   "ret26": 5658,
+   "payer26": {
+    "Medicaid": 1344,
+    "Commercial": 1129,
+    "Self-pay": 104
+   },
+   "util26": 80.08,
+   "util25": 80.25,
+   "util26_h2": 82.33,
+   "rooms": 5,
+   "fte": 2.7,
+   "fte25": 2.7,
+   "vac26": 0.083,
+   "vac25": 0.117
+  },
+  {
+   "cid": "C21",
+   "name": "Ophthalmology",
+   "specialty": "Ophthalmology",
+   "segment": "Specialty & therapy",
+   "n25": 1964,
+   "w25": 710,
+   "med25": 24.0,
+   "pc25": 80,
+   "cc25": 114,
+   "ns25": 174,
+   "cp25": 1596,
+   "n26": 2121,
+   "w26": 844,
+   "med26": 22.0,
+   "pc26": 77,
+   "cc26": 118,
+   "ns26": 201,
+   "cp26": 1725,
+   "mean26": 34.6,
+   "ret26": 4685,
+   "payer26": {
+    "Medicaid": 1132,
+    "Commercial": 906,
+    "Self-pay": 83
+   },
+   "util26": 83.58,
+   "util25": 83.17,
+   "util26_h2": 83.0,
+   "rooms": 4,
+   "fte": 2.2,
+   "fte25": 2.2,
+   "vac26": 0.067,
+   "vac25": 0.092
+  },
+  {
+   "cid": "C22",
+   "name": "Pulmonary",
+   "specialty": "Pulmonary",
+   "segment": "Specialty & therapy",
+   "n25": 1759,
+   "w25": 650,
+   "med25": 21.0,
+   "pc25": 86,
+   "cc25": 80,
+   "ns25": 151,
+   "cp25": 1442,
+   "n26": 2147,
+   "w26": 850,
+   "med26": 21.0,
+   "pc26": 89,
+   "cc26": 98,
+   "ns26": 198,
+   "cp26": 1762,
+   "mean26": 32.81,
+   "ret26": 4766,
+   "payer26": {
+    "Medicaid": 1116,
+    "Commercial": 947,
+    "Self-pay": 84
+   },
+   "util26": 81.5,
+   "util25": 80.58,
+   "util26_h2": 81.5,
+   "rooms": 4,
+   "fte": 2.0,
+   "fte25": 2.0,
+   "vac26": 0.125,
+   "vac25": 0.2
+  },
+  {
+   "cid": "C23",
+   "name": "Rheumatology",
+   "specialty": "Rheumatology",
+   "segment": "Specialty & therapy",
+   "n25": 779,
+   "w25": 190,
+   "med25": 35.0,
+   "pc25": 29,
+   "cc25": 44,
+   "ns25": 85,
+   "cp25": 621,
+   "n26": 882,
+   "w26": 254,
+   "med26": 33.0,
+   "pc26": 43,
+   "cc26": 49,
+   "ns26": 95,
+   "cp26": 695,
+   "mean26": 45.3,
+   "ret26": 1906,
+   "payer26": {
+    "Medicaid": 459,
+    "Commercial": 384,
+    "Self-pay": 39
+   },
+   "util26": 85.92,
+   "util25": 85.92,
+   "util26_h2": 87.0,
+   "rooms": 2,
+   "fte": 0.9,
+   "fte25": 0.9,
+   "vac26": 0.017,
+   "vac25": 0.017
+  },
+  {
+   "cid": "C24",
+   "name": "Sleep Medicine",
+   "specialty": "Sleep",
+   "segment": "Specialty & therapy",
+   "n25": 1081,
+   "w25": 168,
+   "med25": 49.0,
+   "pc25": 47,
+   "cc25": 77,
+   "ns25": 108,
+   "cp25": 849,
+   "n26": 1508,
+   "w26": 269,
+   "med26": 48.0,
+   "pc26": 50,
+   "cc26": 103,
+   "ns26": 164,
+   "cp26": 1191,
+   "mean26": 69.87,
+   "ret26": 3337,
+   "payer26": {
+    "Medicaid": 766,
+    "Commercial": 680,
+    "Self-pay": 62
+   },
+   "util26": 88.67,
+   "util25": 87.25,
+   "util26_h2": 89.83,
+   "rooms": 2,
+   "fte": 1.2,
+   "fte25": 1.2,
+   "vac26": 0.083,
+   "vac25": 0.083
+  },
+  {
+   "cid": "C25",
+   "name": "Sports Medicine",
+   "specialty": "Sports medicine",
+   "segment": "Specialty & therapy",
+   "n25": 2153,
+   "w25": 1726,
+   "med25": 9.0,
+   "pc25": 80,
+   "cc25": 84,
+   "ns25": 167,
+   "cp25": 1822,
+   "n26": 2145,
+   "w26": 1730,
+   "med26": 9.0,
+   "pc26": 77,
+   "cc26": 77,
+   "ns26": 170,
+   "cp26": 1821,
+   "mean26": 10.62,
+   "ret26": 4713,
+   "payer26": {
+    "Medicaid": 1114,
+    "Commercial": 929,
+    "Self-pay": 102
+   },
+   "util26": 67.92,
+   "util25": 68.33,
+   "util26_h2": 66.33,
+   "rooms": 5,
+   "fte": 2.4,
+   "fte25": 2.4,
+   "vac26": 0.067,
+   "vac25": 0.092
+  },
+  {
+   "cid": "C26",
+   "name": "Urology",
+   "specialty": "Urology",
+   "segment": "Specialty & therapy",
+   "n25": 1276,
+   "w25": 519,
+   "med25": 20.0,
+   "pc25": 61,
+   "cc25": 72,
+   "ns25": 116,
+   "cp25": 1027,
+   "n26": 1358,
+   "w26": 581,
+   "med26": 19.0,
+   "pc26": 56,
+   "cc26": 64,
+   "ns26": 114,
+   "cp26": 1124,
+   "mean26": 30.25,
+   "ret26": 3001,
+   "payer26": {
+    "Medicaid": 716,
+    "Commercial": 588,
+    "Self-pay": 54
+   },
+   "util26": 81.67,
+   "util25": 80.92,
+   "util26_h2": 80.83,
+   "rooms": 3,
+   "fte": 1.4,
+   "fte25": 1.4,
+   "vac26": 0.042,
+   "vac25": 0.083
+  },
+  {
+   "cid": "C27",
+   "name": "Eastgate Children's Health (was Eastgate Pediatrics)",
+   "specialty": "Primary care",
+   "segment": "Primary care",
+   "n25": 3800,
+   "w25": 3156,
+   "med25": 9.0,
+   "pc25": 150,
+   "cc25": 128,
+   "ns25": 309,
+   "cp25": 3213,
+   "n26": 2814,
+   "w26": 2396,
+   "med26": 9.0,
+   "pc26": 117,
+   "cc26": 104,
+   "ns26": 207,
+   "cp26": 2386,
+   "mean26": 9.63,
+   "ret26": 6219,
+   "payer26": {
+    "Medicaid": 1505,
+    "Commercial": 1207,
+    "Self-pay": 102
+   },
+   "util26": 65.0,
+   "util25": 65.42,
+   "util26_h2": 64.33,
+   "rooms": 9,
+   "fte": 4.3,
+   "fte25": 4.3,
+   "vac26": 0.117,
+   "vac25": 0.125
+  },
+  {
+   "cid": "C28",
+   "name": "Behavioral Health",
+   "specialty": "Behavioral health",
+   "segment": "Specialty & therapy",
+   "n25": 2447,
+   "w25": 290,
+   "med25": 58.0,
+   "pc25": 96,
+   "cc25": 165,
+   "ns25": 272,
+   "cp25": 1914,
+   "n26": 3677,
+   "w26": 531,
+   "med26": 56.0,
+   "pc26": 167,
+   "cc26": 210,
+   "ns26": 375,
+   "cp26": 2925,
+   "mean26": 78.46,
+   "ret26": 8003,
+   "payer26": {
+    "Medicaid": 1952,
+    "Commercial": 1582,
+    "Self-pay": 143
+   },
+   "util26": 91.33,
+   "util25": 89.08,
+   "util26_h2": 90.33,
+   "rooms": 6,
+   "fte": 2.8,
+   "fte25": 2.8,
+   "vac26": 0.217,
+   "vac25": 0.275
+  },
+  {
+   "cid": "C29",
+   "name": "Feeding Program",
+   "specialty": "Feeding",
+   "segment": "Specialty & therapy",
+   "n25": 581,
+   "w25": 125,
+   "med25": 39.0,
+   "pc25": 20,
+   "cc25": 48,
+   "ns25": 54,
+   "cp25": 459,
+   "n26": 676,
+   "w26": 147,
+   "med26": 39.0,
+   "pc26": 18,
+   "cc26": 39,
+   "ns26": 66,
+   "cp26": 553,
+   "mean26": 53.97,
+   "ret26": 1494,
+   "payer26": {
+    "Medicaid": 343,
+    "Commercial": 305,
+    "Self-pay": 28
+   },
+   "util26": 89.75,
+   "util25": 87.75,
+   "util26_h2": 90.33,
+   "rooms": 2,
+   "fte": 0.7,
+   "fte25": 0.7,
+   "vac26": 0.017,
+   "vac25": 0.0
+  },
+  {
+   "cid": "C30",
+   "name": "Genetics",
+   "specialty": "Genetics",
+   "segment": "Specialty & therapy",
+   "n25": 689,
+   "w25": 86,
+   "med25": 66.0,
+   "pc25": 29,
+   "cc25": 40,
+   "ns25": 60,
+   "cp25": 560,
+   "n26": 927,
+   "w26": 106,
+   "med26": 69.0,
+   "pc26": 50,
+   "cc26": 61,
+   "ns26": 106,
+   "cp26": 710,
+   "mean26": 92.22,
+   "ret26": 2037,
+   "payer26": {
+    "Medicaid": 481,
+    "Commercial": 412,
+    "Self-pay": 34
+   },
+   "util26": 92.08,
+   "util25": 90.75,
+   "util26_h2": 92.83,
+   "rooms": 2,
+   "fte": 0.8,
+   "fte25": 0.8,
+   "vac26": 0.067,
+   "vac25": 0.092
+  },
+  {
+   "cid": "C31",
+   "name": "Plastic Surgery",
+   "specialty": "Plastic surgery",
+   "segment": "Specialty & therapy",
+   "n25": 877,
+   "w25": 318,
+   "med25": 22.0,
+   "pc25": 41,
+   "cc25": 37,
+   "ns25": 88,
+   "cp25": 711,
+   "n26": 919,
+   "w26": 373,
+   "med26": 20.0,
+   "pc26": 36,
+   "cc26": 50,
+   "ns26": 95,
+   "cp26": 738,
+   "mean26": 33.71,
+   "ret26": 2035,
+   "payer26": {
+    "Medicaid": 486,
+    "Commercial": 401,
+    "Self-pay": 32
+   },
+   "util26": 82.67,
+   "util25": 82.83,
+   "util26_h2": 81.83,
+   "rooms": 2,
+   "fte": 1.0,
+   "fte25": 1.0,
+   "vac26": 0.042,
+   "vac25": 0.05
+  },
+  {
+   "cid": "C32",
+   "name": "General Surgery",
+   "specialty": "General surgery",
+   "segment": "Specialty & therapy",
+   "n25": 1468,
+   "w25": 832,
+   "med25": 13.0,
+   "pc25": 55,
+   "cc25": 57,
+   "ns25": 150,
+   "cp25": 1206,
+   "n26": 1511,
+   "w26": 902,
+   "med26": 12.0,
+   "pc26": 51,
+   "cc26": 59,
+   "ns26": 137,
+   "cp26": 1264,
+   "mean26": 19.19,
+   "ret26": 3366,
+   "payer26": {
+    "Medicaid": 747,
+    "Commercial": 705,
+    "Self-pay": 59
+   },
+   "util26": 73.75,
+   "util25": 76.75,
+   "util26_h2": 73.83,
+   "rooms": 3,
+   "fte": 1.7,
+   "fte25": 1.7,
+   "vac26": 0.067,
+   "vac25": 0.075
+  },
+  {
+   "cid": "C33",
+   "name": "Audiology",
+   "specialty": "Audiology",
+   "segment": "Specialty & therapy",
+   "n25": 1564,
+   "w25": 784,
+   "med25": 14.0,
+   "pc25": 64,
+   "cc25": 60,
+   "ns25": 141,
+   "cp25": 1299,
+   "n26": 1665,
+   "w26": 848,
+   "med26": 14.0,
+   "pc26": 60,
+   "cc26": 88,
+   "ns26": 144,
+   "cp26": 1373,
+   "mean26": 23.5,
+   "ret26": 3618,
+   "payer26": {
+    "Medicaid": 856,
+    "Commercial": 734,
+    "Self-pay": 75
+   },
+   "util26": 78.0,
+   "util25": 75.5,
+   "util26_h2": 78.67,
+   "rooms": 3,
+   "fte": 1.8,
+   "fte25": 1.8,
+   "vac26": 0.058,
+   "vac25": 0.083
+  },
+  {
+   "cid": "C34",
+   "name": "Speech Therapy",
+   "specialty": "Speech",
+   "segment": "Specialty & therapy",
+   "n25": 1755,
+   "w25": 328,
+   "med25": 45.0,
+   "pc25": 70,
+   "cc25": 106,
+   "ns25": 176,
+   "cp25": 1403,
+   "n26": 2382,
+   "w26": 566,
+   "med26": 41.0,
+   "pc26": 94,
+   "cc26": 149,
+   "ns26": 224,
+   "cp26": 1915,
+   "mean26": 58.45,
+   "ret26": 5233,
+   "payer26": {
+    "Medicaid": 1231,
+    "Commercial": 1058,
+    "Self-pay": 93
+   },
+   "util26": 86.92,
+   "util25": 88.0,
+   "util26_h2": 86.5,
+   "rooms": 4,
+   "fte": 2.0,
+   "fte25": 2.0,
+   "vac26": 0.158,
+   "vac25": 0.175
+  },
+  {
+   "cid": "C35",
+   "name": "Physical Therapy",
+   "specialty": "PT",
+   "segment": "Specialty & therapy",
+   "n25": 2550,
+   "w25": 1498,
+   "med25": 12.0,
+   "pc25": 103,
+   "cc25": 130,
+   "ns25": 216,
+   "cp25": 2101,
+   "n26": 2588,
+   "w26": 1581,
+   "med26": 12.0,
+   "pc26": 114,
+   "cc26": 112,
+   "ns26": 218,
+   "cp26": 2144,
+   "mean26": 17.45,
+   "ret26": 5729,
+   "payer26": {
+    "Medicaid": 1384,
+    "Commercial": 1117,
+    "Self-pay": 87
+   },
+   "util26": 72.25,
+   "util25": 73.25,
+   "util26_h2": 72.17,
+   "rooms": 6,
+   "fte": 2.9,
+   "fte25": 2.9,
+   "vac26": 0.133,
+   "vac25": 0.058
+  },
+  {
+   "cid": "C36",
+   "name": "Occupational Therapy",
+   "specialty": "OT",
+   "segment": "Specialty & therapy",
+   "n25": 1466,
+   "w25": 517,
+   "med25": 24.0,
+   "pc25": 50,
+   "cc25": 79,
+   "ns25": 137,
+   "cp25": 1200,
+   "n26": 1619,
+   "w26": 639,
+   "med26": 21.0,
+   "pc26": 78,
+   "cc26": 80,
+   "ns26": 159,
+   "cp26": 1302,
+   "mean26": 36.26,
+   "ret26": 3546,
+   "payer26": {
+    "Medicaid": 825,
+    "Commercial": 723,
+    "Self-pay": 71
+   },
+   "util26": 81.17,
+   "util25": 81.92,
+   "util26_h2": 80.33,
+   "rooms": 3,
+   "fte": 1.7,
+   "fte25": 1.7,
+   "vac26": 0.1,
+   "vac25": 0.083
+  },
+  {
+   "cid": "C37",
+   "name": "Dental",
+   "specialty": "Dental",
+   "segment": "Specialty & therapy",
+   "n25": 1858,
+   "w25": 818,
+   "med25": 18.0,
+   "pc25": 77,
+   "cc25": 98,
+   "ns25": 171,
+   "cp25": 1512,
+   "n26": 1918,
+   "w26": 926,
+   "med26": 15.0,
+   "pc26": 76,
+   "cc26": 98,
+   "ns26": 175,
+   "cp26": 1569,
+   "mean26": 25.02,
+   "ret26": 4219,
+   "payer26": {
+    "Medicaid": 1014,
+    "Commercial": 814,
+    "Self-pay": 90
+   },
+   "util26": 80.17,
+   "util25": 77.75,
+   "util26_h2": 79.83,
+   "rooms": 4,
+   "fte": 2.1,
+   "fte25": 2.1,
+   "vac26": 0.083,
+   "vac25": 0.05
+  },
+  {
+   "cid": "C38",
+   "name": "Teen Health Center",
+   "specialty": "Adolescent",
+   "segment": "Specialty & therapy",
+   "n25": 1080,
+   "w25": 787,
+   "med25": 10.0,
+   "pc25": 33,
+   "cc25": 57,
+   "ns25": 87,
+   "cp25": 903,
+   "n26": 1019,
+   "w26": 758,
+   "med26": 10.0,
+   "pc26": 32,
+   "cc26": 45,
+   "ns26": 79,
+   "cp26": 863,
+   "mean26": 12.61,
+   "ret26": 2272,
+   "payer26": {
+    "Medicaid": 531,
+    "Commercial": 445,
+    "Self-pay": 43
+   },
+   "util26": 68.67,
+   "util25": 67.58,
+   "util26_h2": 67.5,
+   "rooms": 2,
+   "fte": 1.2,
+   "fte25": 1.2,
+   "vac26": 0.058,
+   "vac25": 0.025
+  },
+  {
+   "cid": "C39",
+   "name": "Complex Care",
+   "specialty": "Complex care",
+   "segment": "Specialty & therapy",
+   "n25": 489,
+   "w25": 275,
+   "med25": 13.0,
+   "pc25": 19,
+   "cc25": 20,
+   "ns25": 46,
+   "cp25": 404,
+   "n26": 517,
+   "w26": 290,
+   "med26": 13.0,
+   "pc26": 24,
+   "cc26": 27,
+   "ns26": 37,
+   "cp26": 429,
+   "mean26": 19.91,
+   "ret26": 1145,
+   "payer26": {
+    "Medicaid": 279,
+    "Commercial": 210,
+    "Self-pay": 28
+   },
+   "util26": 74.42,
+   "util25": 75.42,
+   "util26_h2": 75.83,
+   "rooms": 2,
+   "fte": 0.6,
+   "fte25": 0.6,
+   "vac26": 0.0,
+   "vac25": 0.0
+  },
+  {
+   "cid": "C40",
+   "name": "Sickle Cell Center",
+   "specialty": "Hematology",
+   "segment": "Specialty & therapy",
+   "n25": 392,
+   "w25": 234,
+   "med25": 12.0,
+   "pc25": 10,
+   "cc25": 11,
+   "ns25": 25,
+   "cp25": 346,
+   "n26": 407,
+   "w26": 277,
+   "med26": 11.0,
+   "pc26": 14,
+   "cc26": 16,
+   "ns26": 31,
+   "cp26": 346,
+   "mean26": 17.07,
+   "ret26": 899,
+   "payer26": {
+    "Commercial": 199,
+    "Medicaid": 184,
+    "Self-pay": 24
+   },
+   "util26": 73.25,
+   "util25": 72.08,
+   "util26_h2": 75.5,
+   "rooms": 2,
+   "fte": 0.5,
+   "fte25": 0.5,
+   "vac26": 0.008,
+   "vac25": 0.0
+  }
+ ],
+ "monthly_clinic": {
+  "C01": [
+   {
+    "month": "2024-07",
+    "n": 439,
+    "w": 385
+   },
+   {
+    "month": "2024-08",
+    "n": 458,
+    "w": 402
+   },
+   {
+    "month": "2024-09",
+    "n": 423,
+    "w": 369
+   },
+   {
+    "month": "2024-10",
+    "n": 435,
+    "w": 379
+   },
+   {
+    "month": "2024-11",
+    "n": 404,
+    "w": 336
+   },
+   {
+    "month": "2024-12",
+    "n": 351,
+    "w": 264
+   },
+   {
+    "month": "2025-01",
+    "n": 432,
+    "w": 372
+   },
+   {
+    "month": "2025-02",
+    "n": 384,
+    "w": 339
+   },
+   {
+    "month": "2025-03",
+    "n": 426,
+    "w": 384
+   },
+   {
+    "month": "2025-04",
+    "n": 434,
+    "w": 371
+   },
+   {
+    "month": "2025-05",
+    "n": 443,
+    "w": 388
+   },
+   {
+    "month": "2025-06",
+    "n": 443,
+    "w": 377
+   },
+   {
+    "month": "2025-07",
+    "n": 313,
+    "w": 279
+   },
+   {
+    "month": "2025-08",
+    "n": 328,
+    "w": 289
+   },
+   {
+    "month": "2025-09",
+    "n": 268,
+    "w": 240
+   },
+   {
+    "month": "2025-10",
+    "n": 301,
+    "w": 269
+   },
+   {
+    "month": "2025-11",
+    "n": 286,
+    "w": 252
+   },
+   {
+    "month": "2025-12",
+    "n": 237,
+    "w": 188
+   },
+   {
+    "month": "2026-01",
+    "n": 324,
+    "w": 284
+   },
+   {
+    "month": "2026-02",
+    "n": 244,
+    "w": 214
+   },
+   {
+    "month": "2026-03",
+    "n": 333,
+    "w": 298
+   },
+   {
+    "month": "2026-04",
+    "n": 311,
+    "w": 280
+   },
+   {
+    "month": "2026-05",
+    "n": 312,
+    "w": 288
+   },
+   {
+    "month": "2026-06",
+    "n": 299,
+    "w": 269
+   }
+  ],
+  "C02": [
+   {
+    "month": "2024-07",
+    "n": 412,
+    "w": 365
+   },
+   {
+    "month": "2024-08",
+    "n": 416,
+    "w": 356
+   },
+   {
+    "month": "2024-09",
+    "n": 378,
+    "w": 325
+   },
+   {
+    "month": "2024-10",
+    "n": 414,
+    "w": 360
+   },
+   {
+    "month": "2024-11",
+    "n": 363,
+    "w": 295
+   },
+   {
+    "month": "2024-12",
+    "n": 344,
+    "w": 252
+   },
+   {
+    "month": "2025-01",
+    "n": 379,
+    "w": 332
+   },
+   {
+    "month": "2025-02",
+    "n": 387,
+    "w": 344
+   },
+   {
+    "month": "2025-03",
+    "n": 382,
+    "w": 322
+   },
+   {
+    "month": "2025-04",
+    "n": 433,
+    "w": 380
+   },
+   {
+    "month": "2025-05",
+    "n": 391,
+    "w": 333
+   },
+   {
+    "month": "2025-06",
+    "n": 412,
+    "w": 357
+   },
+   {
+    "month": "2025-07",
+    "n": 295,
+    "w": 265
+   },
+   {
+    "month": "2025-08",
+    "n": 324,
+    "w": 293
+   },
+   {
+    "month": "2025-09",
+    "n": 262,
+    "w": 231
+   },
+   {
+    "month": "2025-10",
+    "n": 307,
+    "w": 269
+   },
+   {
+    "month": "2025-11",
+    "n": 236,
+    "w": 203
+   },
+   {
+    "month": "2025-12",
+    "n": 260,
+    "w": 208
+   },
+   {
+    "month": "2026-01",
+    "n": 257,
+    "w": 222
+   },
+   {
+    "month": "2026-02",
+    "n": 259,
+    "w": 239
+   },
+   {
+    "month": "2026-03",
+    "n": 283,
+    "w": 249
+   },
+   {
+    "month": "2026-04",
+    "n": 288,
+    "w": 258
+   },
+   {
+    "month": "2026-05",
+    "n": 308,
+    "w": 275
+   },
+   {
+    "month": "2026-06",
+    "n": 304,
+    "w": 274
+   }
+  ],
+  "C03": [
+   {
+    "month": "2024-07",
+    "n": 403,
+    "w": 349
+   },
+   {
+    "month": "2024-08",
+    "n": 371,
+    "w": 314
+   },
+   {
+    "month": "2024-09",
+    "n": 372,
+    "w": 323
+   },
+   {
+    "month": "2024-10",
+    "n": 403,
+    "w": 350
+   },
+   {
+    "month": "2024-11",
+    "n": 350,
+    "w": 282
+   },
+   {
+    "month": "2024-12",
+    "n": 324,
+    "w": 243
+   },
+   {
+    "month": "2025-01",
+    "n": 353,
+    "w": 299
+   },
+   {
+    "month": "2025-02",
+    "n": 306,
+    "w": 261
+   },
+   {
+    "month": "2025-03",
+    "n": 390,
+    "w": 325
+   },
+   {
+    "month": "2025-04",
+    "n": 350,
+    "w": 297
+   },
+   {
+    "month": "2025-05",
+    "n": 403,
+    "w": 344
+   },
+   {
+    "month": "2025-06",
+    "n": 369,
+    "w": 306
+   },
+   {
+    "month": "2025-07",
+    "n": 239,
+    "w": 202
+   },
+   {
+    "month": "2025-08",
+    "n": 285,
+    "w": 253
+   },
+   {
+    "month": "2025-09",
+    "n": 251,
+    "w": 213
+   },
+   {
+    "month": "2025-10",
+    "n": 248,
+    "w": 209
+   },
+   {
+    "month": "2025-11",
+    "n": 258,
+    "w": 211
+   },
+   {
+    "month": "2025-12",
+    "n": 236,
+    "w": 174
+   },
+   {
+    "month": "2026-01",
+    "n": 292,
+    "w": 250
+   },
+   {
+    "month": "2026-02",
+    "n": 263,
+    "w": 229
+   },
+   {
+    "month": "2026-03",
+    "n": 280,
+    "w": 239
+   },
+   {
+    "month": "2026-04",
+    "n": 257,
+    "w": 224
+   },
+   {
+    "month": "2026-05",
+    "n": 299,
+    "w": 259
+   },
+   {
+    "month": "2026-06",
+    "n": 295,
+    "w": 260
+   }
+  ],
+  "C04": [
+   {
+    "month": "2024-07",
+    "n": 351,
+    "w": 306
+   },
+   {
+    "month": "2024-08",
+    "n": 357,
+    "w": 303
+   },
+   {
+    "month": "2024-09",
+    "n": 360,
+    "w": 310
+   },
+   {
+    "month": "2024-10",
+    "n": 372,
+    "w": 325
+   },
+   {
+    "month": "2024-11",
+    "n": 285,
+    "w": 234
+   },
+   {
+    "month": "2024-12",
+    "n": 305,
+    "w": 239
+   },
+   {
+    "month": "2025-01",
+    "n": 347,
+    "w": 307
+   },
+   {
+    "month": "2025-02",
+    "n": 370,
+    "w": 322
+   },
+   {
+    "month": "2025-03",
+    "n": 337,
+    "w": 293
+   },
+   {
+    "month": "2025-04",
+    "n": 327,
+    "w": 287
+   },
+   {
+    "month": "2025-05",
+    "n": 367,
+    "w": 324
+   },
+   {
+    "month": "2025-06",
+    "n": 343,
+    "w": 295
+   },
+   {
+    "month": "2025-07",
+    "n": 274,
+    "w": 242
+   },
+   {
+    "month": "2025-08",
+    "n": 242,
+    "w": 211
+   },
+   {
+    "month": "2025-09",
+    "n": 277,
+    "w": 245
+   },
+   {
+    "month": "2025-10",
+    "n": 269,
+    "w": 233
+   },
+   {
+    "month": "2025-11",
+    "n": 242,
+    "w": 190
+   },
+   {
+    "month": "2025-12",
+    "n": 209,
+    "w": 166
+   },
+   {
+    "month": "2026-01",
+    "n": 246,
+    "w": 207
+   },
+   {
+    "month": "2026-02",
+    "n": 246,
+    "w": 206
+   },
+   {
+    "month": "2026-03",
+    "n": 266,
+    "w": 237
+   },
+   {
+    "month": "2026-04",
+    "n": 259,
+    "w": 232
+   },
+   {
+    "month": "2026-05",
+    "n": 263,
+    "w": 231
+   },
+   {
+    "month": "2026-06",
+    "n": 274,
+    "w": 249
+   }
+  ],
+  "C05": [
+   {
+    "month": "2024-07",
+    "n": 535,
+    "w": 520
+   },
+   {
+    "month": "2024-08",
+    "n": 474,
+    "w": 462
+   },
+   {
+    "month": "2024-09",
+    "n": 507,
+    "w": 496
+   },
+   {
+    "month": "2024-10",
+    "n": 531,
+    "w": 514
+   },
+   {
+    "month": "2024-11",
+    "n": 493,
+    "w": 451
+   },
+   {
+    "month": "2024-12",
+    "n": 418,
+    "w": 369
+   },
+   {
+    "month": "2025-01",
+    "n": 541,
+    "w": 516
+   },
+   {
+    "month": "2025-02",
+    "n": 455,
+    "w": 442
+   },
+   {
+    "month": "2025-03",
+    "n": 518,
+    "w": 507
+   },
+   {
+    "month": "2025-04",
+    "n": 498,
+    "w": 485
+   },
+   {
+    "month": "2025-05",
+    "n": 508,
+    "w": 495
+   },
+   {
+    "month": "2025-06",
+    "n": 487,
+    "w": 476
+   },
+   {
+    "month": "2025-07",
+    "n": 383,
+    "w": 372
+   },
+   {
+    "month": "2025-08",
+    "n": 347,
+    "w": 334
+   },
+   {
+    "month": "2025-09",
+    "n": 394,
+    "w": 385
+   },
+   {
+    "month": "2025-10",
+    "n": 419,
+    "w": 406
+   },
+   {
+    "month": "2025-11",
+    "n": 341,
+    "w": 313
+   },
+   {
+    "month": "2025-12",
+    "n": 334,
+    "w": 285
+   },
+   {
+    "month": "2026-01",
+    "n": 386,
+    "w": 367
+   },
+   {
+    "month": "2026-02",
+    "n": 372,
+    "w": 354
+   },
+   {
+    "month": "2026-03",
+    "n": 400,
+    "w": 386
+   },
+   {
+    "month": "2026-04",
+    "n": 408,
+    "w": 399
+   },
+   {
+    "month": "2026-05",
+    "n": 379,
+    "w": 363
+   },
+   {
+    "month": "2026-06",
+    "n": 365,
+    "w": 355
+   }
+  ],
+  "C06": [
+   {
+    "month": "2024-07",
+    "n": 496,
+    "w": 478
+   },
+   {
+    "month": "2024-08",
+    "n": 466,
+    "w": 448
+   },
+   {
+    "month": "2024-09",
+    "n": 490,
+    "w": 467
+   },
+   {
+    "month": "2024-10",
+    "n": 518,
+    "w": 493
+   },
+   {
+    "month": "2024-11",
+    "n": 400,
+    "w": 366
+   },
+   {
+    "month": "2024-12",
+    "n": 393,
+    "w": 329
+   },
+   {
+    "month": "2025-01",
+    "n": 475,
+    "w": 450
+   },
+   {
+    "month": "2025-02",
+    "n": 411,
+    "w": 401
+   },
+   {
+    "month": "2025-03",
+    "n": 472,
+    "w": 448
+   },
+   {
+    "month": "2025-04",
+    "n": 431,
+    "w": 418
+   },
+   {
+    "month": "2025-05",
+    "n": 469,
+    "w": 450
+   },
+   {
+    "month": "2025-06",
+    "n": 468,
+    "w": 450
+   },
+   {
+    "month": "2025-07",
+    "n": 368,
+    "w": 362
+   },
+   {
+    "month": "2025-08",
+    "n": 353,
+    "w": 342
+   },
+   {
+    "month": "2025-09",
+    "n": 377,
+    "w": 362
+   },
+   {
+    "month": "2025-10",
+    "n": 355,
+    "w": 339
+   },
+   {
+    "month": "2025-11",
+    "n": 329,
+    "w": 302
+   },
+   {
+    "month": "2025-12",
+    "n": 308,
+    "w": 264
+   },
+   {
+    "month": "2026-01",
+    "n": 375,
+    "w": 364
+   },
+   {
+    "month": "2026-02",
+    "n": 354,
+    "w": 341
+   },
+   {
+    "month": "2026-03",
+    "n": 356,
+    "w": 345
+   },
+   {
+    "month": "2026-04",
+    "n": 355,
+    "w": 346
+   },
+   {
+    "month": "2026-05",
+    "n": 376,
+    "w": 361
+   },
+   {
+    "month": "2026-06",
+    "n": 357,
+    "w": 346
+   }
+  ],
+  "C07": [
+   {
+    "month": "2024-07",
+    "n": 366,
+    "w": 355
+   },
+   {
+    "month": "2024-08",
+    "n": 318,
+    "w": 310
+   },
+   {
+    "month": "2024-09",
+    "n": 361,
+    "w": 345
+   },
+   {
+    "month": "2024-10",
+    "n": 381,
+    "w": 369
+   },
+   {
+    "month": "2024-11",
+    "n": 319,
+    "w": 287
+   },
+   {
+    "month": "2024-12",
+    "n": 297,
+    "w": 238
+   },
+   {
+    "month": "2025-01",
+    "n": 325,
+    "w": 308
+   },
+   {
+    "month": "2025-02",
+    "n": 340,
+    "w": 328
+   },
+   {
+    "month": "2025-03",
+    "n": 391,
+    "w": 380
+   },
+   {
+    "month": "2025-04",
+    "n": 369,
+    "w": 346
+   },
+   {
+    "month": "2025-05",
+    "n": 345,
+    "w": 333
+   },
+   {
+    "month": "2025-06",
+    "n": 380,
+    "w": 364
+   },
+   {
+    "month": "2025-07",
+    "n": 299,
+    "w": 287
+   },
+   {
+    "month": "2025-08",
+    "n": 301,
+    "w": 288
+   },
+   {
+    "month": "2025-09",
+    "n": 272,
+    "w": 259
+   },
+   {
+    "month": "2025-10",
+    "n": 284,
+    "w": 273
+   },
+   {
+    "month": "2025-11",
+    "n": 282,
+    "w": 248
+   },
+   {
+    "month": "2025-12",
+    "n": 257,
+    "w": 220
+   },
+   {
+    "month": "2026-01",
+    "n": 270,
+    "w": 257
+   },
+   {
+    "month": "2026-02",
+    "n": 276,
+    "w": 264
+   },
+   {
+    "month": "2026-03",
+    "n": 275,
+    "w": 265
+   },
+   {
+    "month": "2026-04",
+    "n": 275,
+    "w": 268
+   },
+   {
+    "month": "2026-05",
+    "n": 298,
+    "w": 287
+   },
+   {
+    "month": "2026-06",
+    "n": 273,
+    "w": 262
+   }
+  ],
+  "C08": [
+   {
+    "month": "2024-07",
+    "n": 111,
+    "w": 80
+   },
+   {
+    "month": "2024-08",
+    "n": 142,
+    "w": 98
+   },
+   {
+    "month": "2024-09",
+    "n": 109,
+    "w": 79
+   },
+   {
+    "month": "2024-10",
+    "n": 116,
+    "w": 82
+   },
+   {
+    "month": "2024-11",
+    "n": 89,
+    "w": 65
+   },
+   {
+    "month": "2024-12",
+    "n": 110,
+    "w": 68
+   },
+   {
+    "month": "2025-01",
+    "n": 129,
+    "w": 88
+   },
+   {
+    "month": "2025-02",
+    "n": 123,
+    "w": 79
+   },
+   {
+    "month": "2025-03",
+    "n": 131,
+    "w": 90
+   },
+   {
+    "month": "2025-04",
+    "n": 146,
+    "w": 91
+   },
+   {
+    "month": "2025-05",
+    "n": 128,
+    "w": 96
+   },
+   {
+    "month": "2025-06",
+    "n": 139,
+    "w": 101
+   },
+   {
+    "month": "2025-07",
+    "n": 133,
+    "w": 106
+   },
+   {
+    "month": "2025-08",
+    "n": 119,
+    "w": 85
+   },
+   {
+    "month": "2025-09",
+    "n": 121,
+    "w": 85
+   },
+   {
+    "month": "2025-10",
+    "n": 132,
+    "w": 100
+   },
+   {
+    "month": "2025-11",
+    "n": 144,
+    "w": 98
+   },
+   {
+    "month": "2025-12",
+    "n": 110,
+    "w": 65
+   },
+   {
+    "month": "2026-01",
+    "n": 132,
+    "w": 88
+   },
+   {
+    "month": "2026-02",
+    "n": 119,
+    "w": 90
+   },
+   {
+    "month": "2026-03",
+    "n": 145,
+    "w": 105
+   },
+   {
+    "month": "2026-04",
+    "n": 125,
+    "w": 90
+   },
+   {
+    "month": "2026-05",
+    "n": 141,
+    "w": 104
+   },
+   {
+    "month": "2026-06",
+    "n": 124,
+    "w": 89
+   }
+  ],
+  "C09": [
+   {
+    "month": "2024-07",
+    "n": 136,
+    "w": 63
+   },
+   {
+    "month": "2024-08",
+    "n": 159,
+    "w": 80
+   },
+   {
+    "month": "2024-09",
+    "n": 121,
+    "w": 59
+   },
+   {
+    "month": "2024-10",
+    "n": 112,
+    "w": 56
+   },
+   {
+    "month": "2024-11",
+    "n": 130,
+    "w": 52
+   },
+   {
+    "month": "2024-12",
+    "n": 103,
+    "w": 36
+   },
+   {
+    "month": "2025-01",
+    "n": 132,
+    "w": 62
+   },
+   {
+    "month": "2025-02",
+    "n": 123,
+    "w": 58
+   },
+   {
+    "month": "2025-03",
+    "n": 146,
+    "w": 72
+   },
+   {
+    "month": "2025-04",
+    "n": 140,
+    "w": 69
+   },
+   {
+    "month": "2025-05",
+    "n": 136,
+    "w": 64
+   },
+   {
+    "month": "2025-06",
+    "n": 132,
+    "w": 56
+   },
+   {
+    "month": "2025-07",
+    "n": 137,
+    "w": 76
+   },
+   {
+    "month": "2025-08",
+    "n": 138,
+    "w": 81
+   },
+   {
+    "month": "2025-09",
+    "n": 155,
+    "w": 81
+   },
+   {
+    "month": "2025-10",
+    "n": 160,
+    "w": 83
+   },
+   {
+    "month": "2025-11",
+    "n": 126,
+    "w": 66
+   },
+   {
+    "month": "2025-12",
+    "n": 110,
+    "w": 49
+   },
+   {
+    "month": "2026-01",
+    "n": 153,
+    "w": 67
+   },
+   {
+    "month": "2026-02",
+    "n": 131,
+    "w": 65
+   },
+   {
+    "month": "2026-03",
+    "n": 167,
+    "w": 89
+   },
+   {
+    "month": "2026-04",
+    "n": 145,
+    "w": 78
+   },
+   {
+    "month": "2026-05",
+    "n": 148,
+    "w": 76
+   },
+   {
+    "month": "2026-06",
+    "n": 151,
+    "w": 80
+   }
+  ],
+  "C10": [
+   {
+    "month": "2024-07",
+    "n": 170,
+    "w": 66
+   },
+   {
+    "month": "2024-08",
+    "n": 151,
+    "w": 71
+   },
+   {
+    "month": "2024-09",
+    "n": 152,
+    "w": 55
+   },
+   {
+    "month": "2024-10",
+    "n": 168,
+    "w": 78
+   },
+   {
+    "month": "2024-11",
+    "n": 130,
+    "w": 48
+   },
+   {
+    "month": "2024-12",
+    "n": 150,
+    "w": 48
+   },
+   {
+    "month": "2025-01",
+    "n": 165,
+    "w": 69
+   },
+   {
+    "month": "2025-02",
+    "n": 142,
+    "w": 59
+   },
+   {
+    "month": "2025-03",
+    "n": 157,
+    "w": 60
+   },
+   {
+    "month": "2025-04",
+    "n": 147,
+    "w": 55
+   },
+   {
+    "month": "2025-05",
+    "n": 164,
+    "w": 52
+   },
+   {
+    "month": "2025-06",
+    "n": 156,
+    "w": 65
+   },
+   {
+    "month": "2025-07",
+    "n": 175,
+    "w": 79
+   },
+   {
+    "month": "2025-08",
+    "n": 177,
+    "w": 77
+   },
+   {
+    "month": "2025-09",
+    "n": 188,
+    "w": 84
+   },
+   {
+    "month": "2025-10",
+    "n": 179,
+    "w": 81
+   },
+   {
+    "month": "2025-11",
+    "n": 151,
+    "w": 69
+   },
+   {
+    "month": "2025-12",
+    "n": 142,
+    "w": 51
+   },
+   {
+    "month": "2026-01",
+    "n": 181,
+    "w": 84
+   },
+   {
+    "month": "2026-02",
+    "n": 192,
+    "w": 95
+   },
+   {
+    "month": "2026-03",
+    "n": 191,
+    "w": 76
+   },
+   {
+    "month": "2026-04",
+    "n": 185,
+    "w": 75
+   },
+   {
+    "month": "2026-05",
+    "n": 165,
+    "w": 71
+   },
+   {
+    "month": "2026-06",
+    "n": 192,
+    "w": 80
+   }
+  ],
+  "C11": [
+   {
+    "month": "2024-07",
+    "n": 176,
+    "w": 39
+   },
+   {
+    "month": "2024-08",
+    "n": 185,
+    "w": 43
+   },
+   {
+    "month": "2024-09",
+    "n": 178,
+    "w": 37
+   },
+   {
+    "month": "2024-10",
+    "n": 190,
+    "w": 41
+   },
+   {
+    "month": "2024-11",
+    "n": 162,
+    "w": 30
+   },
+   {
+    "month": "2024-12",
+    "n": 167,
+    "w": 24
+   },
+   {
+    "month": "2025-01",
+    "n": 171,
+    "w": 42
+   },
+   {
+    "month": "2025-02",
+    "n": 156,
+    "w": 38
+   },
+   {
+    "month": "2025-03",
+    "n": 165,
+    "w": 38
+   },
+   {
+    "month": "2025-04",
+    "n": 171,
+    "w": 34
+   },
+   {
+    "month": "2025-05",
+    "n": 158,
+    "w": 33
+   },
+   {
+    "month": "2025-06",
+    "n": 175,
+    "w": 38
+   },
+   {
+    "month": "2025-07",
+    "n": 224,
+    "w": 65
+   },
+   {
+    "month": "2025-08",
+    "n": 224,
+    "w": 51
+   },
+   {
+    "month": "2025-09",
+    "n": 214,
+    "w": 49
+   },
+   {
+    "month": "2025-10",
+    "n": 241,
+    "w": 62
+   },
+   {
+    "month": "2025-11",
+    "n": 195,
+    "w": 48
+   },
+   {
+    "month": "2025-12",
+    "n": 183,
+    "w": 42
+   },
+   {
+    "month": "2026-01",
+    "n": 229,
+    "w": 65
+   },
+   {
+    "month": "2026-02",
+    "n": 185,
+    "w": 45
+   },
+   {
+    "month": "2026-03",
+    "n": 224,
+    "w": 65
+   },
+   {
+    "month": "2026-04",
+    "n": 216,
+    "w": 65
+   },
+   {
+    "month": "2026-05",
+    "n": 224,
+    "w": 55
+   },
+   {
+    "month": "2026-06",
+    "n": 219,
+    "w": 52
+   }
+  ],
+  "C12": [
+   {
+    "month": "2024-07",
+    "n": 105,
+    "w": 7
+   },
+   {
+    "month": "2024-08",
+    "n": 113,
+    "w": 7
+   },
+   {
+    "month": "2024-09",
+    "n": 112,
+    "w": 12
+   },
+   {
+    "month": "2024-10",
+    "n": 127,
+    "w": 9
+   },
+   {
+    "month": "2024-11",
+    "n": 123,
+    "w": 9
+   },
+   {
+    "month": "2024-12",
+    "n": 111,
+    "w": 5
+   },
+   {
+    "month": "2025-01",
+    "n": 101,
+    "w": 7
+   },
+   {
+    "month": "2025-02",
+    "n": 106,
+    "w": 4
+   },
+   {
+    "month": "2025-03",
+    "n": 125,
+    "w": 11
+   },
+   {
+    "month": "2025-04",
+    "n": 113,
+    "w": 3
+   },
+   {
+    "month": "2025-05",
+    "n": 126,
+    "w": 4
+   },
+   {
+    "month": "2025-06",
+    "n": 109,
+    "w": 10
+   },
+   {
+    "month": "2025-07",
+    "n": 201,
+    "w": 22
+   },
+   {
+    "month": "2025-08",
+    "n": 167,
+    "w": 13
+   },
+   {
+    "month": "2025-09",
+    "n": 191,
+    "w": 20
+   },
+   {
+    "month": "2025-10",
+    "n": 178,
+    "w": 15
+   },
+   {
+    "month": "2025-11",
+    "n": 149,
+    "w": 20
+   },
+   {
+    "month": "2025-12",
+    "n": 159,
+    "w": 9
+   },
+   {
+    "month": "2026-01",
+    "n": 185,
+    "w": 19
+   },
+   {
+    "month": "2026-02",
+    "n": 168,
+    "w": 15
+   },
+   {
+    "month": "2026-03",
+    "n": 198,
+    "w": 24
+   },
+   {
+    "month": "2026-04",
+    "n": 193,
+    "w": 21
+   },
+   {
+    "month": "2026-05",
+    "n": 198,
+    "w": 23
+   },
+   {
+    "month": "2026-06",
+    "n": 194,
+    "w": 15
+   }
+  ],
+  "C13": [
+   {
+    "month": "2024-07",
+    "n": 142,
+    "w": 43
+   },
+   {
+    "month": "2024-08",
+    "n": 161,
+    "w": 54
+   },
+   {
+    "month": "2024-09",
+    "n": 142,
+    "w": 34
+   },
+   {
+    "month": "2024-10",
+    "n": 148,
+    "w": 48
+   },
+   {
+    "month": "2024-11",
+    "n": 117,
+    "w": 31
+   },
+   {
+    "month": "2024-12",
+    "n": 123,
+    "w": 29
+   },
+   {
+    "month": "2025-01",
+    "n": 151,
+    "w": 46
+   },
+   {
+    "month": "2025-02",
+    "n": 133,
+    "w": 35
+   },
+   {
+    "month": "2025-03",
+    "n": 132,
+    "w": 39
+   },
+   {
+    "month": "2025-04",
+    "n": 116,
+    "w": 37
+   },
+   {
+    "month": "2025-05",
+    "n": 140,
+    "w": 42
+   },
+   {
+    "month": "2025-06",
+    "n": 155,
+    "w": 55
+   },
+   {
+    "month": "2025-07",
+    "n": 164,
+    "w": 49
+   },
+   {
+    "month": "2025-08",
+    "n": 138,
+    "w": 48
+   },
+   {
+    "month": "2025-09",
+    "n": 173,
+    "w": 56
+   },
+   {
+    "month": "2025-10",
+    "n": 157,
+    "w": 51
+   },
+   {
+    "month": "2025-11",
+    "n": 121,
+    "w": 36
+   },
+   {
+    "month": "2025-12",
+    "n": 145,
+    "w": 54
+   },
+   {
+    "month": "2026-01",
+    "n": 188,
+    "w": 80
+   },
+   {
+    "month": "2026-02",
+    "n": 145,
+    "w": 41
+   },
+   {
+    "month": "2026-03",
+    "n": 166,
+    "w": 66
+   },
+   {
+    "month": "2026-04",
+    "n": 168,
+    "w": 63
+   },
+   {
+    "month": "2026-05",
+    "n": 164,
+    "w": 48
+   },
+   {
+    "month": "2026-06",
+    "n": 201,
+    "w": 63
+   }
+  ],
+  "C14": [
+   {
+    "month": "2024-07",
+    "n": 187,
+    "w": 49
+   },
+   {
+    "month": "2024-08",
+    "n": 171,
+    "w": 43
+   },
+   {
+    "month": "2024-09",
+    "n": 203,
+    "w": 68
+   },
+   {
+    "month": "2024-10",
+    "n": 201,
+    "w": 60
+   },
+   {
+    "month": "2024-11",
+    "n": 184,
+    "w": 37
+   },
+   {
+    "month": "2024-12",
+    "n": 165,
+    "w": 49
+   },
+   {
+    "month": "2025-01",
+    "n": 185,
+    "w": 43
+   },
+   {
+    "month": "2025-02",
+    "n": 178,
+    "w": 43
+   },
+   {
+    "month": "2025-03",
+    "n": 204,
+    "w": 68
+   },
+   {
+    "month": "2025-04",
+    "n": 188,
+    "w": 49
+   },
+   {
+    "month": "2025-05",
+    "n": 205,
+    "w": 43
+   },
+   {
+    "month": "2025-06",
+    "n": 174,
+    "w": 40
+   },
+   {
+    "month": "2025-07",
+    "n": 302,
+    "w": 95
+   },
+   {
+    "month": "2025-08",
+    "n": 287,
+    "w": 83
+   },
+   {
+    "month": "2025-09",
+    "n": 293,
+    "w": 92
+   },
+   {
+    "month": "2025-10",
+    "n": 270,
+    "w": 89
+   },
+   {
+    "month": "2025-11",
+    "n": 227,
+    "w": 74
+   },
+   {
+    "month": "2025-12",
+    "n": 242,
+    "w": 63
+   },
+   {
+    "month": "2026-01",
+    "n": 292,
+    "w": 82
+   },
+   {
+    "month": "2026-02",
+    "n": 222,
+    "w": 63
+   },
+   {
+    "month": "2026-03",
+    "n": 260,
+    "w": 101
+   },
+   {
+    "month": "2026-04",
+    "n": 274,
+    "w": 83
+   },
+   {
+    "month": "2026-05",
+    "n": 295,
+    "w": 80
+   },
+   {
+    "month": "2026-06",
+    "n": 287,
+    "w": 84
+   }
+  ],
+  "C15": [
+   {
+    "month": "2024-07",
+    "n": 81,
+    "w": 48
+   },
+   {
+    "month": "2024-08",
+    "n": 67,
+    "w": 42
+   },
+   {
+    "month": "2024-09",
+    "n": 94,
+    "w": 59
+   },
+   {
+    "month": "2024-10",
+    "n": 67,
+    "w": 45
+   },
+   {
+    "month": "2024-11",
+    "n": 66,
+    "w": 44
+   },
+   {
+    "month": "2024-12",
+    "n": 66,
+    "w": 38
+   },
+   {
+    "month": "2025-01",
+    "n": 67,
+    "w": 46
+   },
+   {
+    "month": "2025-02",
+    "n": 76,
+    "w": 48
+   },
+   {
+    "month": "2025-03",
+    "n": 79,
+    "w": 49
+   },
+   {
+    "month": "2025-04",
+    "n": 68,
+    "w": 46
+   },
+   {
+    "month": "2025-05",
+    "n": 66,
+    "w": 41
+   },
+   {
+    "month": "2025-06",
+    "n": 84,
+    "w": 56
+   },
+   {
+    "month": "2025-07",
+    "n": 72,
+    "w": 44
+   },
+   {
+    "month": "2025-08",
+    "n": 75,
+    "w": 46
+   },
+   {
+    "month": "2025-09",
+    "n": 88,
+    "w": 51
+   },
+   {
+    "month": "2025-10",
+    "n": 89,
+    "w": 59
+   },
+   {
+    "month": "2025-11",
+    "n": 64,
+    "w": 51
+   },
+   {
+    "month": "2025-12",
+    "n": 66,
+    "w": 34
+   },
+   {
+    "month": "2026-01",
+    "n": 77,
+    "w": 54
+   },
+   {
+    "month": "2026-02",
+    "n": 65,
+    "w": 43
+   },
+   {
+    "month": "2026-03",
+    "n": 92,
+    "w": 58
+   },
+   {
+    "month": "2026-04",
+    "n": 69,
+    "w": 39
+   },
+   {
+    "month": "2026-05",
+    "n": 79,
+    "w": 55
+   },
+   {
+    "month": "2026-06",
+    "n": 82,
+    "w": 58
+   }
+  ],
+  "C16": [
+   {
+    "month": "2024-07",
+    "n": 76,
+    "w": 50
+   },
+   {
+    "month": "2024-08",
+    "n": 52,
+    "w": 36
+   },
+   {
+    "month": "2024-09",
+    "n": 44,
+    "w": 37
+   },
+   {
+    "month": "2024-10",
+    "n": 60,
+    "w": 40
+   },
+   {
+    "month": "2024-11",
+    "n": 48,
+    "w": 34
+   },
+   {
+    "month": "2024-12",
+    "n": 54,
+    "w": 36
+   },
+   {
+    "month": "2025-01",
+    "n": 57,
+    "w": 38
+   },
+   {
+    "month": "2025-02",
+    "n": 52,
+    "w": 41
+   },
+   {
+    "month": "2025-03",
+    "n": 51,
+    "w": 32
+   },
+   {
+    "month": "2025-04",
+    "n": 74,
+    "w": 51
+   },
+   {
+    "month": "2025-05",
+    "n": 65,
+    "w": 49
+   },
+   {
+    "month": "2025-06",
+    "n": 50,
+    "w": 32
+   },
+   {
+    "month": "2025-07",
+    "n": 65,
+    "w": 49
+   },
+   {
+    "month": "2025-08",
+    "n": 65,
+    "w": 40
+   },
+   {
+    "month": "2025-09",
+    "n": 49,
+    "w": 31
+   },
+   {
+    "month": "2025-10",
+    "n": 74,
+    "w": 51
+   },
+   {
+    "month": "2025-11",
+    "n": 56,
+    "w": 34
+   },
+   {
+    "month": "2025-12",
+    "n": 57,
+    "w": 39
+   },
+   {
+    "month": "2026-01",
+    "n": 61,
+    "w": 36
+   },
+   {
+    "month": "2026-02",
+    "n": 50,
+    "w": 33
+   },
+   {
+    "month": "2026-03",
+    "n": 60,
+    "w": 42
+   },
+   {
+    "month": "2026-04",
+    "n": 63,
+    "w": 48
+   },
+   {
+    "month": "2026-05",
+    "n": 55,
+    "w": 39
+   },
+   {
+    "month": "2026-06",
+    "n": 59,
+    "w": 40
+   }
+  ],
+  "C17": [
+   {
+    "month": "2024-07",
+    "n": 82,
+    "w": 45
+   },
+   {
+    "month": "2024-08",
+    "n": 89,
+    "w": 41
+   },
+   {
+    "month": "2024-09",
+    "n": 68,
+    "w": 25
+   },
+   {
+    "month": "2024-10",
+    "n": 96,
+    "w": 45
+   },
+   {
+    "month": "2024-11",
+    "n": 79,
+    "w": 35
+   },
+   {
+    "month": "2024-12",
+    "n": 72,
+    "w": 25
+   },
+   {
+    "month": "2025-01",
+    "n": 74,
+    "w": 27
+   },
+   {
+    "month": "2025-02",
+    "n": 84,
+    "w": 30
+   },
+   {
+    "month": "2025-03",
+    "n": 91,
+    "w": 41
+   },
+   {
+    "month": "2025-04",
+    "n": 99,
+    "w": 41
+   },
+   {
+    "month": "2025-05",
+    "n": 61,
+    "w": 34
+   },
+   {
+    "month": "2025-06",
+    "n": 80,
+    "w": 40
+   },
+   {
+    "month": "2025-07",
+    "n": 81,
+    "w": 38
+   },
+   {
+    "month": "2025-08",
+    "n": 73,
+    "w": 42
+   },
+   {
+    "month": "2025-09",
+    "n": 84,
+    "w": 41
+   },
+   {
+    "month": "2025-10",
+    "n": 79,
+    "w": 31
+   },
+   {
+    "month": "2025-11",
+    "n": 82,
+    "w": 38
+   },
+   {
+    "month": "2025-12",
+    "n": 74,
+    "w": 26
+   },
+   {
+    "month": "2026-01",
+    "n": 91,
+    "w": 35
+   },
+   {
+    "month": "2026-02",
+    "n": 75,
+    "w": 42
+   },
+   {
+    "month": "2026-03",
+    "n": 88,
+    "w": 47
+   },
+   {
+    "month": "2026-04",
+    "n": 106,
+    "w": 48
+   },
+   {
+    "month": "2026-05",
+    "n": 109,
+    "w": 56
+   },
+   {
+    "month": "2026-06",
+    "n": 86,
+    "w": 35
+   }
+  ],
+  "C18": [
+   {
+    "month": "2024-07",
+    "n": 239,
+    "w": 48
+   },
+   {
+    "month": "2024-08",
+    "n": 223,
+    "w": 45
+   },
+   {
+    "month": "2024-09",
+    "n": 203,
+    "w": 36
+   },
+   {
+    "month": "2024-10",
+    "n": 239,
+    "w": 45
+   },
+   {
+    "month": "2024-11",
+    "n": 207,
+    "w": 39
+   },
+   {
+    "month": "2024-12",
+    "n": 172,
+    "w": 26
+   },
+   {
+    "month": "2025-01",
+    "n": 194,
+    "w": 34
+   },
+   {
+    "month": "2025-02",
+    "n": 193,
+    "w": 42
+   },
+   {
+    "month": "2025-03",
+    "n": 245,
+    "w": 35
+   },
+   {
+    "month": "2025-04",
+    "n": 213,
+    "w": 37
+   },
+   {
+    "month": "2025-05",
+    "n": 206,
+    "w": 29
+   },
+   {
+    "month": "2025-06",
+    "n": 207,
+    "w": 38
+   },
+   {
+    "month": "2025-07",
+    "n": 376,
+    "w": 84
+   },
+   {
+    "month": "2025-08",
+    "n": 326,
+    "w": 72
+   },
+   {
+    "month": "2025-09",
+    "n": 320,
+    "w": 73
+   },
+   {
+    "month": "2025-10",
+    "n": 334,
+    "w": 61
+   },
+   {
+    "month": "2025-11",
+    "n": 305,
+    "w": 68
+   },
+   {
+    "month": "2025-12",
+    "n": 291,
+    "w": 59
+   },
+   {
+    "month": "2026-01",
+    "n": 296,
+    "w": 68
+   },
+   {
+    "month": "2026-02",
+    "n": 339,
+    "w": 82
+   },
+   {
+    "month": "2026-03",
+    "n": 364,
+    "w": 85
+   },
+   {
+    "month": "2026-04",
+    "n": 326,
+    "w": 77
+   },
+   {
+    "month": "2026-05",
+    "n": 329,
+    "w": 83
+   },
+   {
+    "month": "2026-06",
+    "n": 324,
+    "w": 62
+   }
+  ],
+  "C19": [
+   {
+    "month": "2024-07",
+    "n": 271,
+    "w": 149
+   },
+   {
+    "month": "2024-08",
+    "n": 246,
+    "w": 127
+   },
+   {
+    "month": "2024-09",
+    "n": 239,
+    "w": 132
+   },
+   {
+    "month": "2024-10",
+    "n": 266,
+    "w": 146
+   },
+   {
+    "month": "2024-11",
+    "n": 227,
+    "w": 120
+   },
+   {
+    "month": "2024-12",
+    "n": 235,
+    "w": 95
+   },
+   {
+    "month": "2025-01",
+    "n": 286,
+    "w": 156
+   },
+   {
+    "month": "2025-02",
+    "n": 267,
+    "w": 155
+   },
+   {
+    "month": "2025-03",
+    "n": 260,
+    "w": 140
+   },
+   {
+    "month": "2025-04",
+    "n": 270,
+    "w": 155
+   },
+   {
+    "month": "2025-05",
+    "n": 297,
+    "w": 159
+   },
+   {
+    "month": "2025-06",
+    "n": 254,
+    "w": 130
+   },
+   {
+    "month": "2025-07",
+    "n": 288,
+    "w": 152
+   },
+   {
+    "month": "2025-08",
+    "n": 287,
+    "w": 166
+   },
+   {
+    "month": "2025-09",
+    "n": 281,
+    "w": 165
+   },
+   {
+    "month": "2025-10",
+    "n": 303,
+    "w": 182
+   },
+   {
+    "month": "2025-11",
+    "n": 270,
+    "w": 148
+   },
+   {
+    "month": "2025-12",
+    "n": 237,
+    "w": 121
+   },
+   {
+    "month": "2026-01",
+    "n": 247,
+    "w": 139
+   },
+   {
+    "month": "2026-02",
+    "n": 276,
+    "w": 158
+   },
+   {
+    "month": "2026-03",
+    "n": 314,
+    "w": 156
+   },
+   {
+    "month": "2026-04",
+    "n": 299,
+    "w": 178
+   },
+   {
+    "month": "2026-05",
+    "n": 296,
+    "w": 186
+   },
+   {
+    "month": "2026-06",
+    "n": 285,
+    "w": 161
+   }
+  ],
+  "C20": [
+   {
+    "month": "2024-07",
+    "n": 218,
+    "w": 85
+   },
+   {
+    "month": "2024-08",
+    "n": 198,
+    "w": 83
+   },
+   {
+    "month": "2024-09",
+    "n": 192,
+    "w": 69
+   },
+   {
+    "month": "2024-10",
+    "n": 197,
+    "w": 81
+   },
+   {
+    "month": "2024-11",
+    "n": 203,
+    "w": 76
+   },
+   {
+    "month": "2024-12",
+    "n": 167,
+    "w": 59
+   },
+   {
+    "month": "2025-01",
+    "n": 201,
+    "w": 79
+   },
+   {
+    "month": "2025-02",
+    "n": 196,
+    "w": 82
+   },
+   {
+    "month": "2025-03",
+    "n": 187,
+    "w": 84
+   },
+   {
+    "month": "2025-04",
+    "n": 185,
+    "w": 71
+   },
+   {
+    "month": "2025-05",
+    "n": 196,
+    "w": 85
+   },
+   {
+    "month": "2025-06",
+    "n": 207,
+    "w": 86
+   },
+   {
+    "month": "2025-07",
+    "n": 217,
+    "w": 91
+   },
+   {
+    "month": "2025-08",
+    "n": 224,
+    "w": 102
+   },
+   {
+    "month": "2025-09",
+    "n": 234,
+    "w": 111
+   },
+   {
+    "month": "2025-10",
+    "n": 220,
+    "w": 94
+   },
+   {
+    "month": "2025-11",
+    "n": 186,
+    "w": 80
+   },
+   {
+    "month": "2025-12",
+    "n": 194,
+    "w": 79
+   },
+   {
+    "month": "2026-01",
+    "n": 197,
+    "w": 82
+   },
+   {
+    "month": "2026-02",
+    "n": 216,
+    "w": 95
+   },
+   {
+    "month": "2026-03",
+    "n": 222,
+    "w": 99
+   },
+   {
+    "month": "2026-04",
+    "n": 221,
+    "w": 114
+   },
+   {
+    "month": "2026-05",
+    "n": 241,
+    "w": 103
+   },
+   {
+    "month": "2026-06",
+    "n": 205,
+    "w": 94
+   }
+  ],
+  "C21": [
+   {
+    "month": "2024-07",
+    "n": 148,
+    "w": 54
+   },
+   {
+    "month": "2024-08",
+    "n": 188,
+    "w": 69
+   },
+   {
+    "month": "2024-09",
+    "n": 166,
+    "w": 60
+   },
+   {
+    "month": "2024-10",
+    "n": 172,
+    "w": 61
+   },
+   {
+    "month": "2024-11",
+    "n": 172,
+    "w": 51
+   },
+   {
+    "month": "2024-12",
+    "n": 151,
+    "w": 65
+   },
+   {
+    "month": "2025-01",
+    "n": 160,
+    "w": 60
+   },
+   {
+    "month": "2025-02",
+    "n": 143,
+    "w": 48
+   },
+   {
+    "month": "2025-03",
+    "n": 152,
+    "w": 59
+   },
+   {
+    "month": "2025-04",
+    "n": 157,
+    "w": 62
+   },
+   {
+    "month": "2025-05",
+    "n": 177,
+    "w": 62
+   },
+   {
+    "month": "2025-06",
+    "n": 178,
+    "w": 59
+   },
+   {
+    "month": "2025-07",
+    "n": 163,
+    "w": 60
+   },
+   {
+    "month": "2025-08",
+    "n": 200,
+    "w": 79
+   },
+   {
+    "month": "2025-09",
+    "n": 183,
+    "w": 67
+   },
+   {
+    "month": "2025-10",
+    "n": 195,
+    "w": 76
+   },
+   {
+    "month": "2025-11",
+    "n": 148,
+    "w": 48
+   },
+   {
+    "month": "2025-12",
+    "n": 157,
+    "w": 59
+   },
+   {
+    "month": "2026-01",
+    "n": 192,
+    "w": 78
+   },
+   {
+    "month": "2026-02",
+    "n": 157,
+    "w": 63
+   },
+   {
+    "month": "2026-03",
+    "n": 173,
+    "w": 83
+   },
+   {
+    "month": "2026-04",
+    "n": 174,
+    "w": 73
+   },
+   {
+    "month": "2026-05",
+    "n": 203,
+    "w": 81
+   },
+   {
+    "month": "2026-06",
+    "n": 176,
+    "w": 77
+   }
+  ],
+  "C22": [
+   {
+    "month": "2024-07",
+    "n": 162,
+    "w": 67
+   },
+   {
+    "month": "2024-08",
+    "n": 152,
+    "w": 61
+   },
+   {
+    "month": "2024-09",
+    "n": 132,
+    "w": 59
+   },
+   {
+    "month": "2024-10",
+    "n": 153,
+    "w": 54
+   },
+   {
+    "month": "2024-11",
+    "n": 133,
+    "w": 59
+   },
+   {
+    "month": "2024-12",
+    "n": 124,
+    "w": 35
+   },
+   {
+    "month": "2025-01",
+    "n": 145,
+    "w": 45
+   },
+   {
+    "month": "2025-02",
+    "n": 149,
+    "w": 47
+   },
+   {
+    "month": "2025-03",
+    "n": 164,
+    "w": 61
+   },
+   {
+    "month": "2025-04",
+    "n": 149,
+    "w": 53
+   },
+   {
+    "month": "2025-05",
+    "n": 168,
+    "w": 67
+   },
+   {
+    "month": "2025-06",
+    "n": 128,
+    "w": 42
+   },
+   {
+    "month": "2025-07",
+    "n": 194,
+    "w": 80
+   },
+   {
+    "month": "2025-08",
+    "n": 196,
+    "w": 67
+   },
+   {
+    "month": "2025-09",
+    "n": 181,
+    "w": 73
+   },
+   {
+    "month": "2025-10",
+    "n": 192,
+    "w": 75
+   },
+   {
+    "month": "2025-11",
+    "n": 165,
+    "w": 62
+   },
+   {
+    "month": "2025-12",
+    "n": 173,
+    "w": 59
+   },
+   {
+    "month": "2026-01",
+    "n": 164,
+    "w": 73
+   },
+   {
+    "month": "2026-02",
+    "n": 156,
+    "w": 71
+   },
+   {
+    "month": "2026-03",
+    "n": 180,
+    "w": 68
+   },
+   {
+    "month": "2026-04",
+    "n": 165,
+    "w": 69
+   },
+   {
+    "month": "2026-05",
+    "n": 198,
+    "w": 80
+   },
+   {
+    "month": "2026-06",
+    "n": 183,
+    "w": 73
+   }
+  ],
+  "C23": [
+   {
+    "month": "2024-07",
+    "n": 71,
+    "w": 17
+   },
+   {
+    "month": "2024-08",
+    "n": 58,
+    "w": 14
+   },
+   {
+    "month": "2024-09",
+    "n": 76,
+    "w": 19
+   },
+   {
+    "month": "2024-10",
+    "n": 78,
+    "w": 17
+   },
+   {
+    "month": "2024-11",
+    "n": 57,
+    "w": 13
+   },
+   {
+    "month": "2024-12",
+    "n": 68,
+    "w": 16
+   },
+   {
+    "month": "2025-01",
+    "n": 53,
+    "w": 12
+   },
+   {
+    "month": "2025-02",
+    "n": 79,
+    "w": 25
+   },
+   {
+    "month": "2025-03",
+    "n": 48,
+    "w": 11
+   },
+   {
+    "month": "2025-04",
+    "n": 59,
+    "w": 16
+   },
+   {
+    "month": "2025-05",
+    "n": 66,
+    "w": 16
+   },
+   {
+    "month": "2025-06",
+    "n": 66,
+    "w": 14
+   },
+   {
+    "month": "2025-07",
+    "n": 67,
+    "w": 18
+   },
+   {
+    "month": "2025-08",
+    "n": 78,
+    "w": 24
+   },
+   {
+    "month": "2025-09",
+    "n": 62,
+    "w": 14
+   },
+   {
+    "month": "2025-10",
+    "n": 90,
+    "w": 28
+   },
+   {
+    "month": "2025-11",
+    "n": 59,
+    "w": 22
+   },
+   {
+    "month": "2025-12",
+    "n": 62,
+    "w": 10
+   },
+   {
+    "month": "2026-01",
+    "n": 73,
+    "w": 17
+   },
+   {
+    "month": "2026-02",
+    "n": 66,
+    "w": 22
+   },
+   {
+    "month": "2026-03",
+    "n": 94,
+    "w": 24
+   },
+   {
+    "month": "2026-04",
+    "n": 76,
+    "w": 22
+   },
+   {
+    "month": "2026-05",
+    "n": 73,
+    "w": 21
+   },
+   {
+    "month": "2026-06",
+    "n": 82,
+    "w": 32
+   }
+  ],
+  "C24": [
+   {
+    "month": "2024-07",
+    "n": 124,
+    "w": 23
+   },
+   {
+    "month": "2024-08",
+    "n": 94,
+    "w": 11
+   },
+   {
+    "month": "2024-09",
+    "n": 89,
+    "w": 17
+   },
+   {
+    "month": "2024-10",
+    "n": 89,
+    "w": 10
+   },
+   {
+    "month": "2024-11",
+    "n": 96,
+    "w": 18
+   },
+   {
+    "month": "2024-12",
+    "n": 76,
+    "w": 10
+   },
+   {
+    "month": "2025-01",
+    "n": 94,
+    "w": 15
+   },
+   {
+    "month": "2025-02",
+    "n": 69,
+    "w": 15
+   },
+   {
+    "month": "2025-03",
+    "n": 94,
+    "w": 9
+   },
+   {
+    "month": "2025-04",
+    "n": 83,
+    "w": 18
+   },
+   {
+    "month": "2025-05",
+    "n": 88,
+    "w": 12
+   },
+   {
+    "month": "2025-06",
+    "n": 85,
+    "w": 10
+   },
+   {
+    "month": "2025-07",
+    "n": 138,
+    "w": 16
+   },
+   {
+    "month": "2025-08",
+    "n": 138,
+    "w": 25
+   },
+   {
+    "month": "2025-09",
+    "n": 123,
+    "w": 24
+   },
+   {
+    "month": "2025-10",
+    "n": 122,
+    "w": 22
+   },
+   {
+    "month": "2025-11",
+    "n": 117,
+    "w": 28
+   },
+   {
+    "month": "2025-12",
+    "n": 107,
+    "w": 14
+   },
+   {
+    "month": "2026-01",
+    "n": 140,
+    "w": 24
+   },
+   {
+    "month": "2026-02",
+    "n": 113,
+    "w": 28
+   },
+   {
+    "month": "2026-03",
+    "n": 132,
+    "w": 20
+   },
+   {
+    "month": "2026-04",
+    "n": 130,
+    "w": 23
+   },
+   {
+    "month": "2026-05",
+    "n": 124,
+    "w": 20
+   },
+   {
+    "month": "2026-06",
+    "n": 124,
+    "w": 25
+   }
+  ],
+  "C25": [
+   {
+    "month": "2024-07",
+    "n": 183,
+    "w": 145
+   },
+   {
+    "month": "2024-08",
+    "n": 190,
+    "w": 157
+   },
+   {
+    "month": "2024-09",
+    "n": 163,
+    "w": 127
+   },
+   {
+    "month": "2024-10",
+    "n": 218,
+    "w": 174
+   },
+   {
+    "month": "2024-11",
+    "n": 167,
+    "w": 134
+   },
+   {
+    "month": "2024-12",
+    "n": 148,
+    "w": 110
+   },
+   {
+    "month": "2025-01",
+    "n": 201,
+    "w": 167
+   },
+   {
+    "month": "2025-02",
+    "n": 148,
+    "w": 117
+   },
+   {
+    "month": "2025-03",
+    "n": 199,
+    "w": 164
+   },
+   {
+    "month": "2025-04",
+    "n": 190,
+    "w": 152
+   },
+   {
+    "month": "2025-05",
+    "n": 159,
+    "w": 132
+   },
+   {
+    "month": "2025-06",
+    "n": 187,
+    "w": 147
+   },
+   {
+    "month": "2025-07",
+    "n": 163,
+    "w": 136
+   },
+   {
+    "month": "2025-08",
+    "n": 192,
+    "w": 153
+   },
+   {
+    "month": "2025-09",
+    "n": 153,
+    "w": 124
+   },
+   {
+    "month": "2025-10",
+    "n": 200,
+    "w": 165
+   },
+   {
+    "month": "2025-11",
+    "n": 156,
+    "w": 120
+   },
+   {
+    "month": "2025-12",
+    "n": 156,
+    "w": 115
+   },
+   {
+    "month": "2026-01",
+    "n": 190,
+    "w": 158
+   },
+   {
+    "month": "2026-02",
+    "n": 177,
+    "w": 152
+   },
+   {
+    "month": "2026-03",
+    "n": 189,
+    "w": 158
+   },
+   {
+    "month": "2026-04",
+    "n": 193,
+    "w": 156
+   },
+   {
+    "month": "2026-05",
+    "n": 208,
+    "w": 158
+   },
+   {
+    "month": "2026-06",
+    "n": 168,
+    "w": 135
+   }
+  ],
+  "C26": [
+   {
+    "month": "2024-07",
+    "n": 107,
+    "w": 41
+   },
+   {
+    "month": "2024-08",
+    "n": 111,
+    "w": 50
+   },
+   {
+    "month": "2024-09",
+    "n": 108,
+    "w": 45
+   },
+   {
+    "month": "2024-10",
+    "n": 89,
+    "w": 40
+   },
+   {
+    "month": "2024-11",
+    "n": 92,
+    "w": 38
+   },
+   {
+    "month": "2024-12",
+    "n": 102,
+    "w": 37
+   },
+   {
+    "month": "2025-01",
+    "n": 113,
+    "w": 45
+   },
+   {
+    "month": "2025-02",
+    "n": 102,
+    "w": 52
+   },
+   {
+    "month": "2025-03",
+    "n": 129,
+    "w": 47
+   },
+   {
+    "month": "2025-04",
+    "n": 113,
+    "w": 41
+   },
+   {
+    "month": "2025-05",
+    "n": 103,
+    "w": 42
+   },
+   {
+    "month": "2025-06",
+    "n": 107,
+    "w": 41
+   },
+   {
+    "month": "2025-07",
+    "n": 113,
+    "w": 42
+   },
+   {
+    "month": "2025-08",
+    "n": 105,
+    "w": 48
+   },
+   {
+    "month": "2025-09",
+    "n": 110,
+    "w": 54
+   },
+   {
+    "month": "2025-10",
+    "n": 123,
+    "w": 56
+   },
+   {
+    "month": "2025-11",
+    "n": 89,
+    "w": 40
+   },
+   {
+    "month": "2025-12",
+    "n": 97,
+    "w": 33
+   },
+   {
+    "month": "2026-01",
+    "n": 128,
+    "w": 60
+   },
+   {
+    "month": "2026-02",
+    "n": 108,
+    "w": 53
+   },
+   {
+    "month": "2026-03",
+    "n": 128,
+    "w": 39
+   },
+   {
+    "month": "2026-04",
+    "n": 131,
+    "w": 63
+   },
+   {
+    "month": "2026-05",
+    "n": 120,
+    "w": 46
+   },
+   {
+    "month": "2026-06",
+    "n": 106,
+    "w": 47
+   }
+  ],
+  "C27": [
+   {
+    "month": "2024-07",
+    "n": 344,
+    "w": 294
+   },
+   {
+    "month": "2024-08",
+    "n": 306,
+    "w": 245
+   },
+   {
+    "month": "2024-09",
+    "n": 337,
+    "w": 280
+   },
+   {
+    "month": "2024-10",
+    "n": 331,
+    "w": 283
+   },
+   {
+    "month": "2024-11",
+    "n": 284,
+    "w": 229
+   },
+   {
+    "month": "2024-12",
+    "n": 269,
+    "w": 197
+   },
+   {
+    "month": "2025-01",
+    "n": 325,
+    "w": 268
+   },
+   {
+    "month": "2025-02",
+    "n": 276,
+    "w": 237
+   },
+   {
+    "month": "2025-03",
+    "n": 323,
+    "w": 270
+   },
+   {
+    "month": "2025-04",
+    "n": 345,
+    "w": 294
+   },
+   {
+    "month": "2025-05",
+    "n": 342,
+    "w": 293
+   },
+   {
+    "month": "2025-06",
+    "n": 318,
+    "w": 266
+   },
+   {
+    "month": "2025-07",
+    "n": 230,
+    "w": 202
+   },
+   {
+    "month": "2025-08",
+    "n": 245,
+    "w": 214
+   },
+   {
+    "month": "2025-09",
+    "n": 228,
+    "w": 203
+   },
+   {
+    "month": "2025-10",
+    "n": 259,
+    "w": 223
+   },
+   {
+    "month": "2025-11",
+    "n": 247,
+    "w": 202
+   },
+   {
+    "month": "2025-12",
+    "n": 206,
+    "w": 159
+   },
+   {
+    "month": "2026-01",
+    "n": 257,
+    "w": 217
+   },
+   {
+    "month": "2026-02",
+    "n": 222,
+    "w": 187
+   },
+   {
+    "month": "2026-03",
+    "n": 222,
+    "w": 186
+   },
+   {
+    "month": "2026-04",
+    "n": 236,
+    "w": 205
+   },
+   {
+    "month": "2026-05",
+    "n": 220,
+    "w": 195
+   },
+   {
+    "month": "2026-06",
+    "n": 242,
+    "w": 203
+   }
+  ],
+  "C28": [
+   {
+    "month": "2024-07",
+    "n": 239,
+    "w": 29
+   },
+   {
+    "month": "2024-08",
+    "n": 192,
+    "w": 25
+   },
+   {
+    "month": "2024-09",
+    "n": 218,
+    "w": 26
+   },
+   {
+    "month": "2024-10",
+    "n": 210,
+    "w": 20
+   },
+   {
+    "month": "2024-11",
+    "n": 196,
+    "w": 24
+   },
+   {
+    "month": "2024-12",
+    "n": 191,
+    "w": 22
+   },
+   {
+    "month": "2025-01",
+    "n": 209,
+    "w": 24
+   },
+   {
+    "month": "2025-02",
+    "n": 204,
+    "w": 22
+   },
+   {
+    "month": "2025-03",
+    "n": 189,
+    "w": 25
+   },
+   {
+    "month": "2025-04",
+    "n": 171,
+    "w": 21
+   },
+   {
+    "month": "2025-05",
+    "n": 219,
+    "w": 28
+   },
+   {
+    "month": "2025-06",
+    "n": 209,
+    "w": 24
+   },
+   {
+    "month": "2025-07",
+    "n": 305,
+    "w": 41
+   },
+   {
+    "month": "2025-08",
+    "n": 315,
+    "w": 50
+   },
+   {
+    "month": "2025-09",
+    "n": 310,
+    "w": 44
+   },
+   {
+    "month": "2025-10",
+    "n": 310,
+    "w": 48
+   },
+   {
+    "month": "2025-11",
+    "n": 258,
+    "w": 34
+   },
+   {
+    "month": "2025-12",
+    "n": 264,
+    "w": 37
+   },
+   {
+    "month": "2026-01",
+    "n": 332,
+    "w": 46
+   },
+   {
+    "month": "2026-02",
+    "n": 301,
+    "w": 46
+   },
+   {
+    "month": "2026-03",
+    "n": 334,
+    "w": 59
+   },
+   {
+    "month": "2026-04",
+    "n": 316,
+    "w": 39
+   },
+   {
+    "month": "2026-05",
+    "n": 330,
+    "w": 45
+   },
+   {
+    "month": "2026-06",
+    "n": 302,
+    "w": 42
+   }
+  ],
+  "C29": [
+   {
+    "month": "2024-07",
+    "n": 42,
+    "w": 10
+   },
+   {
+    "month": "2024-08",
+    "n": 51,
+    "w": 7
+   },
+   {
+    "month": "2024-09",
+    "n": 57,
+    "w": 10
+   },
+   {
+    "month": "2024-10",
+    "n": 50,
+    "w": 8
+   },
+   {
+    "month": "2024-11",
+    "n": 52,
+    "w": 15
+   },
+   {
+    "month": "2024-12",
+    "n": 51,
+    "w": 5
+   },
+   {
+    "month": "2025-01",
+    "n": 34,
+    "w": 3
+   },
+   {
+    "month": "2025-02",
+    "n": 46,
+    "w": 15
+   },
+   {
+    "month": "2025-03",
+    "n": 54,
+    "w": 12
+   },
+   {
+    "month": "2025-04",
+    "n": 49,
+    "w": 14
+   },
+   {
+    "month": "2025-05",
+    "n": 45,
+    "w": 16
+   },
+   {
+    "month": "2025-06",
+    "n": 50,
+    "w": 10
+   },
+   {
+    "month": "2025-07",
+    "n": 54,
+    "w": 9
+   },
+   {
+    "month": "2025-08",
+    "n": 72,
+    "w": 19
+   },
+   {
+    "month": "2025-09",
+    "n": 41,
+    "w": 11
+   },
+   {
+    "month": "2025-10",
+    "n": 60,
+    "w": 13
+   },
+   {
+    "month": "2025-11",
+    "n": 45,
+    "w": 10
+   },
+   {
+    "month": "2025-12",
+    "n": 46,
+    "w": 11
+   },
+   {
+    "month": "2026-01",
+    "n": 73,
+    "w": 17
+   },
+   {
+    "month": "2026-02",
+    "n": 61,
+    "w": 14
+   },
+   {
+    "month": "2026-03",
+    "n": 62,
+    "w": 7
+   },
+   {
+    "month": "2026-04",
+    "n": 54,
+    "w": 12
+   },
+   {
+    "month": "2026-05",
+    "n": 60,
+    "w": 17
+   },
+   {
+    "month": "2026-06",
+    "n": 48,
+    "w": 7
+   }
+  ],
+  "C30": [
+   {
+    "month": "2024-07",
+    "n": 57,
+    "w": 6
+   },
+   {
+    "month": "2024-08",
+    "n": 82,
+    "w": 14
+   },
+   {
+    "month": "2024-09",
+    "n": 50,
+    "w": 8
+   },
+   {
+    "month": "2024-10",
+    "n": 65,
+    "w": 9
+   },
+   {
+    "month": "2024-11",
+    "n": 54,
+    "w": 5
+   },
+   {
+    "month": "2024-12",
+    "n": 58,
+    "w": 9
+   },
+   {
+    "month": "2025-01",
+    "n": 50,
+    "w": 4
+   },
+   {
+    "month": "2025-02",
+    "n": 45,
+    "w": 8
+   },
+   {
+    "month": "2025-03",
+    "n": 58,
+    "w": 5
+   },
+   {
+    "month": "2025-04",
+    "n": 54,
+    "w": 7
+   },
+   {
+    "month": "2025-05",
+    "n": 60,
+    "w": 9
+   },
+   {
+    "month": "2025-06",
+    "n": 56,
+    "w": 2
+   },
+   {
+    "month": "2025-07",
+    "n": 83,
+    "w": 7
+   },
+   {
+    "month": "2025-08",
+    "n": 76,
+    "w": 10
+   },
+   {
+    "month": "2025-09",
+    "n": 74,
+    "w": 5
+   },
+   {
+    "month": "2025-10",
+    "n": 70,
+    "w": 6
+   },
+   {
+    "month": "2025-11",
+    "n": 61,
+    "w": 8
+   },
+   {
+    "month": "2025-12",
+    "n": 68,
+    "w": 9
+   },
+   {
+    "month": "2026-01",
+    "n": 71,
+    "w": 7
+   },
+   {
+    "month": "2026-02",
+    "n": 80,
+    "w": 7
+   },
+   {
+    "month": "2026-03",
+    "n": 95,
+    "w": 10
+   },
+   {
+    "month": "2026-04",
+    "n": 79,
+    "w": 8
+   },
+   {
+    "month": "2026-05",
+    "n": 84,
+    "w": 12
+   },
+   {
+    "month": "2026-06",
+    "n": 86,
+    "w": 17
+   }
+  ],
+  "C31": [
+   {
+    "month": "2024-07",
+    "n": 59,
+    "w": 20
+   },
+   {
+    "month": "2024-08",
+    "n": 74,
+    "w": 26
+   },
+   {
+    "month": "2024-09",
+    "n": 60,
+    "w": 19
+   },
+   {
+    "month": "2024-10",
+    "n": 90,
+    "w": 32
+   },
+   {
+    "month": "2024-11",
+    "n": 76,
+    "w": 34
+   },
+   {
+    "month": "2024-12",
+    "n": 60,
+    "w": 22
+   },
+   {
+    "month": "2025-01",
+    "n": 84,
+    "w": 34
+   },
+   {
+    "month": "2025-02",
+    "n": 67,
+    "w": 29
+   },
+   {
+    "month": "2025-03",
+    "n": 78,
+    "w": 26
+   },
+   {
+    "month": "2025-04",
+    "n": 80,
+    "w": 27
+   },
+   {
+    "month": "2025-05",
+    "n": 85,
+    "w": 25
+   },
+   {
+    "month": "2025-06",
+    "n": 64,
+    "w": 24
+   },
+   {
+    "month": "2025-07",
+    "n": 81,
+    "w": 30
+   },
+   {
+    "month": "2025-08",
+    "n": 83,
+    "w": 34
+   },
+   {
+    "month": "2025-09",
+    "n": 97,
+    "w": 48
+   },
+   {
+    "month": "2025-10",
+    "n": 81,
+    "w": 40
+   },
+   {
+    "month": "2025-11",
+    "n": 64,
+    "w": 21
+   },
+   {
+    "month": "2025-12",
+    "n": 78,
+    "w": 22
+   },
+   {
+    "month": "2026-01",
+    "n": 60,
+    "w": 24
+   },
+   {
+    "month": "2026-02",
+    "n": 72,
+    "w": 27
+   },
+   {
+    "month": "2026-03",
+    "n": 73,
+    "w": 24
+   },
+   {
+    "month": "2026-04",
+    "n": 76,
+    "w": 30
+   },
+   {
+    "month": "2026-05",
+    "n": 79,
+    "w": 40
+   },
+   {
+    "month": "2026-06",
+    "n": 75,
+    "w": 33
+   }
+  ],
+  "C32": [
+   {
+    "month": "2024-07",
+    "n": 118,
+    "w": 71
+   },
+   {
+    "month": "2024-08",
+    "n": 135,
+    "w": 82
+   },
+   {
+    "month": "2024-09",
+    "n": 115,
+    "w": 63
+   },
+   {
+    "month": "2024-10",
+    "n": 124,
+    "w": 83
+   },
+   {
+    "month": "2024-11",
+    "n": 119,
+    "w": 66
+   },
+   {
+    "month": "2024-12",
+    "n": 114,
+    "w": 57
+   },
+   {
+    "month": "2025-01",
+    "n": 120,
+    "w": 65
+   },
+   {
+    "month": "2025-02",
+    "n": 127,
+    "w": 62
+   },
+   {
+    "month": "2025-03",
+    "n": 132,
+    "w": 84
+   },
+   {
+    "month": "2025-04",
+    "n": 122,
+    "w": 68
+   },
+   {
+    "month": "2025-05",
+    "n": 110,
+    "w": 58
+   },
+   {
+    "month": "2025-06",
+    "n": 132,
+    "w": 73
+   },
+   {
+    "month": "2025-07",
+    "n": 125,
+    "w": 77
+   },
+   {
+    "month": "2025-08",
+    "n": 149,
+    "w": 87
+   },
+   {
+    "month": "2025-09",
+    "n": 133,
+    "w": 87
+   },
+   {
+    "month": "2025-10",
+    "n": 105,
+    "w": 69
+   },
+   {
+    "month": "2025-11",
+    "n": 95,
+    "w": 46
+   },
+   {
+    "month": "2025-12",
+    "n": 102,
+    "w": 60
+   },
+   {
+    "month": "2026-01",
+    "n": 138,
+    "w": 73
+   },
+   {
+    "month": "2026-02",
+    "n": 132,
+    "w": 76
+   },
+   {
+    "month": "2026-03",
+    "n": 135,
+    "w": 86
+   },
+   {
+    "month": "2026-04",
+    "n": 119,
+    "w": 71
+   },
+   {
+    "month": "2026-05",
+    "n": 143,
+    "w": 80
+   },
+   {
+    "month": "2026-06",
+    "n": 135,
+    "w": 90
+   }
+  ],
+  "C33": [
+   {
+    "month": "2024-07",
+    "n": 137,
+    "w": 68
+   },
+   {
+    "month": "2024-08",
+    "n": 122,
+    "w": 64
+   },
+   {
+    "month": "2024-09",
+    "n": 121,
+    "w": 64
+   },
+   {
+    "month": "2024-10",
+    "n": 145,
+    "w": 71
+   },
+   {
+    "month": "2024-11",
+    "n": 123,
+    "w": 61
+   },
+   {
+    "month": "2024-12",
+    "n": 121,
+    "w": 59
+   },
+   {
+    "month": "2025-01",
+    "n": 125,
+    "w": 69
+   },
+   {
+    "month": "2025-02",
+    "n": 114,
+    "w": 51
+   },
+   {
+    "month": "2025-03",
+    "n": 131,
+    "w": 65
+   },
+   {
+    "month": "2025-04",
+    "n": 125,
+    "w": 59
+   },
+   {
+    "month": "2025-05",
+    "n": 140,
+    "w": 67
+   },
+   {
+    "month": "2025-06",
+    "n": 160,
+    "w": 86
+   },
+   {
+    "month": "2025-07",
+    "n": 151,
+    "w": 71
+   },
+   {
+    "month": "2025-08",
+    "n": 163,
+    "w": 90
+   },
+   {
+    "month": "2025-09",
+    "n": 122,
+    "w": 70
+   },
+   {
+    "month": "2025-10",
+    "n": 138,
+    "w": 74
+   },
+   {
+    "month": "2025-11",
+    "n": 144,
+    "w": 74
+   },
+   {
+    "month": "2025-12",
+    "n": 129,
+    "w": 52
+   },
+   {
+    "month": "2026-01",
+    "n": 128,
+    "w": 73
+   },
+   {
+    "month": "2026-02",
+    "n": 126,
+    "w": 58
+   },
+   {
+    "month": "2026-03",
+    "n": 147,
+    "w": 73
+   },
+   {
+    "month": "2026-04",
+    "n": 127,
+    "w": 63
+   },
+   {
+    "month": "2026-05",
+    "n": 139,
+    "w": 71
+   },
+   {
+    "month": "2026-06",
+    "n": 151,
+    "w": 79
+   }
+  ],
+  "C34": [
+   {
+    "month": "2024-07",
+    "n": 145,
+    "w": 36
+   },
+   {
+    "month": "2024-08",
+    "n": 149,
+    "w": 25
+   },
+   {
+    "month": "2024-09",
+    "n": 152,
+    "w": 26
+   },
+   {
+    "month": "2024-10",
+    "n": 150,
+    "w": 31
+   },
+   {
+    "month": "2024-11",
+    "n": 135,
+    "w": 25
+   },
+   {
+    "month": "2024-12",
+    "n": 128,
+    "w": 23
+   },
+   {
+    "month": "2025-01",
+    "n": 157,
+    "w": 30
+   },
+   {
+    "month": "2025-02",
+    "n": 125,
+    "w": 23
+   },
+   {
+    "month": "2025-03",
+    "n": 148,
+    "w": 22
+   },
+   {
+    "month": "2025-04",
+    "n": 144,
+    "w": 27
+   },
+   {
+    "month": "2025-05",
+    "n": 152,
+    "w": 34
+   },
+   {
+    "month": "2025-06",
+    "n": 170,
+    "w": 26
+   },
+   {
+    "month": "2025-07",
+    "n": 231,
+    "w": 53
+   },
+   {
+    "month": "2025-08",
+    "n": 225,
+    "w": 44
+   },
+   {
+    "month": "2025-09",
+    "n": 201,
+    "w": 53
+   },
+   {
+    "month": "2025-10",
+    "n": 191,
+    "w": 47
+   },
+   {
+    "month": "2025-11",
+    "n": 167,
+    "w": 43
+   },
+   {
+    "month": "2025-12",
+    "n": 168,
+    "w": 33
+   },
+   {
+    "month": "2026-01",
+    "n": 216,
+    "w": 53
+   },
+   {
+    "month": "2026-02",
+    "n": 183,
+    "w": 48
+   },
+   {
+    "month": "2026-03",
+    "n": 186,
+    "w": 43
+   },
+   {
+    "month": "2026-04",
+    "n": 218,
+    "w": 43
+   },
+   {
+    "month": "2026-05",
+    "n": 194,
+    "w": 52
+   },
+   {
+    "month": "2026-06",
+    "n": 202,
+    "w": 54
+   }
+  ],
+  "C35": [
+   {
+    "month": "2024-07",
+    "n": 195,
+    "w": 117
+   },
+   {
+    "month": "2024-08",
+    "n": 218,
+    "w": 137
+   },
+   {
+    "month": "2024-09",
+    "n": 188,
+    "w": 111
+   },
+   {
+    "month": "2024-10",
+    "n": 233,
+    "w": 138
+   },
+   {
+    "month": "2024-11",
+    "n": 217,
+    "w": 118
+   },
+   {
+    "month": "2024-12",
+    "n": 198,
+    "w": 102
+   },
+   {
+    "month": "2025-01",
+    "n": 197,
+    "w": 122
+   },
+   {
+    "month": "2025-02",
+    "n": 206,
+    "w": 117
+   },
+   {
+    "month": "2025-03",
+    "n": 217,
+    "w": 137
+   },
+   {
+    "month": "2025-04",
+    "n": 237,
+    "w": 141
+   },
+   {
+    "month": "2025-05",
+    "n": 245,
+    "w": 147
+   },
+   {
+    "month": "2025-06",
+    "n": 199,
+    "w": 111
+   },
+   {
+    "month": "2025-07",
+    "n": 244,
+    "w": 155
+   },
+   {
+    "month": "2025-08",
+    "n": 227,
+    "w": 143
+   },
+   {
+    "month": "2025-09",
+    "n": 210,
+    "w": 133
+   },
+   {
+    "month": "2025-10",
+    "n": 221,
+    "w": 142
+   },
+   {
+    "month": "2025-11",
+    "n": 200,
+    "w": 111
+   },
+   {
+    "month": "2025-12",
+    "n": 191,
+    "w": 99
+   },
+   {
+    "month": "2026-01",
+    "n": 196,
+    "w": 120
+   },
+   {
+    "month": "2026-02",
+    "n": 177,
+    "w": 120
+   },
+   {
+    "month": "2026-03",
+    "n": 239,
+    "w": 147
+   },
+   {
+    "month": "2026-04",
+    "n": 211,
+    "w": 125
+   },
+   {
+    "month": "2026-05",
+    "n": 254,
+    "w": 155
+   },
+   {
+    "month": "2026-06",
+    "n": 218,
+    "w": 131
+   }
+  ],
+  "C36": [
+   {
+    "month": "2024-07",
+    "n": 131,
+    "w": 49
+   },
+   {
+    "month": "2024-08",
+    "n": 108,
+    "w": 42
+   },
+   {
+    "month": "2024-09",
+    "n": 125,
+    "w": 50
+   },
+   {
+    "month": "2024-10",
+    "n": 133,
+    "w": 42
+   },
+   {
+    "month": "2024-11",
+    "n": 104,
+    "w": 45
+   },
+   {
+    "month": "2024-12",
+    "n": 115,
+    "w": 42
+   },
+   {
+    "month": "2025-01",
+    "n": 119,
+    "w": 41
+   },
+   {
+    "month": "2025-02",
+    "n": 105,
+    "w": 40
+   },
+   {
+    "month": "2025-03",
+    "n": 148,
+    "w": 43
+   },
+   {
+    "month": "2025-04",
+    "n": 119,
+    "w": 34
+   },
+   {
+    "month": "2025-05",
+    "n": 144,
+    "w": 48
+   },
+   {
+    "month": "2025-06",
+    "n": 115,
+    "w": 41
+   },
+   {
+    "month": "2025-07",
+    "n": 137,
+    "w": 64
+   },
+   {
+    "month": "2025-08",
+    "n": 129,
+    "w": 46
+   },
+   {
+    "month": "2025-09",
+    "n": 124,
+    "w": 58
+   },
+   {
+    "month": "2025-10",
+    "n": 134,
+    "w": 47
+   },
+   {
+    "month": "2025-11",
+    "n": 124,
+    "w": 47
+   },
+   {
+    "month": "2025-12",
+    "n": 123,
+    "w": 41
+   },
+   {
+    "month": "2026-01",
+    "n": 149,
+    "w": 62
+   },
+   {
+    "month": "2026-02",
+    "n": 127,
+    "w": 69
+   },
+   {
+    "month": "2026-03",
+    "n": 155,
+    "w": 54
+   },
+   {
+    "month": "2026-04",
+    "n": 132,
+    "w": 46
+   },
+   {
+    "month": "2026-05",
+    "n": 151,
+    "w": 60
+   },
+   {
+    "month": "2026-06",
+    "n": 134,
+    "w": 45
+   }
+  ],
+  "C37": [
+   {
+    "month": "2024-07",
+    "n": 167,
+    "w": 78
+   },
+   {
+    "month": "2024-08",
+    "n": 155,
+    "w": 84
+   },
+   {
+    "month": "2024-09",
+    "n": 154,
+    "w": 56
+   },
+   {
+    "month": "2024-10",
+    "n": 141,
+    "w": 57
+   },
+   {
+    "month": "2024-11",
+    "n": 154,
+    "w": 63
+   },
+   {
+    "month": "2024-12",
+    "n": 138,
+    "w": 44
+   },
+   {
+    "month": "2025-01",
+    "n": 164,
+    "w": 72
+   },
+   {
+    "month": "2025-02",
+    "n": 151,
+    "w": 72
+   },
+   {
+    "month": "2025-03",
+    "n": 170,
+    "w": 76
+   },
+   {
+    "month": "2025-04",
+    "n": 139,
+    "w": 60
+   },
+   {
+    "month": "2025-05",
+    "n": 154,
+    "w": 80
+   },
+   {
+    "month": "2025-06",
+    "n": 171,
+    "w": 76
+   },
+   {
+    "month": "2025-07",
+    "n": 179,
+    "w": 84
+   },
+   {
+    "month": "2025-08",
+    "n": 163,
+    "w": 79
+   },
+   {
+    "month": "2025-09",
+    "n": 164,
+    "w": 84
+   },
+   {
+    "month": "2025-10",
+    "n": 149,
+    "w": 78
+   },
+   {
+    "month": "2025-11",
+    "n": 149,
+    "w": 70
+   },
+   {
+    "month": "2025-12",
+    "n": 114,
+    "w": 52
+   },
+   {
+    "month": "2026-01",
+    "n": 156,
+    "w": 65
+   },
+   {
+    "month": "2026-02",
+    "n": 146,
+    "w": 73
+   },
+   {
+    "month": "2026-03",
+    "n": 178,
+    "w": 81
+   },
+   {
+    "month": "2026-04",
+    "n": 183,
+    "w": 98
+   },
+   {
+    "month": "2026-05",
+    "n": 161,
+    "w": 76
+   },
+   {
+    "month": "2026-06",
+    "n": 176,
+    "w": 86
+   }
+  ],
+  "C38": [
+   {
+    "month": "2024-07",
+    "n": 82,
+    "w": 59
+   },
+   {
+    "month": "2024-08",
+    "n": 84,
+    "w": 59
+   },
+   {
+    "month": "2024-09",
+    "n": 99,
+    "w": 74
+   },
+   {
+    "month": "2024-10",
+    "n": 100,
+    "w": 82
+   },
+   {
+    "month": "2024-11",
+    "n": 85,
+    "w": 66
+   },
+   {
+    "month": "2024-12",
+    "n": 83,
+    "w": 53
+   },
+   {
+    "month": "2025-01",
+    "n": 99,
+    "w": 64
+   },
+   {
+    "month": "2025-02",
+    "n": 74,
+    "w": 53
+   },
+   {
+    "month": "2025-03",
+    "n": 101,
+    "w": 78
+   },
+   {
+    "month": "2025-04",
+    "n": 94,
+    "w": 71
+   },
+   {
+    "month": "2025-05",
+    "n": 89,
+    "w": 58
+   },
+   {
+    "month": "2025-06",
+    "n": 90,
+    "w": 70
+   },
+   {
+    "month": "2025-07",
+    "n": 99,
+    "w": 73
+   },
+   {
+    "month": "2025-08",
+    "n": 79,
+    "w": 62
+   },
+   {
+    "month": "2025-09",
+    "n": 82,
+    "w": 68
+   },
+   {
+    "month": "2025-10",
+    "n": 71,
+    "w": 53
+   },
+   {
+    "month": "2025-11",
+    "n": 74,
+    "w": 58
+   },
+   {
+    "month": "2025-12",
+    "n": 89,
+    "w": 50
+   },
+   {
+    "month": "2026-01",
+    "n": 79,
+    "w": 59
+   },
+   {
+    "month": "2026-02",
+    "n": 76,
+    "w": 62
+   },
+   {
+    "month": "2026-03",
+    "n": 88,
+    "w": 66
+   },
+   {
+    "month": "2026-04",
+    "n": 99,
+    "w": 68
+   },
+   {
+    "month": "2026-05",
+    "n": 77,
+    "w": 65
+   },
+   {
+    "month": "2026-06",
+    "n": 106,
+    "w": 74
+   }
+  ],
+  "C39": [
+   {
+    "month": "2024-07",
+    "n": 46,
+    "w": 25
+   },
+   {
+    "month": "2024-08",
+    "n": 40,
+    "w": 19
+   },
+   {
+    "month": "2024-09",
+    "n": 40,
+    "w": 26
+   },
+   {
+    "month": "2024-10",
+    "n": 47,
+    "w": 31
+   },
+   {
+    "month": "2024-11",
+    "n": 31,
+    "w": 16
+   },
+   {
+    "month": "2024-12",
+    "n": 35,
+    "w": 17
+   },
+   {
+    "month": "2025-01",
+    "n": 61,
+    "w": 31
+   },
+   {
+    "month": "2025-02",
+    "n": 30,
+    "w": 20
+   },
+   {
+    "month": "2025-03",
+    "n": 48,
+    "w": 33
+   },
+   {
+    "month": "2025-04",
+    "n": 35,
+    "w": 18
+   },
+   {
+    "month": "2025-05",
+    "n": 45,
+    "w": 23
+   },
+   {
+    "month": "2025-06",
+    "n": 31,
+    "w": 16
+   },
+   {
+    "month": "2025-07",
+    "n": 37,
+    "w": 22
+   },
+   {
+    "month": "2025-08",
+    "n": 44,
+    "w": 25
+   },
+   {
+    "month": "2025-09",
+    "n": 46,
+    "w": 21
+   },
+   {
+    "month": "2025-10",
+    "n": 45,
+    "w": 22
+   },
+   {
+    "month": "2025-11",
+    "n": 32,
+    "w": 19
+   },
+   {
+    "month": "2025-12",
+    "n": 40,
+    "w": 24
+   },
+   {
+    "month": "2026-01",
+    "n": 34,
+    "w": 17
+   },
+   {
+    "month": "2026-02",
+    "n": 39,
+    "w": 22
+   },
+   {
+    "month": "2026-03",
+    "n": 56,
+    "w": 28
+   },
+   {
+    "month": "2026-04",
+    "n": 49,
+    "w": 35
+   },
+   {
+    "month": "2026-05",
+    "n": 38,
+    "w": 23
+   },
+   {
+    "month": "2026-06",
+    "n": 57,
+    "w": 32
+   }
+  ],
+  "C40": [
+   {
+    "month": "2024-07",
+    "n": 39,
+    "w": 27
+   },
+   {
+    "month": "2024-08",
+    "n": 22,
+    "w": 13
+   },
+   {
+    "month": "2024-09",
+    "n": 35,
+    "w": 23
+   },
+   {
+    "month": "2024-10",
+    "n": 40,
+    "w": 25
+   },
+   {
+    "month": "2024-11",
+    "n": 30,
+    "w": 15
+   },
+   {
+    "month": "2024-12",
+    "n": 24,
+    "w": 9
+   },
+   {
+    "month": "2025-01",
+    "n": 33,
+    "w": 19
+   },
+   {
+    "month": "2025-02",
+    "n": 32,
+    "w": 22
+   },
+   {
+    "month": "2025-03",
+    "n": 31,
+    "w": 18
+   },
+   {
+    "month": "2025-04",
+    "n": 40,
+    "w": 21
+   },
+   {
+    "month": "2025-05",
+    "n": 40,
+    "w": 22
+   },
+   {
+    "month": "2025-06",
+    "n": 26,
+    "w": 20
+   },
+   {
+    "month": "2025-07",
+    "n": 41,
+    "w": 25
+   },
+   {
+    "month": "2025-08",
+    "n": 35,
+    "w": 29
+   },
+   {
+    "month": "2025-09",
+    "n": 31,
+    "w": 20
+   },
+   {
+    "month": "2025-10",
+    "n": 25,
+    "w": 18
+   },
+   {
+    "month": "2025-11",
+    "n": 39,
+    "w": 27
+   },
+   {
+    "month": "2025-12",
+    "n": 29,
+    "w": 18
+   },
+   {
+    "month": "2026-01",
+    "n": 34,
+    "w": 17
+   },
+   {
+    "month": "2026-02",
+    "n": 30,
+    "w": 23
+   },
+   {
+    "month": "2026-03",
+    "n": 28,
+    "w": 20
+   },
+   {
+    "month": "2026-04",
+    "n": 33,
+    "w": 24
+   },
+   {
+    "month": "2026-05",
+    "n": 37,
+    "w": 25
+   },
+   {
+    "month": "2026-06",
+    "n": 45,
+    "w": 31
+   }
+  ]
+ },
+ "checks": {
+  "rows": 500000,
+  "new_rows": 172778,
+  "identical_rows_extra_copies": 9173,
+  "dedup_measure": {
+   "2025": {
+    "n": 85475,
+    "w": 51930
+   },
+   "2026": {
+    "n": 85227,
+    "w": 48131
+   }
+  },
+  "appt_date_fy_measure": {
+   "2025": {
+    "n": 80492,
+    "w": 52102
+   },
+   "2026": {
+    "n": 85024,
+    "w": 48910
+   }
+  },
+  "strict_lt14_measure": {
+   "2025": {
+    "n": 86742,
+    "w": 49489
+   },
+   "2026": {
+    "n": 86036,
+    "w": 45676
+   }
+  },
+  "excl_urgent_measure": {
+   "2025": {
+    "n": 71096,
+    "w": 38241
+   },
+   "2026": {
+    "n": 73883,
+    "w": 37301
+   }
+  },
+  "eastgate_split": {
+   "C27_2025": {
+    "n": 3800,
+    "w": 3156
+   },
+   "C27_2026": {
+    "n": 881,
+    "w": 786
+   },
+   "C41_2026": {
+    "n": 1933,
+    "w": 1610
+   }
+  },
+  "appts_after_2026_12_04": 1470,
+  "appts_after_2026_12_04_completed": 1180,
+  "new_fy26_after_2026_12_04": 539,
+  "max_appt_date": "2030-02-10",
+  "lead_gt_365": 872,
+  "lead_zero": 20382,
+  "neg_lead": 0,
+  "request_min": "2024-07-01",
+  "request_max": "2026-06-30"
+ },
+ "payer": [
+  {
+   "fy": 2025,
+   "seg": "Primary care",
+   "payer": "Commercial",
+   "n": 9776,
+   "w": 8333
+  },
+  {
+   "fy": 2025,
+   "seg": "Primary care",
+   "payer": "Medicaid",
+   "n": 11476,
+   "w": 9733
+  },
+  {
+   "fy": 2025,
+   "seg": "Primary care",
+   "payer": "Self-pay",
+   "n": 846,
+   "w": 715
+  },
+  {
+   "fy": 2025,
+   "seg": "Specialty & therapy",
+   "payer": "Commercial",
+   "n": 21599,
+   "w": 8653
+  },
+  {
+   "fy": 2025,
+   "seg": "Specialty & therapy",
+   "payer": "Medicaid",
+   "n": 25490,
+   "w": 10035
+  },
+  {
+   "fy": 2025,
+   "seg": "Specialty & therapy",
+   "payer": "Self-pay",
+   "n": 1909,
+   "w": 772
+  },
+  {
+   "fy": 2025,
+   "seg": "Urgent care",
+   "payer": "Commercial",
+   "n": 7003,
+   "w": 6654
+  },
+  {
+   "fy": 2025,
+   "seg": "Urgent care",
+   "payer": "Medicaid",
+   "n": 8053,
+   "w": 7676
+  },
+  {
+   "fy": 2025,
+   "seg": "Urgent care",
+   "payer": "Self-pay",
+   "n": 590,
+   "w": 564
+  },
+  {
+   "fy": 2026,
+   "seg": "Primary care",
+   "payer": "Commercial",
+   "n": 7024,
+   "w": 6100
+  },
+  {
+   "fy": 2026,
+   "seg": "Primary care",
+   "payer": "Medicaid",
+   "n": 8388,
+   "w": 7269
+  },
+  {
+   "fy": 2026,
+   "seg": "Primary care",
+   "payer": "Self-pay",
+   "n": 611,
+   "w": 535
+  },
+  {
+   "fy": 2026,
+   "seg": "Specialty & therapy",
+   "payer": "Commercial",
+   "n": 25449,
+   "w": 10201
+  },
+  {
+   "fy": 2026,
+   "seg": "Specialty & therapy",
+   "payer": "Medicaid",
+   "n": 30076,
+   "w": 12232
+  },
+  {
+   "fy": 2026,
+   "seg": "Specialty & therapy",
+   "payer": "Self-pay",
+   "n": 2335,
+   "w": 964
+  },
+  {
+   "fy": 2026,
+   "seg": "Urgent care",
+   "payer": "Commercial",
+   "n": 5444,
+   "w": 5181
+  },
+  {
+   "fy": 2026,
+   "seg": "Urgent care",
+   "payer": "Medicaid",
+   "n": 6241,
+   "w": 5950
+  },
+  {
+   "fy": 2026,
+   "seg": "Urgent care",
+   "payer": "Self-pay",
+   "n": 468,
+   "w": 440
+  }
+ ],
+ "payer_total": [
+  {
+   "fy": 2025,
+   "payer": "Commercial",
+   "n": 38378,
+   "w": 23640
+  },
+  {
+   "fy": 2025,
+   "payer": "Medicaid",
+   "n": 45019,
+   "w": 27444
+  },
+  {
+   "fy": 2025,
+   "payer": "Self-pay",
+   "n": 3345,
+   "w": 2051
+  },
+  {
+   "fy": 2026,
+   "payer": "Commercial",
+   "n": 37917,
+   "w": 21482
+  },
+  {
+   "fy": 2026,
+   "payer": "Medicaid",
+   "n": 44705,
+   "w": 25451
+  },
+  {
+   "fy": 2026,
+   "payer": "Self-pay",
+   "n": 3414,
+   "w": 1939
+  }
+ ],
+ "volume_all": [
+  {
+   "seg": "Primary care",
+   "fy": 2025,
+   "visit_type": "new",
+   "n": 22098
+  },
+  {
+   "seg": "Primary care",
+   "fy": 2025,
+   "visit_type": "return",
+   "n": 48859
+  },
+  {
+   "seg": "Primary care",
+   "fy": 2026,
+   "visit_type": "new",
+   "n": 16023
+  },
+  {
+   "seg": "Primary care",
+   "fy": 2026,
+   "visit_type": "return",
+   "n": 35329
+  },
+  {
+   "seg": "Specialty & therapy",
+   "fy": 2025,
+   "visit_type": "new",
+   "n": 48998
+  },
+  {
+   "seg": "Specialty & therapy",
+   "fy": 2025,
+   "visit_type": "return",
+   "n": 107964
+  },
+  {
+   "seg": "Specialty & therapy",
+   "fy": 2026,
+   "visit_type": "new",
+   "n": 57860
+  },
+  {
+   "seg": "Specialty & therapy",
+   "fy": 2026,
+   "visit_type": "return",
+   "n": 127379
+  },
+  {
+   "seg": "Urgent care",
+   "fy": 2025,
+   "visit_type": "new",
+   "n": 15646
+  },
+  {
+   "seg": "Urgent care",
+   "fy": 2025,
+   "visit_type": "return",
+   "n": 4325
+  },
+  {
+   "seg": "Urgent care",
+   "fy": 2026,
+   "visit_type": "new",
+   "n": 12153
+  },
+  {
+   "seg": "Urgent care",
+   "fy": 2026,
+   "visit_type": "return",
+   "n": 3366
+  }
+ ],
+ "bh_monthly": [
+  {
+   "month": "2024-07",
+   "n": 239,
+   "w": 29,
+   "med": 54.0
+  },
+  {
+   "month": "2024-08",
+   "n": 192,
+   "w": 25,
+   "med": 51.5
+  },
+  {
+   "month": "2024-09",
+   "n": 218,
+   "w": 26,
+   "med": 62.5
+  },
+  {
+   "month": "2024-10",
+   "n": 210,
+   "w": 20,
+   "med": 54.5
+  },
+  {
+   "month": "2024-11",
+   "n": 196,
+   "w": 24,
+   "med": 52.5
+  },
+  {
+   "month": "2024-12",
+   "n": 191,
+   "w": 22,
+   "med": 60.0
+  },
+  {
+   "month": "2025-01",
+   "n": 209,
+   "w": 24,
+   "med": 60.0
+  },
+  {
+   "month": "2025-02",
+   "n": 204,
+   "w": 22,
+   "med": 60.0
+  },
+  {
+   "month": "2025-03",
+   "n": 189,
+   "w": 25,
+   "med": 49.0
+  },
+  {
+   "month": "2025-04",
+   "n": 171,
+   "w": 21,
+   "med": 67.0
+  },
+  {
+   "month": "2025-05",
+   "n": 219,
+   "w": 28,
+   "med": 56.0
+  },
+  {
+   "month": "2025-06",
+   "n": 209,
+   "w": 24,
+   "med": 67.0
+  },
+  {
+   "month": "2025-07",
+   "n": 305,
+   "w": 41,
+   "med": 54.0
+  },
+  {
+   "month": "2025-08",
+   "n": 315,
+   "w": 50,
+   "med": 51.0
+  },
+  {
+   "month": "2025-09",
+   "n": 310,
+   "w": 44,
+   "med": 60.0
+  },
+  {
+   "month": "2025-10",
+   "n": 310,
+   "w": 48,
+   "med": 58.5
+  },
+  {
+   "month": "2025-11",
+   "n": 258,
+   "w": 34,
+   "med": 58.5
+  },
+  {
+   "month": "2025-12",
+   "n": 264,
+   "w": 37,
+   "med": 46.0
+  },
+  {
+   "month": "2026-01",
+   "n": 332,
+   "w": 46,
+   "med": 57.0
+  },
+  {
+   "month": "2026-02",
+   "n": 301,
+   "w": 46,
+   "med": 59.0
+  },
+  {
+   "month": "2026-03",
+   "n": 334,
+   "w": 59,
+   "med": 56.0
+  },
+  {
+   "month": "2026-04",
+   "n": 316,
+   "w": 39,
+   "med": 58.0
+  },
+  {
+   "month": "2026-05",
+   "n": 330,
+   "w": 45,
+   "med": 50.0
+  },
+  {
+   "month": "2026-06",
+   "n": 302,
+   "w": 42,
+   "med": 64.0
+  }
+ ]
+}

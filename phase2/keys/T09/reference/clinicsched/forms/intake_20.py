@@ -1,0 +1,133 @@
+"""Intake form 20. Generated from the forms designer."""
+
+FORM_ID = "intake_20"
+VERSION = 6
+
+FIELDS = [
+    {
+        'name': 'allergies_photo_0',
+        'label_key': 'form.intake_20.f00',
+        'kind': 'text',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'reason_appointment_1',
+        'label_key': 'form.intake_20.f01',
+        'kind': 'date',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'medicines_consent_2',
+        'label_key': 'form.intake_20.f02',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'insurance_child_3',
+        'label_key': 'form.intake_20.f03',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'sleep_vaccines_4',
+        'label_key': 'form.intake_20.f04',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'breathing_pain_5',
+        'label_key': 'form.intake_20.f05',
+        'kind': 'text',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'fever_contact_6',
+        'label_key': 'form.intake_20.f06',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'referral_sleep_7',
+        'label_key': 'form.intake_20.f07',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'allergies_guardian_8',
+        'label_key': 'form.intake_20.f08',
+        'kind': 'select',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'school_release_9',
+        'label_key': 'form.intake_20.f09',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'photo_referral_10',
+        'label_key': 'form.intake_20.f10',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'transportation_reason_11',
+        'label_key': 'form.intake_20.f11',
+        'kind': 'date',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'photo_contact_12',
+        'label_key': 'form.intake_20.f12',
+        'kind': 'date',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'medicines_transportation_13',
+        'label_key': 'form.intake_20.f13',
+        'kind': 'select',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'transportation_contact_14',
+        'label_key': 'form.intake_20.f14',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'interpreter_appointment_15',
+        'label_key': 'form.intake_20.f15',
+        'kind': 'select',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'fever_appointment_16',
+        'label_key': 'form.intake_20.f16',
+        'kind': 'text',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'insurance_interpreter_17',
+        'label_key': 'form.intake_20.f17',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 80,
+    },
+]

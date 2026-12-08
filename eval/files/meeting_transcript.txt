@@ -1,0 +1,84 @@
+Meeting: Discharge Readiness Dashboard - Sprint 6 review
+Date: Wednesday, November 18, 2026, 1:00-1:42 PM (Microsoft Teams)
+Attendees: Priya Shah (Nursing Informatics, product owner), Tom Becker (Data Engineering), Lena Ortiz, MD (Hospital Medicine, clinical lead), Sam Okafor (BI Developer), Grace Kim (Project Manager)
+[Auto-generated transcript, lightly cleaned. FICTIONAL TEST DOCUMENT created for the CCHMC AI pilot. Not real people, data or policy.]
+
+Grace Kim: Okay, it's one o'clock, let's get started. Agenda is the sprint demo, the go-live date, and open issues. Priya, do you want to kick off?
+
+Priya Shah: Sure. Quick recap for Lena since she missed last week. The dashboard pulls every inpatient on the medicine units and shows a readiness score based on six criteria: medically stable, meds reconciled, follow-up booked, ride confirmed, teaching done, and no pending consults. Sam, can you share your screen?
+
+Sam Okafor: Yep, sharing now. So this is the unit view. Each row is a patient, the columns are the six criteria, and green means done. The new thing this sprint is the sort, so patients closest to ready float to the top.
+
+Lena Ortiz: This is great. One thing, though. The charge nurses are going to ask what time the patient is actually expected to leave. Can we show the expected discharge time?
+
+Sam Okafor: We have that field from the discharge order, so I can add a column for it. I'd also like to add a color legend, because two people in user testing thought yellow meant urgent.
+
+Grace Kim: Sam, can you get both of those in before the next sprint review? So by December 2nd?
+
+Sam Okafor: December 2nd works.
+
+Tom Becker: Before we go on, the pending consults criterion is wrong right now. The Clarity extract doesn't carry the pending-consult flag, so that column is always green. I need to add the flag to the extract.
+
+Priya Shah: That's a big one. If that column is always green, the score is lying to people.
+
+Tom Becker: Agreed. I can have the extract fixed by November 25th, that's next Wednesday.
+
+Grace Kim: Okay, Tom, November 25 for the pending-consult flag. Next, refresh rate. Lena, you asked about real-time last time.
+
+Lena Ortiz: I did, but honestly every 15 minutes is fine for the pilot. Real-time would be nice later.
+
+Tom Becker: Real-time would mean a new interface feed, which is a few months of work. Fifteen minutes I can do with the current jobs.
+
+Grace Kim: So we're agreed: 15-minute refresh during the pilot, and we revisit real-time afterwards. Everyone okay with that? Great, that's decided.
+
+Priya Shah: Next is go-live. We said December 7, but with the consult flag fix and the training, I don't think we're ready.
+
+Lena Ortiz: I'd rather go live a week later and have it right. Can we start with two units instead of all four?
+
+Grace Kim: What if we go live Monday, December 14, on 4 West and 5 South only, and add the other two units in January?
+
+Priya Shah: I like that.
+
+Tom Becker: Works for me.
+
+Grace Kim: Decision: go-live moves from December 7 to December 14, starting on 4 West and 5 South. I'll set up the training sessions for the charge nurses on those two units, and I'll get the invites out by November 30.
+
+Lena Ortiz: For training to land, the criteria need sign-off from the charge nurses themselves. I'll take that. I'll get sign-off on the six criteria from the 4 West and 5 South charge nurses by December 1.
+
+Priya Shah: Thanks, Lena. I'll write the one-page user guide, since the nurses want something they can tape to the workstation. I can have that by December 4.
+
+Sam Okafor: Can I raise observation patients? Right now they're in the list, and they skew the numbers because they're often discharged the same day.
+
+Lena Ortiz: For version one I'd leave them out. They follow a different workflow.
+
+Priya Shah: Agreed. Let's exclude observation-status patients from v1 and see if anyone misses them.
+
+Grace Kim: Okay, decision: observation patients are excluded from version one.
+
+Tom Becker: Another thing. When the nightly job failed last Thursday, nobody noticed until noon. I want an automatic data-quality alert that posts to our Teams channel if the load fails or the row count drops by more than 20 percent.
+
+Grace Kim: Good idea. Timeline?
+
+Tom Becker: December 3rd.
+
+Grace Kim: Okay. Now open issues. Social work wanted a "barriers to discharge" column, things like housing or a pending equipment delivery.
+
+Priya Shah: I don't know if that's even a discrete field in Epic. It might be free text in the social work note.
+
+Tom Becker: I'd need an Epic analyst to confirm. I don't want to guess.
+
+Grace Kim: So that's open. We need someone to confirm whether the barriers field can be pulled. I'll note it as an open question; we don't have an owner yet.
+
+Lena Ortiz: Last thing from me. Who owns this after go-live? If something breaks at 2 a.m. in January, who do the nurses call?
+
+Priya Shah: That's the question. Nursing Informatics owns the workflow, but BI owns the code.
+
+Sam Okafor: We can't take on-call support without more people.
+
+Grace Kim: Let's not solve that here. I'll raise ownership at the steering committee, so it's an open question for now.
+
+Sam Okafor: Oh, and I already fixed the bug where discharged patients stayed on the list for an hour. That's done, so we can drop it from the tracker.
+
+Grace Kim: Great. Anything else? Okay. Also a reminder that the north parking garage closes December 1 for repairs, so give yourselves extra time if you're coming in person for go-live. Thanks, everyone.
+
+[Meeting ended 1:42 PM]

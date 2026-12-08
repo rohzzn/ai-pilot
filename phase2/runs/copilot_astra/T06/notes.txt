@@ -1,0 +1,5 @@
+Delivery: Copilot did not save any file. It said this chat's attachments sync to OneDrive (which the prompt rules out) and handed over two Python scripts instead: portable_review.py (turn 1, writes the five files) and rct_only_portable.py (turn 2, writes the two RCT-only files).
+The files in this folder were made on Dec 7 by running those two scripts exactly as delivered, in an empty folder with the network blocked (copies in ~/2026/phase2-runs/copilot_astra_scripts/). Both scripts were read in full first: plain arithmetic, matplotlib and file writing.
+It asked no question this time.
+Time: turn 1 is clock time from sending to the finished reply (17 min 32 s; nobody was waited on). Its own timers overlap and add up to more than that (worked 9m 39s + 3m 54s; background tasks 4m 37s, 1m 20s, 10m 30s, 3m 7s). Turn 2 is its own "Worked for 5m 19s".
+Credits meter: 26% before Tests 5 and 6 started, 11% when this test's first reply finished, 9% after its follow-up (Test 5 was running at the same time).

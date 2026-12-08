@@ -1,0 +1,126 @@
+"""Intake form 04. Generated from the forms designer."""
+
+FORM_ID = "intake_04"
+VERSION = 8
+
+FIELDS = [
+    {
+        'name': 'release_cough_0',
+        'label_key': 'form.intake_04.f00',
+        'kind': 'date',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'history_contact_1',
+        'label_key': 'form.intake_04.f01',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'breathing_allergies_2',
+        'label_key': 'form.intake_04.f02',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'allergies_symptoms_3',
+        'label_key': 'form.intake_04.f03',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'contact_insurance_4',
+        'label_key': 'form.intake_04.f04',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'pain_growth_5',
+        'label_key': 'form.intake_04.f05',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'medicines_referral_6',
+        'label_key': 'form.intake_04.f06',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'photo_referral_7',
+        'label_key': 'form.intake_04.f07',
+        'kind': 'text',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'language_interpreter_8',
+        'label_key': 'form.intake_04.f08',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'insurance_symptoms_9',
+        'label_key': 'form.intake_04.f09',
+        'kind': 'text',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'pain_release_10',
+        'label_key': 'form.intake_04.f10',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'allergies_emergency_11',
+        'label_key': 'form.intake_04.f11',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'pharmacy_sleep_12',
+        'label_key': 'form.intake_04.f12',
+        'kind': 'text',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'emergency_language_13',
+        'label_key': 'form.intake_04.f13',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'release_appointment_14',
+        'label_key': 'form.intake_04.f14',
+        'kind': 'select',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'pharmacy_consent_15',
+        'label_key': 'form.intake_04.f15',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'emergency_breathing_16',
+        'label_key': 'form.intake_04.f16',
+        'kind': 'select',
+        'required': False,
+        'max_length': 40,
+    },
+]

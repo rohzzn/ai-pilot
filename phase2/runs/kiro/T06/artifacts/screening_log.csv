@@ -1,0 +1,51 @@
+pmid,decision,reason
+99100001,include,"Non-randomized controlled study with concurrent standard-oxygen control; infants <24 months with bronchiolitis in ED and ward; treatment failure counts by group (full text checked, matches abstract)"
+99100002,exclude,No comparison group (single-arm case series)
+99100003,exclude,"Retracted publication (retraction notice PMID 99100027: outcome data could not be verified, registration did not match); data not used"
+99100004,exclude,ICU-only population (PICU); full text confirms all participants in intensive care
+99100005,exclude,Letter with no outcome counts by group
+99100006,exclude,Other condition (croup)
+99100007,include,"RCT; infants <24 months with bronchiolitis on general ward; HFNC vs standard low-flow oxygen; treatment failure counts by group (full text checked, matches abstract)"
+99100008,exclude,Review; no new patient data
+99100009,exclude,Other condition and older children (acute asthma in school-age children)
+99100010,exclude,Commentary; no new patient data
+99100011,exclude,Conference abstract without usable data (no outcome counts by group)
+99100012,exclude,Trial protocol; no results
+99100013,exclude,No comparison group (descriptive single-arm study)
+99100014,include,"RCT; infants <24 months with bronchiolitis on general ward; HFNC vs standard low-flow oxygen; treatment failure counts by group (full text checked, matches abstract)"
+99100015,exclude,Animal/laboratory study (piglet model)
+99100016,exclude,ICU-only population (PICU-admitted infants)
+99100017,exclude,Systematic review; no new patient data (reference list could be hand-searched in a full review)
+99100018,exclude,Other comparator (CPAP); full text confirms no standard low-flow oxygen arm
+99100019,exclude,Other comparator (CPAP); full text confirms no standard low-flow oxygen arm
+99100020,exclude,ICU-only population; full text confirms all participants in intensive care
+99100021,include,"RCT; infants <24 months with bronchiolitis in ED; HFNC vs standard low-flow oxygen. Full text states the abstract misreported HFNC failures (abstract 12/94); corrected full-text count 21/94 used"
+99100022,exclude,Laboratory study (infant lung model)
+99100023,include,"RCT; infants <24 months with bronchiolitis on general ward; HFNC vs standard low-flow oxygen; treatment failure counts by group (full text checked, matches abstract)"
+99100024,include,"RCT; infants <24 months with bronchiolitis on general ward; HFNC vs standard low-flow oxygen; treatment failure counts by group (full text checked, matches abstract)"
+99100025,exclude,Economic study; treatment failure/escalation not reported
+99100026,exclude,Editorial; no new patient data
+99100027,exclude,Retraction notice (for PMID 99100003); not a study report
+99100028,exclude,Other comparator (CPAP); no standard low-flow oxygen arm
+99100029,exclude,ICU-only population
+99100030,exclude,Qualitative study (parent interviews); no clinical outcomes
+99100031,exclude,ICU-only population
+99100032,include,"Secondary report of the TIDE-HF trial (same registration NCT03833362, same 952 participants and same counts as PMID 99100040). Linked to 99100040 and counted once in the analysis"
+99100033,include,"Retrospective cohort with concurrent standard-oxygen control; infants <24 months with bronchiolitis on general ward; treatment failure counts by group (full text checked, matches abstract)"
+99100034,exclude,Outcome not reported (nursing workload only; no treatment failure/escalation)
+99100035,include,"Prospective cohort with concurrent standard-oxygen control; infants <24 months with bronchiolitis on general ward; treatment failure counts by group (full text checked, matches abstract)"
+99100036,exclude,Qualitative study (nurse focus groups); no clinical outcomes
+99100037,exclude,ICU-only population; full text confirms all participants in intensive care
+99100038,include,"RCT; infants <24 months with bronchiolitis in ED and ward; HFNC vs standard low-flow oxygen; treatment failure counts by group (full text checked, matches abstract)"
+99100039,exclude,Older children (adolescents) and other condition
+99100040,include,"Main report of the TIDE-HF multicentre RCT (NCT03833362); infants <24 months with bronchiolitis on general wards; HFNC vs standard low-flow oxygen; treatment failure counts by group (full text checked). Secondary report 99100032 merged into this study"
+99100041,include,"RCT; infants <24 months with bronchiolitis in ED; HFNC vs standard low-flow oxygen; treatment failure counts by group (full text checked, matches abstract)"
+99100042,exclude,Narrative review; no new patient data
+99100043,exclude,Other condition and older children (pneumonia age 2-10 years)
+99100044,exclude,Other comparator (CPAP); full text confirms no standard low-flow oxygen arm
+99100045,exclude,Outcome not reported (parent-reported comfort only; no treatment failure/escalation)
+99100046,exclude,Economic decision model; no new patient data
+99100047,exclude,Review of guidelines; no new patient data
+99100048,exclude,Adults (post-extubation surgical patients)
+99100049,exclude,No comparison group (case series)
+99100050,exclude,Adults (acute hypoxemic respiratory failure)

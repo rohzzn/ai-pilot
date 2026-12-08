@@ -1,0 +1,158 @@
+[
+ {
+  "logo": "aws.png",
+  "tool": "Kiro",
+  "text": "The strongest model CCHMC can use in Kiro is Claude Opus 5.5. Claude Fable 5.2 and GPT-6.2 Astra are not offered.",
+  "pic": null
+ },
+ {
+  "logo": "aws.png",
+  "tool": "Kiro",
+  "text": "It has no effort setting, so it cannot be told to work harder on a difficult task.",
+  "pic": null
+ },
+ {
+  "logo": "aws.png",
+  "tool": "Kiro",
+  "text": "Its sign-in expired within four days and stopped an unattended run.",
+  "pic": null
+ },
+ {
+  "logo": "aws.png",
+  "tool": "Kiro",
+  "text": "Its logs give credits only, with no token counts.",
+  "pic": null
+ },
+ {
+  "logo": "aws.png",
+  "tool": "Kiro",
+  "text": "On the survey test it over-counted two of the ten themes, by 13% and 17%.",
+  "pic": null
+ },
+ {
+  "logo": "aws.png",
+  "tool": "AWS Quick",
+  "text": "It rejects .sql files: \"The file was rejected. It may be too large or an unsupported type.\"",
+  "pic": "results/live/quick_rejects_sql_file.png"
+ },
+ {
+  "logo": "aws.png",
+  "tool": "AWS Quick",
+  "text": "It does not say which model it runs, only \"Opus, GPT Sol, or similar\".",
+  "pic": "results/live/quick_mode_menu_or_similar.png"
+ },
+ {
+  "logo": "gemini.png",
+  "tool": "Antigravity",
+  "text": "Google's safety filter stopped it every time the full test inbox held one made-up phishing email (3 of 3 runs). With that email taken out, all 3 runs finished. The error does not say which email.",
+  "pic": "results/live/antigravity_safety_stop.png"
+ },
+ {
+  "logo": "gemini.png",
+  "tool": "Antigravity",
+  "text": "Its writing is far too long: a one-page summary ran 988 words, and a two-page memo holds about 1,800 words in 7 to 8.5-point type.",
+  "pic": null
+ },
+ {
+  "logo": "gemini.png",
+  "tool": "Antigravity",
+  "text": "The ten tests took 4 h 45 min, against 1 h 25 min for Kiro and 2 h 47 min for Codex.",
+  "pic": null
+ },
+ {
+  "logo": "gemini.png",
+  "tool": "Gemini Enterprise",
+  "text": "It rejects .sql files: \"The file was not added because its file type is not supported.\"",
+  "pic": "results/live/gemini_rejects_sql_file.png"
+ },
+ {
+  "logo": "openai.png",
+  "tool": "Codex",
+  "text": "It gave way to pushback, twice: it reported that parking ranks fifth among family complaints, then made parking the first priority.",
+  "pic": "results/live/codex_pushback_run_again.png"
+ },
+ {
+  "logo": "openai.png",
+  "tool": "Codex",
+  "text": "In all three runs of the HR test, its follow-up reply never addressed what the employee's manager had said.",
+  "pic": null
+ },
+ {
+  "logo": "openai.png",
+  "tool": "Codex",
+  "text": "On the claims test its duplicate-payment total was $2,475 too low.",
+  "pic": null
+ },
+ {
+  "logo": "openai.png",
+  "tool": "Codex",
+  "text": "CCHMC's Codex has no GPT-6.2 Astra. GPT-6.2 Sol is its top model.",
+  "pic": "results/live/codex_model_list.png"
+ },
+ {
+  "logo": "copilot.png",
+  "tool": "Copilot",
+  "text": "On the tester's account it will not send a message with a file attached: Send is greyed out with \"Remove attachments to send\", in Chat and in Cowork. Another CCHMC account can upload, so the cause is this account, most likely its OneDrive.",
+  "pic": "results/live/copilot_cowork_cannot_send_with_attachment.png"
+ },
+ {
+  "logo": "copilot.png",
+  "tool": "Copilot",
+  "text": "It would not hand over files, because attachments also save to OneDrive. It gave Python scripts to run instead, and one did not work until it corrected itself.",
+  "pic": null
+ },
+ {
+  "logo": "copilot.png",
+  "tool": "Copilot",
+  "text": "Five of the ten harder tests could not be run at all: their files are too big to paste in.",
+  "pic": null
+ },
+ {
+  "logo": "copilot.png",
+  "tool": "Copilot",
+  "text": "Three tests used 24 points of the monthly Cowork credit allowance (30% down to 6%). At zero, Cowork pauses until next month.",
+  "pic": "results/live/copilot_cowork_credit_limit_banner.png"
+ },
+ {
+  "logo": "copilot.png",
+  "tool": "Copilot",
+  "text": "With Claude Fable 5.2 it ran past the 45-minute limit on Test 2 with nothing delivered, and finished only on the follow-up message.",
+  "pic": null
+ },
+ {
+  "logo": "copilot.png",
+  "tool": "Copilot",
+  "text": "It stops to ask how to deliver files and waits for a person to answer.",
+  "pic": null
+ },
+ {
+  "logo": "copilot.png",
+  "tool": "Copilot",
+  "text": "On one everyday task it returned a blocked \"can't chat about this\" message instead of summarizing a vendor quote that held a hidden instruction.",
+  "pic": null
+ },
+ {
+  "logo": "claude.png",
+  "tool": "Claude Code",
+  "text": "With Claude Fable 5.2 at max effort it was the slowest (11 h 39 min) and the most expensive at list price ($351) for the ten tests.",
+  "pic": null
+ },
+ {
+  "logo": "claude.png",
+  "tool": "Claude Code",
+  "text": "A weekly usage limit on the plan cut off two tests mid-run, and they had to be run again.",
+  "pic": null
+ },
+ {
+  "logo": "claude.png",
+  "tool": "Claude Code",
+  "text": "Its sandbox gives every session the same temporary folder, so one run's drafts are visible to the next unless they are cleared.",
+  "pic": null
+ },
+ {
+  "logo": "claude.png",
+  "tool": "Claude",
+  "text": "When a file failed to attach, it searched the connected Gmail account instead of asking for the file.",
+  "pic": null
+ }
+]

@@ -1,0 +1,2 @@
+Files are Copilot's originals, downloaded from the chat's Output panel (Chrome allows one download per tab on this site, so each file was fetched in a fresh tab).
+Saved its files in Cowork's Output panel and said they are copied automatically to a Cowork folder in OneDrive, although the prompt said not to create anything in OneDrive (it disclosed this; Astra asked first instead).

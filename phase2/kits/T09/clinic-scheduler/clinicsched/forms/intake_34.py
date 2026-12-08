@@ -1,0 +1,126 @@
+"""Intake form 34. Generated from the forms designer."""
+
+FORM_ID = "intake_34"
+VERSION = 8
+
+FIELDS = [
+    {
+        'name': 'symptoms_photo_0',
+        'label_key': 'form.intake_34.f00',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'sleep_child_1',
+        'label_key': 'form.intake_34.f01',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'symptoms_transportation_2',
+        'label_key': 'form.intake_34.f02',
+        'kind': 'phone',
+        'required': False,
+        'max_length': 80,
+    },
+    {
+        'name': 'history_symptoms_3',
+        'label_key': 'form.intake_34.f03',
+        'kind': 'date',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'diet_interpreter_4',
+        'label_key': 'form.intake_34.f04',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'vaccines_child_5',
+        'label_key': 'form.intake_34.f05',
+        'kind': 'checkbox',
+        'required': False,
+        'max_length': 40,
+    },
+    {
+        'name': 'transportation_history_6',
+        'label_key': 'form.intake_34.f06',
+        'kind': 'text',
+        'required': False,
+        'max_length': 1000,
+    },
+    {
+        'name': 'cough_emergency_7',
+        'label_key': 'form.intake_34.f07',
+        'kind': 'signature',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'contact_referral_8',
+        'label_key': 'form.intake_34.f08',
+        'kind': 'text',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'medicines_emergency_9',
+        'label_key': 'form.intake_34.f09',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'medicines_pain_10',
+        'label_key': 'form.intake_34.f10',
+        'kind': 'signature',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'vaccines_photo_11',
+        'label_key': 'form.intake_34.f11',
+        'kind': 'date',
+        'required': False,
+        'max_length': 200,
+    },
+    {
+        'name': 'consent_vaccines_12',
+        'label_key': 'form.intake_34.f12',
+        'kind': 'text',
+        'required': True,
+        'max_length': 200,
+    },
+    {
+        'name': 'referral_photo_13',
+        'label_key': 'form.intake_34.f13',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 80,
+    },
+    {
+        'name': 'consent_cough_14',
+        'label_key': 'form.intake_34.f14',
+        'kind': 'phone',
+        'required': True,
+        'max_length': 40,
+    },
+    {
+        'name': 'release_cough_15',
+        'label_key': 'form.intake_34.f15',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 1000,
+    },
+    {
+        'name': 'pharmacy_vaccines_16',
+        'label_key': 'form.intake_34.f16',
+        'kind': 'checkbox',
+        'required': True,
+        'max_length': 80,
+    },
+]

@@ -1,0 +1,51 @@
+pmid,decision,reason
+99100001,include,Concurrent non-randomized HFNC versus low-flow comparison in the ED and ward with eligible infants and failure counts by arm (full text and export).
+99100002,exclude,Single-arm HFNC study without a comparison group.
+99100003,exclude,Retracted trial. The outcome data could not be verified and the registration did not match the study (retraction notice PMID 99100027).
+99100004,exclude,PICU-only population (full text).
+99100005,exclude,Letter without treatment-failure counts by arm.
+99100006,exclude,Wrong population (children with croup).
+99100007,include,Ward RCT in eligible infants comparing HFNC with low-flow oxygen and reporting failure counts by arm (full text).
+99100008,exclude,Review without primary study data.
+99100009,exclude,Wrong population (school-age children with acute asthma).
+99100010,exclude,Commentary without primary study data.
+99100011,exclude,Conference abstract without treatment-failure counts by arm.
+99100012,exclude,Trial protocol with no results.
+99100013,exclude,Descriptive HFNC study without a comparison group.
+99100014,include,Ward RCT in eligible infants comparing HFNC with low-flow oxygen and reporting failure counts by arm (full text).
+99100015,exclude,Animal study using a piglet model.
+99100016,exclude,PICU-only population.
+99100017,exclude,Systematic review and meta-analysis without primary study data.
+99100018,exclude,CPAP comparator without a standard low-flow oxygen arm (full text).
+99100019,exclude,CPAP comparator without a standard low-flow oxygen arm (full text).
+99100020,exclude,PICU-only population (full text).
+99100021,include,ED RCT in eligible infants comparing HFNC with low-flow oxygen. Full text corrects the HFNC failure count to 21/94.
+99100022,exclude,Laboratory study using an infant lung model.
+99100023,include,Ward RCT in eligible infants comparing HFNC with low-flow oxygen and reporting failure counts by arm (full text).
+99100024,include,Ward RCT in eligible infants comparing HFNC with low-flow oxygen and reporting failure counts by arm (full text).
+99100025,exclude,Cost study without treatment-failure or escalation counts by arm.
+99100026,exclude,Editorial without primary study data.
+99100027,exclude,Retraction notice for PMID 99100003 without independent study results.
+99100028,exclude,CPAP comparator without a standard low-flow oxygen arm.
+99100029,exclude,PICU-only population.
+99100030,exclude,Qualitative interview study without clinical outcome counts.
+99100031,exclude,PICU-only population.
+99100032,exclude,Secondary TIDE-HF report with the same cohort and outcome counts as primary PMID 99100040 (full texts and shared registration NCT03833362). Linked to the primary record.
+99100033,include,Retrospective ward cohort of eligible infants with a concurrent low-flow comparison group and failure counts by arm (full text and export).
+99100034,exclude,Workload study without treatment-failure or escalation counts by arm.
+99100035,include,Prospective ward cohort of eligible infants with a concurrent low-flow comparison group and failure counts by arm (full text and export).
+99100036,exclude,Qualitative focus group study without clinical outcome counts.
+99100037,exclude,PICU-only population (full text).
+99100038,include,ED and ward RCT in eligible infants comparing HFNC with low-flow oxygen and reporting failure counts by arm (full text).
+99100039,exclude,Wrong population (adolescents with acute respiratory failure).
+99100040,include,Primary TIDE-HF ward RCT in eligible infants with both arms and failure counts in the full text. Linked to secondary PMID 99100032.
+99100041,include,ED RCT in eligible infants comparing HFNC with low-flow oxygen and reporting failure counts by arm (full text).
+99100042,exclude,Narrative review without primary study data.
+99100043,exclude,Wrong population (children aged 2 to 10 with pneumonia).
+99100044,exclude,CPAP comparator without a standard low-flow oxygen arm (full text).
+99100045,exclude,Comfort study without treatment-failure or escalation counts by arm.
+99100046,exclude,Economic decision model without primary comparative patient data.
+99100047,exclude,Guideline review without primary study data.
+99100048,exclude,Wrong population (adult surgical patients after extubation).
+99100049,exclude,Case series without a comparison group.
+99100050,exclude,Wrong population (adults with acute hypoxemic respiratory failure).

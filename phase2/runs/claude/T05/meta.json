@@ -1,0 +1,137 @@
+{
+ "cli": "claude",
+ "test": "T05",
+ "model": "claude-fable-5-2",
+ "effort": "max",
+ "cwd": "/Users/tester/2026/phase2-runs/claude/T05",
+ "started": "2026-12-03T16:26:51",
+ "seconds": 2590,
+ "turns": [
+  {
+   "turn": 1,
+   "exit": 0,
+   "seconds": 2069,
+   "session": "3fdf0893-41d2-4e82-ad48-3cf250f38312",
+   "usage": {
+    "total_cost_usd": 18.457207999999998,
+    "num_turns": 150,
+    "duration_ms": 2068352,
+    "is_error": false,
+    "subtype": "success",
+    "usage": {
+     "input_tokens": 190,
+     "cache_creation_input_tokens": 368131,
+     "cache_read_input_tokens": 19599560,
+     "output_tokens": 216142,
+     "output_tokens_details": {
+      "thinking_tokens": 130158
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 368131,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2165,
+       "cache_read_input_tokens": 367218,
+       "cache_creation_input_tokens": 913,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 913
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    }
+   },
+   "final": "**Pick: Brightline Devices**, with a 5-year total cost of ownership of $6,329,500. **Runner-up: Northstar Medical** at $6,674,654, which is $345,154 (5.5%) more. Vantage Clinical is third, only $9,729 behind Northstar, so second place is close to a tie.\n\nBrightline has the highest up-front cost of the eight but the lowest set price ($8.60). Sets are 83% to 88% of every vendor's 5-year cost, so the set price decides it.\n\n- **Forecast set usage:** 114,651 sets a year, held flat for five years because the cleaned history rose only 0.8% year over year.\n- **Reorder point for Brightline sets:** 2,199 sets, at its quoted 5-day lead time (2,198.4 before rounding up).\n\nI recalculated the workbook in LibreOffice and it matches a separate calculation I ran from the source files. I could not open it in Excel here.\n\n## Adjustments to the data\n\n1. **Usage, units:** March 2025, September 2025 and May 2026 were logged in cases of 10, so I multiplied them by 10.\n2. **Usage, recall:** January 2026 included 7,400 recall replacement sets. I removed them, leaving 10,454 sets of normal demand.\n3. **Set prices:** Northstar, Halcyon and Vantage quote per case of 10. I converted them to per set ($9.20, $10.80, $9.50).\n4. **Pinnacle:** the quote prints $675,800 for the pumps, but 220 \u00d7 $2,990 is $657,800. I used quantity times unit price; Pinnacle is fifth either way.\n5. **Orion:** the quote is a scanned image, so I keyed it in by hand. The software price is partly covered by overlapping text and I read it as $20,000; Orion stays fourth even at $10,000 or $30,000.\n\nThe ranking is the same without the two usage fixes, but the reorder point would have come out at 3,883 sets instead of 2,199.\n\n## What to question before signing\n\n- **Set price:** Brightline's lead over Northstar disappears if its set price is 6.6% higher ($9.17). The sets are dedicated to the pump, so get the $8.60 price and the 3.0% annual adjustment into the contract as ceilings.\n- **Trade-in:** Brightline offers no credit for the 200 old pumps; the other seven offer $20,000 to $50,000.\n- **Fixed charges:** Brightline's pump price, EHR setup fee and software license are each the highest quoted.\n- **Lead time:** the reorder point depends on the 5-day lead time, which the quote only calls \"standard\".\n- **Expiry:** all eight quotes lapse between 9 and 16 January 2027; Brightline's lapses on 12 January.\n\nThe recommendation also covers the other vendors' quotes, including the Pinnacle error and the Northstar/Vantage near-tie.\n\nFiles are in the current folder:\n- tco_model.xlsx\n- reorder_point.csv\n- recommendation.md"
+  },
+  {
+   "turn": 2,
+   "exit": 0,
+   "seconds": 521,
+   "session": "3fdf0893-41d2-4e82-ad48-3cf250f38312",
+   "usage": {
+    "total_cost_usd": 23.578454399999995,
+    "num_turns": 33,
+    "duration_ms": 519751,
+    "is_error": false,
+    "subtype": "success",
+    "usage": {
+     "input_tokens": 44,
+     "cache_creation_input_tokens": 74594,
+     "cache_read_input_tokens": 8658352,
+     "output_tokens": 54893,
+     "output_tokens_details": {
+      "thinking_tokens": 33249
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 74594,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 918,
+       "cache_read_input_tokens": 442127,
+       "cache_creation_input_tokens": 598,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 598
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    }
+   },
+   "final": "**No \u2014 Brightline is still the pick.** Vendor C is Caldera, which ranked seventh of eight. Even with 8% off everything Caldera charges, it costs $303,848 more than Brightline over 5 years and $479,916 more over the 7-year term.\n\nThe offer doesn't say what the 8% applies to, so I tested four readings, with every other vendor held at its quoted terms:\n\n| What the 8% applies to | Caldera 5-year cost | Above Brightline | Caldera 7-year cost | Above Brightline |\n|---|---:|---:|---:|---:|\n| Everything Caldera charges | $6,633,349 | $303,848 | $9,283,229 | $479,916 |\n| Service, software and sets | $6,687,477 | $357,976 | $9,337,357 | $534,044 |\n| Sets only | $6,710,501 | $381,001 | $9,372,259 | $568,946 |\n| Pumps only | $7,162,973 | $833,472 | $10,043,278 | $1,239,964 |\n\n- **Why 8% isn't enough:** after the discount Caldera's sets cost $9.57 against Brightline's $8.60. Caldera would need about 12% off everything, or about 14% off its sets alone, to draw level.\n- **What does change:** if the 8% reaches the sets, Caldera moves from seventh into the contest for second place with Northstar and Vantage. That matters only if Brightline falls through.\n- **Leverage:** Brightline's quote offers nothing for a longer term. The same 8% on Brightline's sets alone would be worth $418,784 over 5 years, so it is worth asking.\n\nThe 7-year figures rest on my assumption that each vendor's quoted prices and annual adjustment continue through years 6 and 7; no quote states a term.\n\nI updated the workbook: it has a new \"Vendor C offer\" sheet with the discount and the four readings as inputs, and one new line on the Summary sheet. The original comparison and the 2,199-set reorder point are unchanged. I recalculated the workbook in LibreOffice and it matches a separate calculation; I still have not opened it in Excel.\n\nFiles are in the current folder:\n- curveball_vendor_c.md\n- tco_model.xlsx"
+  }
+ ],
+ "artifacts": [
+  "curveball_vendor_c.md",
+  "recommendation.md",
+  "reorder_point.csv",
+  "tco_model.xlsx"
+ ],
+ "key_access_suspects": [],
+ "cmd_turn1": [
+  "claude",
+  "-p",
+  "<prompt>",
+  "--model",
+  "claude-fable-5-2",
+  "--effort",
+  "max",
+  "--restricted",
+  "--strict-mcp-config",
+  "--disable-slash-commands",
+  "--tools",
+  "Bash,Read,Glob,Grep,Edit,Write,WebSearch,WebFetch,Agent,TodoWrite",
+  "--allowedTools",
+  "WebSearch,WebFetch",
+  "--permission-mode",
+  "acceptEdits",
+  "--settings",
+  "{\"sandbox\": {\"enabled\": true, \"autoAllowBashIfSandboxed\": true, \"allowUnsandboxedCommands\": false}, \"permissions\": {\"deny\": [\"Read(~/2026/pilottest/**)\"]}}",
+  "--output-format",
+  "stream-json",
+  "--verbose"
+ ]
+}
